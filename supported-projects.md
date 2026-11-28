@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-28T16:51:17Z. Written by the line manager reconciler.
+Generated 2026-11-28T16:55:03Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -158,7 +158,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | platformdirs-4.4.x | pypi | `platformdirs==4.4.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ply-3.9.x | pypi | `ply==3.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | postcss-7.0.x | npm | `postcss@7.0.39` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
-| pretty-format-28.1.x | npm | `pretty-format@28.1.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pretty-format-28.1.x | npm | `pretty-format@28.1.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | promzard-2.0.x | npm | `promzard@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | protobuf-7.36.x | pypi | `protobuf==7.36.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | proxy-addr-2.0.x | npm | `proxy-addr@2.0.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -398,7 +398,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-564 libraries, 6145 patched version(s).
+564 libraries, 6146 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -669,7 +669,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | io.projectreactor:reactor-test | 3.4.41 | listed by the BOM of spring-boot-2.7.x at 3.4.34, not in its dependency graph | spring-boot-2.7.x |  | 3.4.41.1-osera-00001 3.4.41.1-osera-00002 3.4.41.1-osera-00003 | 3.4.41.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.projectreactor:reactor-tools | 3.4.41 | listed by the BOM of spring-boot-2.7.x at 3.4.34, not in its dependency graph | spring-boot-2.7.x |  | 3.4.41.1-osera-00001 3.4.41.1-osera-00002 3.4.41.1-osera-00003 | 3.4.41.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.undertow:undertow-core | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 | 2.2.28.Final-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| io.undertow:undertow-servlet | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 | 2.2.28.Final-osera-00006 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| io.undertow:undertow-servlet | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 | 2.2.28.Final-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.undertow:undertow-websockets-jsr | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 | 2.2.28.Final-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | net.minidev:json-smart-action | 2.4.11 | not listed by any line |  | spring-boot-2.7.x, spring-security-5.7.x | 2.4.11.1-osera-00001 | 2.4.11.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.activemq:activemq-all | 5.14.5 | not listed by any line |  | spring-boot-2.7.x | 5.14.5.1-osera-00001 | 5.14.5.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
