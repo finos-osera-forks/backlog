@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-28T18:00:00Z. Written by the line manager reconciler.
+Generated 2026-11-28T18:02:42Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -29,7 +29,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | snakeyaml-1.29.x | maven | `org.yaml:snakeyaml@1.29` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.28.x | maven | `org.yaml:snakeyaml@1.28` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.27.x | maven | `org.yaml:snakeyaml@1.27` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
-| snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
+| snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | snakeyaml-1.31.x | maven | `org.yaml:snakeyaml@1.31` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
 | snakeyaml-1.33.x | maven | `org.yaml:snakeyaml@1.33` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
 | jackson-2.19.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.19.4` | fixed | 16 | 16 | 100% | 0 | 0 | 0 | 0 |
@@ -398,7 +398,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-564 libraries, 6152 patched version(s).
+564 libraries, 6153 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -668,7 +668,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | io.projectreactor.rabbitmq:reactor-rabbitmq | 1.5.6 | listed by the BOM of spring-boot-2.7.x at 1.5.6, not in its dependency graph | spring-boot-2.7.x |  | 1.5.6.1-osera-00001 1.5.6.1-osera-00002 1.5.6.1-osera-00003 | 1.5.6.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.projectreactor:reactor-test | 3.4.41 | listed by the BOM of spring-boot-2.7.x at 3.4.34, not in its dependency graph | spring-boot-2.7.x |  | 3.4.41.1-osera-00001 3.4.41.1-osera-00002 3.4.41.1-osera-00003 | 3.4.41.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.projectreactor:reactor-tools | 3.4.41 | listed by the BOM of spring-boot-2.7.x at 3.4.34, not in its dependency graph | spring-boot-2.7.x |  | 3.4.41.1-osera-00001 3.4.41.1-osera-00002 3.4.41.1-osera-00003 | 3.4.41.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| io.undertow:undertow-core | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 2.2.28.Final-osera-00008 2.2.28.Final-osera-00009 | 2.2.28.Final-osera-00009 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| io.undertow:undertow-core | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 2.2.28.Final-osera-00008 2.2.28.Final-osera-00009 2.2.28.Final-osera-00010 | 2.2.28.Final-osera-00010 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.undertow:undertow-servlet | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 2.2.28.Final-osera-00008 2.2.28.Final-osera-00009 | 2.2.28.Final-osera-00009 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | io.undertow:undertow-websockets-jsr | 2.2.28.Final | in the dependency graph of spring-boot-2.7.x at 2.2.41.Final, uploaded on 2.2.28.Final | spring-boot-2.7.x |  | 2.2.28.Final-osera-00001 2.2.28.Final-osera-00002 2.2.28.Final-osera-00003 2.2.28.Final-osera-00004 2.2.28.Final-osera-00005 2.2.28.Final-osera-00006 2.2.28.Final-osera-00007 2.2.28.Final-osera-00008 2.2.28.Final-osera-00009 | 2.2.28.Final-osera-00009 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | net.minidev:json-smart-action | 2.4.11 | not listed by any line |  | spring-boot-2.7.x, spring-security-5.7.x | 2.4.11.1-osera-00001 | 2.4.11.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
