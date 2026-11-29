@@ -78895,6 +78895,17 @@
       "first_seen": "2026-11-14T21:43:31Z"
     },
     {
+      "coordinate": "org.xmlunit:xmlunit-legacy@2.9.1.1-osera-00001",
+      "library": "org.xmlunit:xmlunit-legacy",
+      "base": "2.9.1",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.9.1, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.xmlunit:xmlunit-legacy@2.9.1.1-osera-00001: listed by the BOM of spring-boot-2.7.x at 2.9.1, not in its dependency graph",
+      "first_seen": "2026-11-29T09:27:54Z"
+    },
+    {
       "coordinate": "org.yaml:snakeyaml@1.16.1-osera-00001",
       "library": "org.yaml:snakeyaml",
       "base": "1.16",
