@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-29T09:05:57Z. Written by the line manager reconciler.
+Generated 2026-11-29T09:27:54Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -8,7 +8,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 | line_id | ecosystem | anchor | status | CVE_in_scope | CVE_fixed | CVE_fixed_% | CVE_out_of_scope | CVE_in_progress | CVE_left | CVE_not_remediable |
 |---|---|---|---|---|---|---|---|---|---|---|
-| spring-boot-2.7.x | maven | `org.springframework.boot:spring-boot-dependencies@2.7.18` | in progress | 196 | 142 | 72% | 100 | 0 | 54 | 0 |
+| spring-boot-2.7.x | maven | `org.springframework.boot:spring-boot-dependencies@2.7.18` | in progress | 196 | 143 | 73% | 100 | 0 | 53 | 0 |
 | spring-framework-5.3.x | maven | `org.springframework:spring-framework-bom@5.3.39` | in progress | 47 | 36 | 77% | 0 | 0 | 11 | 0 |
 | spring-security-5.7.x | maven | `org.springframework.security:spring-security-bom@5.7.11` | in progress | 56 | 50 | 89% | 12 | 0 | 6 | 0 |
 | commons-beanutils-1.9.x | maven | `commons-beanutils:commons-beanutils@1.9.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -362,7 +362,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.springframework:spring-websocket | 5.3.39 | spring-boot-2.7.x, spring-framework-5.3.x | own project on spring-boot-2.7.x (declared org.springframework@5.3.39) | open | 2 | 1 | 50% | 0 | 0 | 1 | 0 | 5.3.39.1-osera-00032 | 5.3.39.1-osera-00032 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.thymeleaf:thymeleaf | 3.0.15.RELEASE | spring-boot-2.7.x | listed by the BOM at 3.0.15.RELEASE | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 3.0.15.RELEASE-osera-00002 | 3.0.15.RELEASE-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.thymeleaf:thymeleaf-spring5 | 3.0.15.RELEASE | spring-boot-2.7.x | listed by the BOM at 3.0.15.RELEASE | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 | 3.0.15.RELEASE-osera-00002 | 3.0.15.RELEASE-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.xmlunit:xmlunit-core | 2.9.1 | spring-boot-2.7.x | listed by the BOM at 2.9.1 | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
+| org.xmlunit:xmlunit-core | 2.9.1 | spring-boot-2.7.x | listed by the BOM at 2.9.1 | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 2.9.1.1-osera-00001 | 2.9.1.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.9 | snakeyaml-1.9.x | own project (the anchor's group) | open | 8 | 7 | 88% | 0 | 0 | 1 | 0 | 1.9.1-osera-00007 | 1.9.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.16 | snakeyaml-1.16.x | own project (the anchor's group) | open | 8 | 7 | 88% | 0 | 0 | 1 | 0 | 1.16.1-osera-00008 | 1.16.1-osera-00008 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.17 | snakeyaml-1.17.x | own project (the anchor's group) | open | 8 | 7 | 88% | 0 | 0 | 1 | 0 | 1.17.1-osera-00008 | 1.17.1-osera-00008 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
@@ -398,7 +398,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-564 libraries, 6155 patched version(s).
+565 libraries, 6156 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -956,6 +956,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.springframework.ws:spring-ws-test | 3.1.8 | listed by the BOM of spring-boot-2.7.x at 3.1.8, not in its dependency graph | spring-boot-2.7.x |  | 3.1.8.1-osera-00001 3.1.8.1-osera-00002 3.1.8.1-osera-00003 3.1.8.1-osera-00004 | 3.1.8.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.ws:spring-ws-test | 4.0.17 | listed by the BOM of spring-boot-2.7.x at 3.1.8, not in its dependency graph | spring-boot-2.7.x |  | 4.0.17.1-osera-00001 4.0.17.1-osera-00002 4.0.17.1-osera-00003 4.0.17.1-osera-00004 4.0.17.1-osera-00005 4.0.17.1-osera-00006 4.0.17.1-osera-00007 | 4.0.17.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.ws:spring-xml | 4.0.17 | in the dependency graph of spring-boot-2.7.x at 3.1.8, uploaded on 4.0.17 | spring-boot-2.7.x |  | 4.0.17.1-osera-00001 4.0.17.1-osera-00002 4.0.17.1-osera-00003 4.0.17.1-osera-00004 4.0.17.1-osera-00005 4.0.17.1-osera-00006 4.0.17.1-osera-00007 | 4.0.17.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.xmlunit:xmlunit-legacy | 2.9.1 | listed by the BOM of spring-boot-2.7.x at 2.9.1, not in its dependency graph | spring-boot-2.7.x |  | 2.9.1.1-osera-00001 | 2.9.1.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.9 | in the dependency graph of spring-boot-2.7.x at 1.33 and snakeyaml-1.9.x at 1.33 and snakeyaml-1.23.x at 1.33 and snakeyaml-1.19.x at 1.33 and snakeyaml-1.17.x at 1.33 and snakeyaml-1.16.x at 1.33 and snakeyaml-1.29.x at 1.33 and snakeyaml-1.28.x at 1.33 and snakeyaml-1.27.x at 1.33 and snakeyaml-1.26.x at 1.33 and snakeyaml-1.31.x at 1.33 and snakeyaml-1.33.x at 1.33, uploaded on 1.9 | spring-boot-2.7.x, snakeyaml-1.9.x, snakeyaml-1.23.x, snakeyaml-1.19.x, snakeyaml-1.17.x, snakeyaml-1.16.x, snakeyaml-1.29.x, snakeyaml-1.28.x, snakeyaml-1.27.x, snakeyaml-1.26.x, snakeyaml-1.31.x, snakeyaml-1.33.x |  | 1.9.1-osera-00001 1.9.1-osera-00002 1.9.1-osera-00003 1.9.1-osera-00004 1.9.1-osera-00005 1.9.1-osera-00006 1.9.1-osera-00007 | 1.9.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.16 | in the dependency graph of spring-boot-2.7.x at 1.33 and snakeyaml-1.9.x at 1.33 and snakeyaml-1.23.x at 1.33 and snakeyaml-1.19.x at 1.33 and snakeyaml-1.17.x at 1.33 and snakeyaml-1.16.x at 1.33 and snakeyaml-1.29.x at 1.33 and snakeyaml-1.28.x at 1.33 and snakeyaml-1.27.x at 1.33 and snakeyaml-1.26.x at 1.33 and snakeyaml-1.31.x at 1.33 and snakeyaml-1.33.x at 1.33, uploaded on 1.16 | spring-boot-2.7.x, snakeyaml-1.9.x, snakeyaml-1.23.x, snakeyaml-1.19.x, snakeyaml-1.17.x, snakeyaml-1.16.x, snakeyaml-1.29.x, snakeyaml-1.28.x, snakeyaml-1.27.x, snakeyaml-1.26.x, snakeyaml-1.31.x, snakeyaml-1.33.x |  | 1.16.1-osera-00001 1.16.1-osera-00002 1.16.1-osera-00003 1.16.1-osera-00004 1.16.1-osera-00005 1.16.1-osera-00006 1.16.1-osera-00007 1.16.1-osera-00008 | 1.16.1-osera-00008 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.yaml:snakeyaml | 1.17 | in the dependency graph of spring-boot-2.7.x at 1.33 and snakeyaml-1.9.x at 1.33 and snakeyaml-1.23.x at 1.33 and snakeyaml-1.19.x at 1.33 and snakeyaml-1.17.x at 1.33 and snakeyaml-1.16.x at 1.33 and snakeyaml-1.29.x at 1.33 and snakeyaml-1.28.x at 1.33 and snakeyaml-1.27.x at 1.33 and snakeyaml-1.26.x at 1.33 and snakeyaml-1.31.x at 1.33 and snakeyaml-1.33.x at 1.33, uploaded on 1.17 | spring-boot-2.7.x, snakeyaml-1.9.x, snakeyaml-1.23.x, snakeyaml-1.19.x, snakeyaml-1.17.x, snakeyaml-1.16.x, snakeyaml-1.29.x, snakeyaml-1.28.x, snakeyaml-1.27.x, snakeyaml-1.26.x, snakeyaml-1.31.x, snakeyaml-1.33.x |  | 1.17.1-osera-00001 1.17.1-osera-00002 1.17.1-osera-00003 1.17.1-osera-00004 1.17.1-osera-00005 1.17.1-osera-00006 1.17.1-osera-00007 1.17.1-osera-00008 | 1.17.1-osera-00008 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |

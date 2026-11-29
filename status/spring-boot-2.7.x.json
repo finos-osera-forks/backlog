@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
-  "book_version": "v2026.11.29.12",
-  "as_of": "2026-11-29T09:21:44Z",
+  "book_version": "v2026.11.29.13",
+  "as_of": "2026-11-29T09:27:54Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 196,
@@ -141,6 +141,14 @@
       "patch": "00039",
       "named_by": "org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00039",
       "at": "2026-11-12T12:36:42Z"
+    },
+    {
+      "cve": "CVE-2024-31573",
+      "library": "org.xmlunit:xmlunit-core",
+      "coordinate": "org.xmlunit:xmlunit-core@2.9.1.1-osera-00001",
+      "patch": "00001",
+      "named_by": "org.xmlunit:xmlunit-core@2.9.1.1-osera-00001",
+      "at": "2026-11-29T09:27:54Z"
     },
     {
       "cve": "CVE-2024-34447",
@@ -1164,10 +1172,6 @@
     {
       "cve": "CVE-2024-26308",
       "library": "org.apache.commons:commons-compress"
-    },
-    {
-      "cve": "CVE-2024-31573",
-      "library": "org.xmlunit:xmlunit-core"
     },
     {
       "cve": "CVE-2024-38828",
@@ -2747,5 +2751,5 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00004 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.11.28.5"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.11.29"
 }
