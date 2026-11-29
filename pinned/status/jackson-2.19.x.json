@@ -1,7 +1,7 @@
 {
   "line": "jackson-2.19.x",
   "book_version": "v2026.11.29.61",
-  "as_of": "2026-11-29T20:26:16Z",
+  "as_of": "2026-11-29T21:04:52Z",
   "status": "fixed",
   "chain": "complete",
   "in_scope": 16,
@@ -9,130 +9,130 @@
     {
       "cve": "CVE-2026-18401",
       "library": "com.fasterxml.jackson.core:jackson-core",
-      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-19032",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-54512",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-54513",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-54514",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-54515",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-59888",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-59889",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-68494",
       "library": "com.fasterxml.jackson.core:jackson-core",
-      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-68497",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-77310",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-83557",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-89407",
       "library": "com.fasterxml.jackson.core:jackson-core",
-      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-89425",
       "library": "com.fasterxml.jackson.core:jackson-core",
-      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-91776",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     },
     {
       "cve": "CVE-2026-91777",
       "library": "com.fasterxml.jackson.core:jackson-databind",
-      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "patch": "00023",
-      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
-      "at": "2026-11-05T16:43:43Z"
+      "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "patch": "00024",
+      "named_by": "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
+      "at": "2026-11-29T21:04:52Z"
     }
   ],
   "in_progress": [],
@@ -143,6 +143,7 @@
     "fixed, not in the backlog: CVE-2026-54516 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00021",
     "fixed, not in the backlog: CVE-2026-54516 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00022",
     "fixed, not in the backlog: CVE-2026-54516 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-54516 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00017",
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00018",
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00019",
@@ -150,6 +151,7 @@
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00021",
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00022",
     "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-54517 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00012",
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00013",
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00014",
@@ -162,6 +164,7 @@
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00021",
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00022",
     "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-54518 on com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00005",
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00006",
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00007",
@@ -181,6 +184,7 @@
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00021",
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00022",
     "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-68498 on com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024",
     "promoted com.fasterxml.jackson.core:jackson-core@2.13.5.1-osera-00001 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-core at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-core@2.13.5.1-osera-00002 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-core at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-core@2.13.5.1-osera-00003 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-core at 2.19.4",
