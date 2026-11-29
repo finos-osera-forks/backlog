@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-29T02:09:19Z. Written by the line manager reconciler.
+Generated 2026-11-29T02:11:52Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -74,7 +74,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | cacheable-request-7.0.x | npm | `cacheable-request@7.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | certifi-2026.10.x | pypi | `certifi==2026.10.23` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | cffi-2.1.x | pypi | `cffi==2.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| chalk-4.1.x | npm | `chalk@4.1.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| chalk-4.1.x | npm | `chalk@4.1.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | chardet-3.0.x | pypi | `chardet==3.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | charset-normalizer-3.5.x | pypi | `charset-normalizer==3.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | click-8.5.x | pypi | `click==8.5.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -89,12 +89,12 @@ The latest patch view: every library at the latest upstream patch release, the v
 | decode-uri-component-0.2.x | npm | `decode-uri-component@0.2.2` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | decorator-4.2.x | pypi | `decorator==4.2.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | deepmerge-4.3.x | npm | `deepmerge@4.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| diff-5.2.x | npm | `diff@5.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| diff-5.2.x | npm | `diff@5.2.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | dnspython-2.8.x | pypi | `dnspython==2.8.0` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | dulwich-1.2.x | pypi | `dulwich==1.2.21` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ecdsa-0.19.x | pypi | `ecdsa==0.19.2` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | ejs-3.1.x | npm | `ejs@3.1.10` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| emoji-regex-8.0.x | npm | `emoji-regex@8.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| emoji-regex-8.0.x | npm | `emoji-regex@8.0.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ethtool-0.14.x | pypi | `ethtool==0.14` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | fastapi-0.141.x | pypi | `fastapi==0.141.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | flask-httpauth-4.8.x | pypi | `flask-httpauth==4.8.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
