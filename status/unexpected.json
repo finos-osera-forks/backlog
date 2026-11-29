@@ -26932,6 +26932,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider@2.13.5.1-osera-00001",
       "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider",
       "base": "2.13.5",
@@ -27828,6 +27842,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider@2.13.5.1-osera-00001",
       "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider",
       "base": "2.13.5",
@@ -28722,6 +28750,20 @@
       ],
       "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-smile-provider@2.13.5.1-osera-00001",
@@ -30530,6 +30572,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-xml-provider@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-xml-provider",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-xml-provider@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider@2.13.5.1-osera-00001",
       "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider",
       "base": "2.13.5",
@@ -31424,6 +31480,20 @@
       ],
       "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-base@2.13.5.1-osera-00001",
@@ -38874,6 +38944,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-all@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-all",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-all@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-all@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.jr:jackson-jr-all",
       "base": "2.9.10",
@@ -39952,6 +40036,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-annotation-support@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-annotation-support",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-annotation-support@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime@2.19.4.1-osera-00001",
       "library": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime",
       "base": "2.19.4",
@@ -40226,6 +40324,18 @@
       ],
       "words": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime@2.19.4.1-osera-00023: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "jackson-2.19.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime@2.19.4.1-osera-00024: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-objects@2.13.5.1-osera-00001",
@@ -41122,6 +41232,20 @@
       ],
       "words": "com.fasterxml.jackson.jr:jackson-jr-objects@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-objects@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-objects",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-objects@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-objects@2.9.10.1-osera-00001",
@@ -42202,6 +42326,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-retrofit2@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-retrofit2",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-retrofit2@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-retrofit2@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.jr:jackson-jr-retrofit2",
       "base": "2.9.10",
@@ -43278,6 +43416,20 @@
       ],
       "words": "com.fasterxml.jackson.jr:jackson-jr-stree@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.jr:jackson-jr-stree@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.jr:jackson-jr-stree",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.jr:jackson-jr-stree@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.jr:jackson-jr-stree@2.9.10.1-osera-00001",
@@ -44358,6 +44510,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-afterburner@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-afterburner",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-afterburner@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-afterburner@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-afterburner",
       "base": "2.9.10",
@@ -44814,6 +44980,18 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-android-record@2.19.4.1-osera-00023: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-android-record@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-android-record",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "jackson-2.19.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-android-record@2.19.4.1-osera-00024: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-blackbird@2.13.5.1-osera-00001",
@@ -45712,6 +45890,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-blackbird@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-blackbird",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-blackbird@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-guice7@2.19.4.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-guice7",
       "base": "2.19.4",
@@ -45986,6 +46178,18 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-guice7@2.19.4.1-osera-00023: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-guice7@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-guice7",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "jackson-2.19.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-guice7@2.19.4.1-osera-00024: listed by the BOM of jackson-2.19.x at 2.19.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-guice@2.13.5.1-osera-00001",
@@ -46882,6 +47086,20 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-guice@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-guice@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-guice",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-guice@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-guice@2.9.10.1-osera-00001",
@@ -47962,6 +48180,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.15.4.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations",
       "base": "2.15.4",
@@ -48455,6 +48687,17 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.19.4.1-osera-00023: in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations",
+      "base": "2.19.4",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.19.4.1-osera-00024: in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.9.10.1-osera-00001",
@@ -49183,6 +49426,19 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta@2.19.4.1-osera-00023: listed by the BOM of jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta@2.19.4.1-osera-00024: listed by the BOM of jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.13.5.1-osera-00001",
@@ -50079,6 +50335,20 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-jsonSchema",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.9.10.1-osera-00001",
@@ -51159,6 +51429,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-kotlin@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-kotlin",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-kotlin@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-kotlin@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-kotlin",
       "base": "2.9.10",
@@ -52235,6 +52519,20 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-mrbean@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-mrbean@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-mrbean",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-mrbean@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-mrbean@2.9.10.1-osera-00001",
@@ -53315,6 +53613,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-no-ctor-deser@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-no-ctor-deser",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-no-ctor-deser@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-osgi@2.13.5.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-osgi",
       "base": "2.13.5",
@@ -54211,6 +54523,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-osgi@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-osgi",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-osgi@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-osgi@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-osgi",
       "base": "2.9.10",
@@ -54886,6 +55212,17 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-parameter-names@2.19.4.1-osera-00023: in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-parameter-names@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-parameter-names",
+      "base": "2.19.4",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-parameter-names@2.19.4.1-osera-00024: in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-parameter-names@2.9.10.1-osera-00001",
@@ -55925,6 +56262,20 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-paranamer@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-paranamer@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-paranamer",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-paranamer@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-paranamer@2.9.10.1-osera-00001",
@@ -57161,6 +57512,20 @@
       "first_seen": "2026-11-05T16:46:50Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-scala_2.11@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-scala_2.11",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-scala_2.11@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-scala_2.11@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.module:jackson-module-scala_2.11",
       "base": "2.9.10",
@@ -58237,6 +58602,20 @@
       ],
       "words": "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.19.4.1-osera-00023: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
       "first_seen": "2026-11-05T16:46:50Z"
+    },
+    {
+      "coordinate": "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.19.4.1-osera-00024",
+      "library": "com.fasterxml.jackson.module:jackson-module-scala_2.12",
+      "base": "2.19.4",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "jackson-2.19.x",
+        "jackson-2.15.x",
+        "log4j2-2.24.x"
+      ],
+      "words": "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.19.4.1-osera-00024: listed by the BOM of spring-boot-2.7.x at 2.13.5 and jackson-2.19.x at 2.19.4 and jackson-2.15.x at 2.15.4 and log4j2-2.24.x at 2.17.2, not in their dependency graphs",
+      "first_seen": "2026-11-29T21:12:39Z"
     },
     {
       "coordinate": "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00001",
