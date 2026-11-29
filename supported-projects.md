@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-29T05:17:12Z. Written by the line manager reconciler.
+Generated 2026-11-29T05:25:27Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -209,7 +209,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | tslib-1.14.x | npm | `tslib@1.14.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | typeguard-4.3.x | pypi | `typeguard==4.3.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | types-node-20.12.x | npm | `@types/node@20.12.14` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| typing-extensions-4.16.x | pypi | `typing-extensions==4.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| typing-extensions-4.16.x | pypi | `typing-extensions==4.16.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ujson-5.10.x | pypi | `ujson==5.10.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | undici-7.30.x | npm | `undici@7.30.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | uri-js-4.4.x | npm | `uri-js@4.4.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
