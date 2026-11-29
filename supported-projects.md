@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-29T07:15:11Z. Written by the line manager reconciler.
+Generated 2026-11-29T07:17:38Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -12,7 +12,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | spring-framework-5.3.x | maven | `org.springframework:spring-framework-bom@5.3.39` | in progress | 47 | 36 | 77% | 0 | 0 | 11 | 0 |
 | spring-security-5.7.x | maven | `org.springframework.security:spring-security-bom@5.7.11` | in progress | 56 | 50 | 89% | 12 | 0 | 6 | 0 |
 | commons-beanutils-1.9.x | maven | `commons-beanutils:commons-beanutils@1.9.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| log4j-1.2.x | maven | `log4j:log4j@1.2.17` | fixed | 6 | 6 | 100% | 0 | 0 | 0 | 0 |
+| log4j-1.2.x | maven | `log4j:log4j@1.2.17` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | axis-1.4.x | maven | `org.apache.axis:axis@1.4` | - | 0 | 0 | - | 2 | 0 | 0 | 0 |
 | commons-text-1.9.x | maven | `org.apache.commons:commons-text@1.9` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
 | commons-text-1.8.x | maven | `org.apache.commons:commons-text@1.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -212,7 +212,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | typing-extensions-4.16.x | pypi | `typing-extensions==4.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ujson-5.10.x | pypi | `ujson==5.10.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | undici-7.30.x | npm | `undici@7.30.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| uri-js-4.4.x | npm | `uri-js@4.4.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| uri-js-4.4.x | npm | `uri-js@4.4.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | urllib3-1.24.x | pypi | `urllib3==1.24.3` | not fixed | 10 | 0 | 0% | 0 | 0 | 10 | 0 |
 | uuid-11.1.x | npm | `uuid@11.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | vite-6.4.x | npm | `vite@6.4.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
