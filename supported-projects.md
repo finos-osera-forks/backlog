@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-29T11:29:15Z. Written by the line manager reconciler.
+Generated 2026-11-29T11:32:09Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -13,10 +13,10 @@ The latest patch view: every library at the latest upstream patch release, the v
 | spring-security-5.7.x | maven | `org.springframework.security:spring-security-bom@5.7.11` | in progress | 56 | 50 | 89% | 12 | 0 | 6 | 0 |
 | commons-beanutils-1.9.x | maven | `commons-beanutils:commons-beanutils@1.9.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | log4j-1.2.x | maven | `log4j:log4j@1.2.17` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| axis-1.4.x | maven | `org.apache.axis:axis@1.4` | - | 0 | 0 | - | 2 | 0 | 0 | 0 |
+| axis-1.4.x | maven | `org.apache.axis:axis@1.4` | in progress | 3 | 2 | 67% | 2 | 0 | 1 | 0 |
 | commons-text-1.9.x | maven | `org.apache.commons:commons-text@1.9` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
 | commons-text-1.8.x | maven | `org.apache.commons:commons-text@1.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| commons-text-1.7.x | maven | `org.apache.commons:commons-text@1.7` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| commons-text-1.7.x | maven | `org.apache.commons:commons-text@1.7` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
 | commons-text-1.6.x | maven | `org.apache.commons:commons-text@1.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | bouncycastle-1.78.x | maven | `org.bouncycastle:bcpkix-jdk18on@1.78.1` | fixed | 7 | 7 | 100% | 0 | 0 | 0 | 0 |
 | velocity-1.7.x | maven | `org.apache.velocity:velocity@1.7` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
@@ -198,7 +198,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | sqlparse-0.3.x | pypi | `sqlparse==0.3.1` | not fixed | 8 | 0 | 0% | 0 | 0 | 8 | 0 |
 | string-width-4.2.x | npm | `string-width@4.2.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | string_decoder-1.1.x | npm | `string_decoder@1.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| strip-ansi-6.0.x | npm | `strip-ansi@6.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| strip-ansi-6.0.x | npm | `strip-ansi@6.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | supports-color-7.2.x | npm | `supports-color@7.2.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tar-6.2.x | npm | `tar@6.2.1` | not fixed | 12 | 0 | 0% | 0 | 0 | 12 | 0 |
 | thrift-0.16.x | pypi | `thrift==0.16.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -218,7 +218,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | vite-6.4.x | npm | `vite@6.4.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | waitress-3.0.x | pypi | `waitress==3.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | webargs-5.5.x | pypi | `webargs==5.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| webpack-dev-middleware-7.4.x | npm | `webpack-dev-middleware@7.4.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| webpack-dev-middleware-7.4.x | npm | `webpack-dev-middleware@7.4.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | webpack-dev-server-5.2.x | npm | `webpack-dev-server@5.2.7` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | websocket-driver-0.7.x | npm | `websocket-driver@0.7.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | wheel-0.46.x | pypi | `wheel==0.46.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
