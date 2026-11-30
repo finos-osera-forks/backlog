@@ -1,7 +1,7 @@
 {
   "line": "axis-1.4.x",
   "book_version": "v2026.11.30.35",
-  "as_of": "2026-11-30T13:50:34Z",
+  "as_of": "2026-11-30T14:44:51Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 3,
@@ -40,5 +40,5 @@
     "fixed, not in the backlog: CVE-2014-3596 on org.apache.axis:axis@1.4.1-osera-00005",
     "fixed, not in the backlog: CVE-2026-90436 on org.apache.axis:axis@1.4.1-osera-00005"
   ],
-  "consume": "org.finos.osera:osera-bom-axis-1.4.x@2026.11.05"
+  "consume": "org.finos.osera:osera-bom-axis-1.4.x@2026.11.30"
 }
