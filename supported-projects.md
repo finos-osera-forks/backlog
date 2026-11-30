@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-30T13:30:09Z. Written by the line manager reconciler.
+Generated 2026-11-30T13:33:49Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -398,7 +398,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-569 libraries, 6481 patched version(s).
+569 libraries, 6483 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -686,10 +686,10 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.apache.commons:commons-compress | 1.20 | in the dependency graph of spring-boot-2.7.x at 1.21, uploaded on 1.20 | spring-boot-2.7.x |  | 1.20.1-osera-00001 1.20.1-osera-00002 1.20.1-osera-00003 1.20.1-osera-00004 1.20.1-osera-00005 | 1.20.1-osera-00005 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.archetype:cxf-jaxrs-service | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.archetype:cxf-jaxws-javafirst | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.apache.cxf.archetype:cxf-jaxws-wsdlfirst | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 | 3.5.11.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.cxf.archetype:cxf-jaxws-wsdlfirst | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.karaf:cxf-karaf-commands | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.services.sts:cxf-services-sts-core | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.apache.cxf.services.ws-discovery:cxf-services-ws-discovery-api | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 | 3.5.11.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.cxf.services.ws-discovery:cxf-services-ws-discovery-api | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.services.ws-discovery:cxf-services-ws-discovery-service | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.services.wsn:cxf-services-wsn-api | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf.services.wsn:cxf-services-wsn-core | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 | 3.5.11.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
