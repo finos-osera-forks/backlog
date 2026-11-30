@@ -4482,6 +4482,176 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-115355",
+   "summary": "Mistune: Path Traversal and XSS in Include directive",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-33079",
+   "summary": "Mistune has a ReDoS in LINK_TITLE_RE that allows denial of service via crafted Markdown input",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-44708",
+   "summary": "Mistune Math Plugin has an XSS Escape Bypass",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-44896",
+   "summary": "Mistune has XSS via unescaped figclass/figwidth in Figure directive",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-44897",
+   "summary": "Mistune Heading ID Attribute has Injection XSS",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-49851",
+   "summary": "Mistune: Potential DoS via quadratic-time parsing in parse_link_text",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59922",
+   "summary": "Mistune plugins/formatting: quadratic-time parsing on long runs of `~~x~~`, `==x==`, and `^^x^^` markers (strikethrough / mark / insert)",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59923",
+   "summary": "Mistune: XSS via percent-encoded javascript URI bypass in safe_url()",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59924",
+   "summary": "Mistune: Arbitrary File Read via Include directive path traversal",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 5.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59925",
+   "summary": "Mistune inline_parser: quadratic-time parsing on long runs of `**x**` and `***x***` emphasis pairs",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59926",
+   "summary": "Mistune: XSS via unescaped class option in Admonition directive",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59927",
+   "summary": "Mistune directives/include: mutual `.. include::` recursion crashes the renderer with `RecursionError`, denial of service via two attacker-controlled markdown files",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59928",
+   "summary": "Mistune block_parser: quadratic-time parsing on long lists of repeated reference-link definitions",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59929",
+   "summary": "Mistune renderers/html.safe_url: HARMFUL_PROTOCOLS list misses legacy and chained schemes that historically chain to `javascript:` execution",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59930",
+   "summary": "Mistune toc / TableOfContents directive: heading IDs use predictable `toc_N` numbering with no slugification, allowing collision with attacker-controlled `id=\"toc_N\"` content",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 4.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-97698",
+   "summary": "Mistune: Quadratic-time DoS in parse_link_href via unbounded parenthesis scan on empty-label links",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-97699",
+   "summary": "Mistune: Quadratic-time DoS in inline image parsing (precedence_scan) bypasses not-is-image guards",
+   "library": "mistune",
+   "version": "3.1.4",
+   "first_seen": "2026-11-30T14:53:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2022-40897",
    "summary": "pypa/setuptools vulnerable to Regular Expression Denial of Service (ReDoS)",
    "library": "setuptools",
@@ -6516,6 +6686,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-11-30T13:30:09Z",
+ "new_cves_as_of": "2026-11-30T14:53:14Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
