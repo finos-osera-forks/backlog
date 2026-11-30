@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-30T04:53:05Z. Written by the line manager reconciler.
+Generated 2026-11-30T04:55:27Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -65,7 +65,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | apache-airflow-providers-google-10.12.x | pypi | `apache-airflow-providers-google==10.12.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | apache-airflow-providers-http-5.5.x | pypi | `apache-airflow-providers-http==5.5.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | autocommand-2.2.x | pypi | `autocommand==2.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | balanced-match-1.0.x | npm | `balanced-match@1.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | body-parser-1.20.x | npm | `body-parser@1.20.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brace-expansion-1.1.x | npm | `brace-expansion@1.1.22` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -109,7 +109,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | http-cache-semantics-4.1.x | npm | `http-cache-semantics@4.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | http-proxy-middleware-2.0.x | npm | `http-proxy-middleware@2.0.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | https-proxy-agent-7.0.x | npm | `https-proxy-agent@7.0.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| iconv-lite-0.6.x | npm | `iconv-lite@0.6.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| iconv-lite-0.6.x | npm | `iconv-lite@0.6.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | idna-2.5.x | pypi | `idna==2.5` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | importlib-metadata-8.7.x | pypi | `importlib-metadata==8.7.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | inflect-7.3.x | pypi | `inflect==7.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -160,12 +160,12 @@ The latest patch view: every library at the latest upstream patch release, the v
 | postcss-7.0.x | npm | `postcss@7.0.39` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
 | pretty-format-28.1.x | npm | `pretty-format@28.1.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | promzard-2.0.x | npm | `promzard@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| protobuf-7.36.x | pypi | `protobuf==7.36.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| protobuf-7.36.x | pypi | `protobuf==7.36.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | proxy-addr-2.0.x | npm | `proxy-addr@2.0.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | py-1.11.x | pypi | `py==1.11.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pyasn1-0.6.x | pypi | `pyasn1==0.6.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pyasn1-modules-0.4.x | pypi | `pyasn1-modules==0.4.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pycparser-3.12.x | pypi | `pycparser==3.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pycparser-3.12.x | pypi | `pycparser==3.12` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pycrypto-2.6.x | pypi | `pycrypto==2.6.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pydantic-2.14.x | pypi | `pydantic==2.14.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pydantic-core-2.50.x | pypi | `pydantic-core==2.50.5` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
