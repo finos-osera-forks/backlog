@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-11-30T13:43:59Z. Written by the line manager reconciler.
+Generated 2026-11-30T13:50:34Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -11,16 +11,16 @@ The latest patch view: every library at the latest upstream patch release, the v
 | spring-boot-2.7.x | maven | `org.springframework.boot:spring-boot-dependencies@2.7.18` | in progress | 196 | 144 | 73% | 100 | 0 | 52 | 0 |
 | spring-framework-5.3.x | maven | `org.springframework:spring-framework-bom@5.3.39` | in progress | 47 | 36 | 77% | 0 | 0 | 11 | 0 |
 | spring-security-5.7.x | maven | `org.springframework.security:spring-security-bom@5.7.11` | in progress | 56 | 50 | 89% | 12 | 0 | 6 | 0 |
-| commons-beanutils-1.9.x | maven | `commons-beanutils:commons-beanutils@1.9.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| log4j-1.2.x | maven | `log4j:log4j@1.2.17` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| axis-1.4.x | maven | `org.apache.axis:axis@1.4` | - | 0 | 0 | - | 2 | 0 | 0 | 0 |
+| commons-beanutils-1.9.x | maven | `commons-beanutils:commons-beanutils@1.9.4` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
+| log4j-1.2.x | maven | `log4j:log4j@1.2.17` | fixed | 6 | 6 | 100% | 0 | 0 | 0 | 0 |
+| axis-1.4.x | maven | `org.apache.axis:axis@1.4` | in progress | 3 | 2 | 67% | 2 | 0 | 1 | 0 |
 | commons-text-1.9.x | maven | `org.apache.commons:commons-text@1.9` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
-| commons-text-1.8.x | maven | `org.apache.commons:commons-text@1.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| commons-text-1.7.x | maven | `org.apache.commons:commons-text@1.7` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| commons-text-1.6.x | maven | `org.apache.commons:commons-text@1.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| commons-text-1.8.x | maven | `org.apache.commons:commons-text@1.8` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
+| commons-text-1.7.x | maven | `org.apache.commons:commons-text@1.7` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
+| commons-text-1.6.x | maven | `org.apache.commons:commons-text@1.6` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
 | bouncycastle-1.78.x | maven | `org.bouncycastle:bcpkix-jdk18on@1.78.1` | fixed | 7 | 7 | 100% | 0 | 0 | 0 | 0 |
 | velocity-1.7.x | maven | `org.apache.velocity:velocity@1.7` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
-| velocity-1.6.x | maven | `org.apache.velocity:velocity@1.6.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| velocity-1.6.x | maven | `org.apache.velocity:velocity@1.6.4` | in progress | 2 | 1 | 50% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.9.x | maven | `org.yaml:snakeyaml@1.9` | in progress | 9 | 8 | 89% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.23.x | maven | `org.yaml:snakeyaml@1.23` | in progress | 9 | 8 | 89% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.19.x | maven | `org.yaml:snakeyaml@1.19` | in progress | 9 | 8 | 89% | 0 | 0 | 1 | 0 |
@@ -29,14 +29,14 @@ The latest patch view: every library at the latest upstream patch release, the v
 | snakeyaml-1.29.x | maven | `org.yaml:snakeyaml@1.29` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.28.x | maven | `org.yaml:snakeyaml@1.28` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.27.x | maven | `org.yaml:snakeyaml@1.27` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
-| snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.31.x | maven | `org.yaml:snakeyaml@1.31` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
 | snakeyaml-1.33.x | maven | `org.yaml:snakeyaml@1.33` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
 | jackson-2.19.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.19.4` | fixed | 16 | 16 | 100% | 0 | 0 | 0 | 0 |
 | jackson-2.15.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.15.4` | fixed | 15 | 15 | 100% | 0 | 0 | 0 | 0 |
 | c3p0-0.9.x | maven | `com.mchange:c3p0@0.9.5.5` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
 | bouncycastle-1.46.x | maven | `org.bouncycastle:bcmail-jdk15@1.46` | in progress | 4 | 2 | 50% | 10 | 0 | 2 | 0 |
-| jetty-9.2.x | maven | `org.eclipse.jetty:jetty-security@9.2.30.v20200428` | - | 0 | 0 | - | 1 | 0 | 0 | 0 |
+| jetty-9.2.x | maven | `org.eclipse.jetty:jetty-security@9.2.30.v20200428` | in progress | 8 | 7 | 88% | 1 | 0 | 1 | 0 |
 | httpcore5-5.3.x | maven | `org.apache.httpcomponents.core5:httpcore5-h2@5.3.6` | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 |
 | commons-configuration-1.9.x | maven | `commons-configuration:commons-configuration@1.9` | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 |
 | commons-configuration-1.1.x | maven | `commons-configuration:commons-configuration@1.1` | in progress | 9 | 7 | 78% | 4 | 0 | 2 | 0 |
@@ -47,7 +47,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | bouncycastle-1.70.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.70` | fixed | 6 | 6 | 100% | 0 | 0 | 0 | 0 |
 | bouncycastle-1.69.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.69` | fixed | 7 | 7 | 100% | 0 | 0 | 0 | 0 |
 | httpclient5-5.5.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.5.2` | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 |
-| httpclient5-5.4.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.4.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| httpclient5-5.4.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.4.4` | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 |
 | crypto-js-4.1.x | npm | `crypto-js@4.1.1` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
 | adm-zip-0.6.x | npm | `adm-zip@0.6.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | agent-base-7.1.x | npm | `agent-base@7.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -57,23 +57,23 @@ The latest patch view: every library at the latest upstream patch release, the v
 | annotated-types-0.8.x | pypi | `annotated-types==0.8.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ansi-regex-5.0.x | npm | `ansi-regex@5.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ansi-styles-4.3.x | npm | `ansi-styles@4.3.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ansible-core-2.16.x | pypi | `ansible-core==2.16.20` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ansible-core-2.16.x | pypi | `ansible-core==2.16.20` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | anyio-4.16.x | pypi | `anyio==4.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| apache-airflow-core-3.3.x | pypi | `apache-airflow-core==3.3.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| apache-airflow-providers-fab-1.5.x | pypi | `apache-airflow-providers-fab==1.5.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| apache-airflow-providers-ftp-3.7.x | pypi | `apache-airflow-providers-ftp==3.7.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| apache-airflow-providers-google-10.12.x | pypi | `apache-airflow-providers-google==10.12.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| apache-airflow-providers-http-5.5.x | pypi | `apache-airflow-providers-http==5.5.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| apache-airflow-core-3.3.x | pypi | `apache-airflow-core==3.3.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| apache-airflow-providers-fab-1.5.x | pypi | `apache-airflow-providers-fab==1.5.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| apache-airflow-providers-ftp-3.7.x | pypi | `apache-airflow-providers-ftp==3.7.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| apache-airflow-providers-google-10.12.x | pypi | `apache-airflow-providers-google==10.12.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| apache-airflow-providers-http-5.5.x | pypi | `apache-airflow-providers-http==5.5.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | autocommand-2.2.x | pypi | `autocommand==2.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | balanced-match-1.0.x | npm | `balanced-match@1.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | body-parser-1.20.x | npm | `body-parser@1.20.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brace-expansion-1.1.x | npm | `brace-expansion@1.1.22` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | braces-3.0.x | npm | `braces@3.0.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| brotli-1.1.x | pypi | `brotli==1.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| brotli-1.1.x | pypi | `brotli==1.1.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | cacheable-request-7.0.x | npm | `cacheable-request@7.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | certifi-2026.10.x | pypi | `certifi==2026.10.23` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| cffi-2.1.x | pypi | `cffi==2.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| cffi-2.1.x | pypi | `cffi==2.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | chalk-4.1.x | npm | `chalk@4.1.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | chardet-3.0.x | pypi | `chardet==3.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | charset-normalizer-3.5.x | pypi | `charset-normalizer==3.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -81,10 +81,10 @@ The latest patch view: every library at the latest upstream patch release, the v
 | color-convert-2.0.x | npm | `color-convert@2.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | color-name-1.1.x | npm | `color-name@1.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | compression-1.8.x | npm | `compression@1.8.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| cryptography-50.0.x | pypi | `cryptography==50.0.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| cssom-0.3.x | npm | `cssom@0.3.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| cryptography-50.0.x | pypi | `cryptography==50.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| cssom-0.3.x | npm | `cssom@0.3.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | datasets-5.0.x | pypi | `datasets==5.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| dbus-python-1.2.x | pypi | `dbus-python==1.2.18` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| dbus-python-1.2.x | pypi | `dbus-python==1.2.18` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | debug-2.6.x | npm | `debug@2.6.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | decode-uri-component-0.2.x | npm | `decode-uri-component@0.2.2` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | decorator-4.2.x | pypi | `decorator==4.2.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -95,13 +95,13 @@ The latest patch view: every library at the latest upstream patch release, the v
 | ecdsa-0.19.x | pypi | `ecdsa==0.19.2` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | ejs-3.1.x | npm | `ejs@3.1.10` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | emoji-regex-8.0.x | npm | `emoji-regex@8.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ethtool-0.14.x | pypi | `ethtool==0.14` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| fastapi-0.141.x | pypi | `fastapi==0.141.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ethtool-0.14.x | pypi | `ethtool==0.14` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| fastapi-0.141.x | pypi | `fastapi==0.141.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | flask-httpauth-4.8.x | pypi | `flask-httpauth==4.8.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | follow-redirects-1.16.x | npm | `follow-redirects@1.16.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| gdal-3.4.x | pypi | `gdal==3.4.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| gdal-3.4.x | pypi | `gdal==3.4.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | glob-7.2.x | npm | `glob@7.2.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| google-auth-2.62.x | pypi | `google-auth==2.62.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| google-auth-2.62.x | pypi | `google-auth==2.62.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | graceful-fs-4.2.x | npm | `graceful-fs@4.2.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | h11-0.16.x | pypi | `h11==0.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | handlebars-4.7.x | npm | `handlebars@4.7.10` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -114,7 +114,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | importlib-metadata-8.7.x | pypi | `importlib-metadata==8.7.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | inflect-7.3.x | pypi | `inflect==7.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | inherits-2.0.x | npm | `inherits@2.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| iniparse-0.4.x | pypi | `iniparse==0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| iniparse-0.4.x | pypi | `iniparse==0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ip-2.0.x | npm | `ip@2.0.1` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | ip-address-9.0.x | npm | `ip-address@9.0.5` | not fixed | 6 | 0 | 0% | 0 | 0 | 6 | 0 |
 | is-fullwidth-code-point-3.0.x | npm | `is-fullwidth-code-point@3.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -124,10 +124,10 @@ The latest patch view: every library at the latest upstream patch release, the v
 | jose-4.15.x | npm | `jose@4.15.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | json-schema-traverse-1.0.x | npm | `json-schema-traverse@1.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | kafka-python-2.0.x | pypi | `kafka-python==2.0.6` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
-| kerberos-1.3.x | pypi | `kerberos==1.3.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| langchain-community-0.4.x | pypi | `langchain-community==0.4.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| kerberos-1.3.x | pypi | `kerberos==1.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| langchain-community-0.4.x | pypi | `langchain-community==0.4.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | launch-editor-2.13.x | npm | `launch-editor@2.13.2` | not fixed | 4 | 0 | 0% | 0 | 0 | 4 | 0 |
-| litellm-1.85.x | pypi | `litellm==1.85.7` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| litellm-1.85.x | pypi | `litellm==1.85.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | lodash-4.17.x | npm | `lodash@4.17.23` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | lru-cache-10.4.x | npm | `lru-cache@10.4.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | markdown-3.10.x | pypi | `markdown==3.10.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -136,10 +136,10 @@ The latest patch view: every library at the latest upstream patch release, the v
 | mime-db-1.52.x | npm | `mime-db@1.52.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | minimatch-9.0.x | npm | `minimatch@9.0.9` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | minipass-3.3.x | npm | `minipass@3.3.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| mistune-3.1.x | pypi | `mistune==3.1.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| mistune-3.1.x | pypi | `mistune==3.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | mkdirp-1.0.x | npm | `mkdirp@1.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| mlflow-skinny-3.14.x | pypi | `mlflow-skinny==3.14.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| mlflow-tracing-3.18.x | pypi | `mlflow-tracing==3.18.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| mlflow-skinny-3.14.x | pypi | `mlflow-skinny==3.14.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| mlflow-tracing-3.18.x | pypi | `mlflow-tracing==3.18.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | more-itertools-10.8.x | pypi | `more-itertools==10.8.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ms-2.0.x | npm | `ms@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | msgpack-1.1.x | pypi | `msgpack==1.1.2` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
@@ -147,7 +147,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | negotiator-0.6.x | npm | `negotiator@0.6.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | node-forge-1.3.x | npm | `node-forge@1.3.3` | not fixed | 25 | 0 | 0% | 0 | 0 | 25 | 0 |
 | oauthlib-3.3.x | pypi | `oauthlib==3.3.1` | not fixed | 4 | 0 | 0% | 0 | 0 | 4 | 0 |
-| ollama-0.6.x | pypi | `ollama==0.6.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ollama-0.6.x | pypi | `ollama==0.6.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | opentelemetry-core-2.2.x | npm | `@opentelemetry/core@2.2.0` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | opentelemetry-resources-2.2.x | npm | `@opentelemetry/resources@2.2.0` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | packaging-26.3.x | pypi | `packaging==26.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -156,9 +156,9 @@ The latest patch view: every library at the latest upstream patch release, the v
 | pip-9.0.x | pypi | `pip==9.0.3` | not fixed | 9 | 0 | 0% | 0 | 0 | 9 | 0 |
 | piscina-4.8.x | npm | `piscina@4.8.0` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | platformdirs-4.4.x | pypi | `platformdirs==4.4.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ply-3.9.x | pypi | `ply==3.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ply-3.9.x | pypi | `ply==3.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | postcss-7.0.x | npm | `postcss@7.0.39` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
-| pretty-format-28.1.x | npm | `pretty-format@28.1.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pretty-format-28.1.x | npm | `pretty-format@28.1.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | promzard-2.0.x | npm | `promzard@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | protobuf-7.36.x | pypi | `protobuf==7.36.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | proxy-addr-2.0.x | npm | `proxy-addr@2.0.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -166,15 +166,15 @@ The latest patch view: every library at the latest upstream patch release, the v
 | pyasn1-0.6.x | pypi | `pyasn1==0.6.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pyasn1-modules-0.4.x | pypi | `pyasn1-modules==0.4.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pycparser-3.12.x | pypi | `pycparser==3.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pycrypto-2.6.x | pypi | `pycrypto==2.6.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pydantic-2.14.x | pypi | `pydantic==2.14.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pydantic-core-2.50.x | pypi | `pydantic-core==2.50.5` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pycrypto-2.6.x | pypi | `pycrypto==2.6.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pydantic-2.14.x | pypi | `pydantic==2.14.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pydantic-core-2.50.x | pypi | `pydantic-core==2.50.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pygments-2.21.x | pypi | `pygments==2.21.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pyinotify-0.9.x | pypi | `pyinotify==0.9.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pyinotify-0.9.x | pypi | `pyinotify==0.9.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pymdown-extensions-10.3.x | pypi | `pymdown-extensions==10.3.1` | not fixed | 4 | 0 | 0% | 0 | 0 | 4 | 0 |
 | pymupdf-1.28.x | pypi | `pymupdf==1.28.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pypdf-6.14.x | pypi | `pypdf==6.14.2` | not fixed | 32 | 0 | 0% | 0 | 0 | 32 | 0 |
-| pysocks-1.6.x | pypi | `pysocks==1.6.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| pysocks-1.6.x | pypi | `pysocks==1.6.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | python-dateutil-2.6.x | pypi | `python-dateutil==2.6.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | python-jose-3.5.x | pypi | `python-jose==3.5.0` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | pyyaml-6.0.x | pypi | `pyyaml==6.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -186,7 +186,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | semver-6.3.x | npm | `semver@6.3.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | serialize-javascript-6.0.x | npm | `serialize-javascript@6.0.2` | not fixed | 3 | 0 | 0% | 0 | 0 | 3 | 0 |
 | setuptools-39.2.x | pypi | `setuptools==39.2.0` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
-| shell-quote-1.8.x | npm | `shell-quote@1.8.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| shell-quote-1.8.x | npm | `shell-quote@1.8.4` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | signal-exit-4.1.x | npm | `signal-exit@4.1.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | sigstore-3.1.x | npm | `sigstore@3.1.0` | not fixed | 4 | 0 | 0% | 0 | 0 | 4 | 0 |
 | sigstore-verify-2.1.x | npm | `@sigstore/verify@2.1.1` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
@@ -201,16 +201,16 @@ The latest patch view: every library at the latest upstream patch release, the v
 | strip-ansi-6.0.x | npm | `strip-ansi@6.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | supports-color-7.2.x | npm | `supports-color@7.2.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tar-6.2.x | npm | `tar@6.2.1` | not fixed | 12 | 0 | 0% | 0 | 0 | 12 | 0 |
-| thrift-0.16.x | pypi | `thrift==0.16.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| thrift-0.16.x | pypi | `thrift==0.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tmp-0.0.x | npm | `tmp@0.0.33` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | tomli-2.4.x | pypi | `tomli==2.4.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| torchvision-0.20.x | pypi | `torchvision==0.20.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| transformers-4.48.x | pypi | `transformers==4.48.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| torchvision-0.20.x | pypi | `torchvision==0.20.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| transformers-4.48.x | pypi | `transformers==4.48.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tslib-1.14.x | npm | `tslib@1.14.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | typeguard-4.3.x | pypi | `typeguard==4.3.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | types-node-20.12.x | npm | `@types/node@20.12.14` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | typing-extensions-4.16.x | pypi | `typing-extensions==4.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ujson-5.10.x | pypi | `ujson==5.10.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ujson-5.10.x | pypi | `ujson==5.10.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | undici-7.30.x | npm | `undici@7.30.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | uri-js-4.4.x | npm | `uri-js@4.4.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | urllib3-1.24.x | pypi | `urllib3==1.24.3` | not fixed | 10 | 0 | 0% | 0 | 0 | 10 | 0 |
