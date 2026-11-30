@@ -1000,6 +1000,15 @@
       "first_seen": "2026-11-19T09:00:22Z"
     },
     {
+      "coordinate": "org.apache.cxf.karaf:apache-cxf@3.5.11.1-osera-00003",
+      "library": "org.apache.cxf.karaf:apache-cxf",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00003",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-11-30T12:03:45Z"
+    },
+    {
       "coordinate": "org.apache.cxf.services.xkms:cxf-services-xkms-features@3.5.11.1-osera-00001",
       "library": "org.apache.cxf.services.xkms:cxf-services-xkms-features",
       "base": "3.5.11",
@@ -1034,6 +1043,15 @@
       "released_with": "patch-cxf v3.5.11.1-osera-00002",
       "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
       "first_seen": "2026-11-19T08:56:44Z"
+    },
+    {
+      "coordinate": "org.apache.cxf:cxf-bom@3.5.11.1-osera-00003",
+      "library": "org.apache.cxf:cxf-bom",
+      "base": "3.5.11",
+      "kind": "BOM",
+      "released_with": "patch-cxf v3.5.11.1-osera-00003",
+      "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
+      "first_seen": "2026-11-30T12:03:45Z"
     },
     {
       "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00001",
