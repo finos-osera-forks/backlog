@@ -1117,6 +1117,15 @@
       "first_seen": "2026-11-30T13:40:40Z"
     },
     {
+      "coordinate": "org.apache.cxf:cxf-bom@3.5.11.1-osera-00006",
+      "library": "org.apache.cxf:cxf-bom",
+      "base": "3.5.11",
+      "kind": "BOM",
+      "released_with": "patch-cxf v3.5.11.1-osera-00006",
+      "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
+      "first_seen": "2026-12-01T09:32:27Z"
+    },
+    {
       "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00001",
       "library": "org.apache.cxf:cxf-parent",
       "base": "3.5.11",
