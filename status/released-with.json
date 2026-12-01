@@ -1198,6 +1198,15 @@
       "first_seen": "2026-12-01T08:49:03Z"
     },
     {
+      "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00007",
+      "library": "org.apache.cxf:cxf-parent",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00007",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T09:50:09Z"
+    },
+    {
       "coordinate": "org.apache.cxf:cxf@3.5.11.1-osera-00001",
       "library": "org.apache.cxf:cxf",
       "base": "3.5.11",
