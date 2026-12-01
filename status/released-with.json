@@ -1045,6 +1045,15 @@
       "first_seen": "2026-12-01T09:53:49Z"
     },
     {
+      "coordinate": "org.apache.cxf.karaf:apache-cxf@3.5.11.1-osera-00008",
+      "library": "org.apache.cxf.karaf:apache-cxf",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00008",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T10:57:22Z"
+    },
+    {
       "coordinate": "org.apache.cxf.services.xkms:cxf-services-xkms-features@3.5.11.1-osera-00001",
       "library": "org.apache.cxf.services.xkms:cxf-services-xkms-features",
       "base": "3.5.11",
@@ -1106,6 +1115,15 @@
       "released_with": "patch-cxf v3.5.11.1-osera-00007",
       "why": "the patched modules name it as their parent, a build needs it to resolve them",
       "first_seen": "2026-12-01T09:53:49Z"
+    },
+    {
+      "coordinate": "org.apache.cxf.services.xkms:cxf-services-xkms-features@3.5.11.1-osera-00008",
+      "library": "org.apache.cxf.services.xkms:cxf-services-xkms-features",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00008",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T10:57:22Z"
     },
     {
       "coordinate": "org.apache.cxf:cxf-bom@3.5.11.1-osera-00001",
@@ -1171,6 +1189,15 @@
       "first_seen": "2026-12-01T10:43:41Z"
     },
     {
+      "coordinate": "org.apache.cxf:cxf-bom@3.5.11.1-osera-00008",
+      "library": "org.apache.cxf:cxf-bom",
+      "base": "3.5.11",
+      "kind": "BOM",
+      "released_with": "patch-cxf v3.5.11.1-osera-00008",
+      "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
+      "first_seen": "2026-12-01T10:57:22Z"
+    },
+    {
       "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00001",
       "library": "org.apache.cxf:cxf-parent",
       "base": "3.5.11",
@@ -1232,6 +1259,15 @@
       "released_with": "patch-cxf v3.5.11.1-osera-00007",
       "why": "the patched modules name it as their parent, a build needs it to resolve them",
       "first_seen": "2026-12-01T09:50:09Z"
+    },
+    {
+      "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00008",
+      "library": "org.apache.cxf:cxf-parent",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00008",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T10:57:22Z"
     },
     {
       "coordinate": "org.apache.cxf:cxf@3.5.11.1-osera-00001",
