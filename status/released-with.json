@@ -1369,6 +1369,15 @@
       "first_seen": "2026-12-01T14:17:21Z"
     },
     {
+      "coordinate": "org.apache.cxf:cxf-parent@3.5.11.1-osera-00011",
+      "library": "org.apache.cxf:cxf-parent",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00011",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T15:35:18Z"
+    },
+    {
       "coordinate": "org.apache.cxf:cxf@3.5.11.1-osera-00001",
       "library": "org.apache.cxf:cxf",
       "base": "3.5.11",
@@ -1457,6 +1466,15 @@
       "released_with": "patch-cxf v3.5.11.1-osera-00010",
       "why": "the patched modules name it as their parent, a build needs it to resolve them",
       "first_seen": "2026-12-01T13:34:58Z"
+    },
+    {
+      "coordinate": "org.apache.cxf:cxf@3.5.11.1-osera-00011",
+      "library": "org.apache.cxf:cxf",
+      "base": "3.5.11",
+      "kind": "parent",
+      "released_with": "patch-cxf v3.5.11.1-osera-00011",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-01T15:35:18Z"
     },
     {
       "coordinate": "org.apache.httpcomponents.core5:httpcore5-parent@5.3.6.1-osera-00001",
