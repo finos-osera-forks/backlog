@@ -48,8 +48,16 @@
    "value": 7.5,
    "version": "3.1"
   },
+  "CVE-2023-34040": {
+   "value": 7.8,
+   "version": "3.1"
+  },
   "CVE-2023-34149": {
    "value": 6.5,
+   "version": "3.1"
+  },
+  "CVE-2023-3894": {
+   "value": 7.5,
    "version": "3.1"
   },
   "CVE-2023-41835": {
@@ -107,6 +115,10 @@
   "CVE-2025-8885": {
    "value": 6.3,
    "version": "4.0"
+  },
+  "CVE-2026-0603": {
+   "value": 8.3,
+   "version": "3.1"
   },
   "CVE-2026-104711": {
    "value": 9.8,
@@ -180,12 +192,24 @@
    "value": 8.8,
    "version": "4.0"
   },
+  "CVE-2026-34481": {
+   "value": 7.5,
+   "version": "3.1"
+  },
   "CVE-2026-40974": {
    "value": 9.8,
    "version": "3.1"
   },
   "CVE-2026-40975": {
    "value": 7.5,
+   "version": "3.1"
+  },
+  "CVE-2026-40987": {
+   "value": 7.1,
+   "version": "3.1"
+  },
+  "CVE-2026-40994": {
+   "value": 8.2,
    "version": "3.1"
   },
   "CVE-2026-40995": {
@@ -202,6 +226,22 @@
   },
   "CVE-2026-41000": {
    "value": 3.7,
+   "version": "3.1"
+  },
+  "CVE-2026-41715": {
+   "value": 6.1,
+   "version": "3.1"
+  },
+  "CVE-2026-41726": {
+   "value": 6.5,
+   "version": "3.1"
+  },
+  "CVE-2026-41727": {
+   "value": 6.5,
+   "version": "3.1"
+  },
+  "CVE-2026-41731": {
+   "value": 8.1,
    "version": "3.1"
   },
   "CVE-2026-44417": {
@@ -242,6 +282,10 @@
   },
   "CVE-2026-5598": {
    "value": 7.5,
+   "version": "3.1"
+  },
+  "CVE-2026-5795": {
+   "value": 7.4,
    "version": "3.1"
   },
   "CVE-2026-58059": {
@@ -371,7 +415,9 @@
   "CVE-2021-35516": "When reading a specially crafted 7Z archive, Compress can be made to allocate large amounts of memory that finally leads to an out of memory error even for very small inputs.",
   "CVE-2021-35517": "When reading a specially crafted TAR archive, Compress can be made to allocate large amounts of memory that finally leads to an out of memory error even for very small inputs.",
   "CVE-2021-36090": "When reading a specially crafted ZIP archive, Compress can be made to allocate large amounts of memory that finally leads to an out of memory error even for very small inputs.",
+  "CVE-2023-34040": "In Spring for Apache Kafka 3.0.9 and earlier and versions 2.9.10 and earlier, a possible deserialization attack vector existed, but only if unusual configuration was applied.",
   "CVE-2023-34149": "Allocation of Resources Without Limits or Throttling vulnerability in Apache Software Foundation Apache Struts.This issue affects Apache Struts: through 2.5.30, through 6.1.2.",
+  "CVE-2023-3894": "Those using jackson-dataformats-text to parse TOML data may be vulnerable to Denial of Service attacks (DOS).",
   "CVE-2023-41835": "When a Multipart request is performed but some of the fields exceed the maxStringLength limit, the upload files will remain in struts.multipart.saveDir even if the request has been denied.",
   "CVE-2023-46233": "crypto-js is a JavaScript library of crypto standards.",
   "CVE-2023-50164": "An attacker can manipulate file upload params to enable paths traversal and under some circumstances this can lead to uploading a malicious file which can be used to perform Remote Code Execution.",
@@ -386,6 +432,7 @@
   "CVE-2025-66675": "Denial of Service vulnerability in Apache Struts, file leak in multipart request processing causes disk exhaustion.",
   "CVE-2025-68493": "Missing XML Validation vulnerability in Apache Struts, Apache Struts.",
   "CVE-2025-8885": "Allocation of Resources Without Limits or Throttling vulnerability in Legion of the Bouncy Castle Inc.",
+  "CVE-2026-0603": "A flaw was found in Hibernate.",
   "CVE-2026-104711": "Improper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts.",
   "CVE-2026-104714": "Concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Apache Struts.",
   "CVE-2026-113602": "json-smart through 2.6.0 contains an input validation bypass vulnerability that allows attackers to evade strict-mode trailing-data checks by inserting a literal 0x1A character.",
@@ -404,12 +451,19 @@
   "CVE-2026-18040": "In Bouncy Castle for Java before 1.86, HQC leaked secret-derived data through two side channels: its GF(2^8) arithmetic used lookup tables indexed by field elements, making the cache line touched a function of the operand, and its fixed-we…",
   "CVE-2026-18660": "In Eclipse Jetty, across various versions of `jetty-server`, and `jetty-proxy`, the host whitelist/blacklist is case-sensitive, and would allow hosts through that only differ by case.",
   "CVE-2026-18661": "In Eclipse Jetty, across various versions of `jetty-annotations`, and `jetty-eeN-annotations`, the Jakarta Spec authoritative url-pattern rules for mixed `@ServletSecurity` annotation, and `web.xml` defined `security-constraint` on the sam…",
+  "CVE-2026-34481": "Apache Log4j's JsonTemplateLayout https://logging.apache.org/log4j/2.x/manual/json-template-layout.html , in versions up to and including 2.25.3, produces invalid JSON output when log events contain non-finite floating-point values (NaN, I…",
   "CVE-2026-40974": "Spring Boot's Cassandra auto-configuration does not perform hostname verification when establishing an SSL connection to Cassandra.",
   "CVE-2026-40975": "Values produced by ${random.value} are not suitable for use as secrets.",
+  "CVE-2026-40987": "A malicious or compromised FTP/SFTP/SMB server can write arbitrary files anywhere on the client filesystem (outside the configured local-directory) with attacker-controlled content.",
+  "CVE-2026-40994": "Wss4jSecurityInterceptor initialized its BSP (WS-I Basic Security Profile) compliance flag so that inbound validation disabled WSS4J BSP enforcement on RequestData.",
   "CVE-2026-40995": "X509AuthenticationProvider could issue a fully authenticated X509AuthenticationToken when a presented certificate mapped to UserDetails, without applying Spring Security's standard account lifecycle checks (disabled, locked, expired, or cr…",
   "CVE-2026-40996": "Wss4jSecurityInterceptor defaulted allowRSA15KeyTransportAlgorithm to true, overriding Apache WSS4J's safer default for validation RequestData.",
   "CVE-2026-40997": "Several Spring WS integration paths with Spring Security could surface detailed account state (for example locked or disabled user semantics) to remote SOAP clients through exception messages or callback outcomes, instead of failing with g…",
   "CVE-2026-41000": "Wss4jSecurityInterceptor did not consistently wire Apache WSS4J ReplayCache instances into RequestData for validation-time checks.",
+  "CVE-2026-41715": "In specific scenarios involving HTTP redirects from a secure to an insecure endpoint, the Reactor Netty HTTP client may leak credentials.",
+  "CVE-2026-41726": "When an application opts into DelegatingDeserializer, a producer can grow the consumer's heap without bound by sending records with unique random spring.kafka.serialization.selector header values, eventually causing GC thrash and OutOfMemo…",
+  "CVE-2026-41727": "Spring Kafka's retry topic infrastructure did not sufficiently validate user-controlled header values before acting on them.",
+  "CVE-2026-41731": "JsonKafkaHeaderMapper and the deprecated DefaultKafkaHeaderMapper matched type headers against trusted packages using a prefix check, meaning that trusting any package implicitly trusted all of its subpackages.",
   "CVE-2026-44417": "The fix for CVE-2025-48913: Apache CXF: Untrusted JMS configuration can lead to RCE was not complete, meaning that another path in the code might lead to code execution capabilities, if untrusted users are allowed to configure JMS for Apac…",
   "CVE-2026-47849": "Spring Data REST does not guard identifier (@Id) and version (@Version) properties against mutation via RFC 6902 JSON Patch (application/json-patch+json) requests.",
   "CVE-2026-47864": "SerializingHttpMessageConverter deserializes the body of incoming HTTP requests with a raw java.io.ObjectInputStream and no class filtering.",
@@ -420,6 +474,7 @@
   "CVE-2026-54517": "jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor.",
   "CVE-2026-54518": "jackson-databind contains the general-purpose data-binding functionality and tree-model for Jackson Data Processor.",
   "CVE-2026-5598": "Covert timing channel vulnerability in Legion of the Bouncy Castle Inc.",
+  "CVE-2026-5795": "In Eclipse Jetty, the class JASPIAuthenticator initiates the authentication checks, which set two ThreadLocal variable.",
   "CVE-2026-58059": "In Bouncy Castle for Java before 1.85, Quadratic-time escaping when stringifying X.500 distinguished names.",
   "CVE-2026-58060": "In Bouncy Castle for Java before 1.85, HSS public-key level count unbounded, enabling huge allocation on verify.",
   "CVE-2026-58061": "In Bouncy Castle for Java before 1.85, CCM-family modes write plaintext to caller buffer before tag check.",
@@ -463,7 +518,9 @@
   "CVE-2021-35516",
   "CVE-2021-35517",
   "CVE-2021-36090",
+  "CVE-2023-34040",
   "CVE-2023-34149",
+  "CVE-2023-3894",
   "CVE-2023-41835",
   "CVE-2023-46233",
   "CVE-2023-50164",
@@ -478,6 +535,7 @@
   "CVE-2025-66675",
   "CVE-2025-68493",
   "CVE-2025-8885",
+  "CVE-2026-0603",
   "CVE-2026-104711",
   "CVE-2026-104714",
   "CVE-2026-113602",
@@ -496,12 +554,19 @@
   "CVE-2026-18040",
   "CVE-2026-18660",
   "CVE-2026-18661",
+  "CVE-2026-34481",
   "CVE-2026-40974",
   "CVE-2026-40975",
+  "CVE-2026-40987",
+  "CVE-2026-40994",
   "CVE-2026-40995",
   "CVE-2026-40996",
   "CVE-2026-40997",
   "CVE-2026-41000",
+  "CVE-2026-41715",
+  "CVE-2026-41726",
+  "CVE-2026-41727",
+  "CVE-2026-41731",
   "CVE-2026-44417",
   "CVE-2026-47849",
   "CVE-2026-47864",
@@ -512,6 +577,7 @@
   "CVE-2026-54517",
   "CVE-2026-54518",
   "CVE-2026-5598",
+  "CVE-2026-5795",
   "CVE-2026-58059",
   "CVE-2026-58060",
   "CVE-2026-58061",
