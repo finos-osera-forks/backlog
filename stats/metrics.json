@@ -4482,6 +4482,66 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-140001",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140002",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140003",
+   "summary": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140004",
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140005",
+   "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140006",
+   "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+   "library": "minimatch",
+   "version": "9.0.9",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 5.4,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-115355",
    "summary": "Mistune: Path Traversal and XSS in Include directive",
    "library": "mistune",
@@ -6686,6 +6746,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-11-30T14:53:14Z",
+ "new_cves_as_of": "2026-12-02T12:00:08Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
