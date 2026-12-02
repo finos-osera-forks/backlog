@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-02T12:14:38Z. Written by the line manager reconciler.
+Generated 2026-12-02T12:29:12Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -220,7 +220,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | webargs-5.5.x | pypi | `webargs==5.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | webpack-dev-middleware-7.4.x | npm | `webpack-dev-middleware@7.4.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | webpack-dev-server-5.2.x | npm | `webpack-dev-server@5.2.7` | not fixed | 6 | 0 | 0% | 0 | 0 | 6 | 0 |
-| websocket-driver-0.7.x | npm | `websocket-driver@0.7.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| websocket-driver-0.7.x | npm | `websocket-driver@0.7.5` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
 | wheel-0.46.x | pypi | `wheel==0.46.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | which-2.0.x | npm | `which@2.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | wrap-ansi-7.0.x | npm | `wrap-ansi@7.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -395,7 +395,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | tmp | 0.0.33 | tmp-0.0.x | pulled in by a dependency (tmp@0.0.33) | open | 2 | 0 | 0% | 0 | 0 | 2 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | urllib3 | 1.24.3 | requests-2.20.x, urllib3-1.24.x | pulled in by a dependency on requests-2.20.x (requests@2.20.1) | open | 10 | 0 | 0% | 0 | 0 | 10 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | uuid | 8.3.2 | webpack-dev-server-5.2.x | pulled in by a dependency (sockjs@0.3.24) | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
-| websocket-driver | 0.7.5 | webpack-dev-server-5.2.x | pulled in by a dependency (faye-websocket@0.11.4) | open | 5 | 0 | 0% | 0 | 0 | 5 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
+| websocket-driver | 0.7.5 | webpack-dev-server-5.2.x, websocket-driver-0.7.x | pulled in by a dependency on webpack-dev-server-5.2.x (faye-websocket@0.11.4) | open | 5 | 0 | 0% | 0 | 0 | 5 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | ws | 8.17.1 | ws-8.17.x | pulled in by a dependency (ws@8.17.1) | open | 2 | 0 | 0% | 0 | 0 | 2 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | xerces:xercesImpl | 2.2.1 | commons-configuration-1.1.x | pulled in by a dependency (commons-configuration:commons-configuration@1.1) | open | 2 | 1 | 50% | 3 | 0 | 1 | 0 | 2.2.1.1-osera-00005 | 2.2.1.1-osera-00005 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | xerces:xercesImpl | 2.11.0 | spring-boot-2.7.x, spring-security-5.7.x | pulled in by a dependency (net.sourceforge.nekohtml:nekohtml@1.9.22) | open | 2 | 0 | 0% | 2 | 0 | 2 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
