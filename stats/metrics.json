@@ -4482,6 +4482,16 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-140009",
+   "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+   "library": "ws",
+   "version": "8.17.1",
+   "first_seen": "2026-12-02T15:30:05Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-137199",
    "summary": "cross-spawn: Command injection on Windows when spawning batch files",
    "library": "cross-spawn",
@@ -6766,6 +6776,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-02T13:00:07Z",
+ "new_cves_as_of": "2026-12-02T15:30:05Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
