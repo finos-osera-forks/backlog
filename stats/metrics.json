@@ -4482,6 +4482,26 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-137199",
+   "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+   "library": "cross-spawn",
+   "version": "7.0.6",
+   "first_seen": "2026-12-02T13:00:07Z",
+   "status": "open",
+   "cvss": 9.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140252",
+   "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-02T13:00:07Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
    "id": "CVE-2026-140001",
    "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
    "library": "websocket-driver",
@@ -6746,6 +6766,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-02T12:00:08Z",
+ "new_cves_as_of": "2026-12-02T13:00:07Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
