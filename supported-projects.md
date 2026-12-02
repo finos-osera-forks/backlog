@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-02T00:11:00Z. Written by the line manager reconciler.
+Generated 2026-12-02T03:03:50Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -54,11 +54,11 @@ The latest patch view: every library at the latest upstream patch release, the v
 | ajv-6.12.x | npm | `ajv@6.12.6` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | angular-common-19.2.x | npm | `@angular/common@19.2.25` | not fixed | 8 | 0 | 0% | 0 | 0 | 8 | 0 |
 | angular-router-19.2.x | npm | `@angular/router@19.2.25` | not fixed | 10 | 0 | 0% | 0 | 0 | 10 | 0 |
-| annotated-types-0.8.x | pypi | `annotated-types==0.8.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ansi-regex-5.0.x | npm | `ansi-regex@5.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ansi-styles-4.3.x | npm | `ansi-styles@4.3.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| annotated-types-0.8.x | pypi | `annotated-types==0.8.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ansi-regex-5.0.x | npm | `ansi-regex@5.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ansi-styles-4.3.x | npm | `ansi-styles@4.3.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ansible-core-2.16.x | pypi | `ansible-core==2.16.20` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| anyio-4.16.x | pypi | `anyio==4.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| anyio-4.16.x | pypi | `anyio==4.16.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | apache-airflow-core-3.3.x | pypi | `apache-airflow-core==3.3.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | apache-airflow-providers-fab-1.5.x | pypi | `apache-airflow-providers-fab==1.5.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | apache-airflow-providers-ftp-3.7.x | pypi | `apache-airflow-providers-ftp==3.7.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -66,8 +66,8 @@ The latest patch view: every library at the latest upstream patch release, the v
 | apache-airflow-providers-http-5.5.x | pypi | `apache-airflow-providers-http==5.5.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | autocommand-2.2.x | pypi | `autocommand==2.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| balanced-match-1.0.x | npm | `balanced-match@1.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| body-parser-1.20.x | npm | `body-parser@1.20.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| balanced-match-1.0.x | npm | `balanced-match@1.0.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| body-parser-1.20.x | npm | `body-parser@1.20.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brace-expansion-1.1.x | npm | `brace-expansion@1.1.22` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | braces-3.0.x | npm | `braces@3.0.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brotli-1.1.x | pypi | `brotli==1.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -75,9 +75,9 @@ The latest patch view: every library at the latest upstream patch release, the v
 | certifi-2026.10.x | pypi | `certifi==2026.10.23` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | cffi-2.1.x | pypi | `cffi==2.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | chalk-4.1.x | npm | `chalk@4.1.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| chardet-3.0.x | pypi | `chardet==3.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| chardet-3.0.x | pypi | `chardet==3.0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | charset-normalizer-3.5.x | pypi | `charset-normalizer==3.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| click-8.5.x | pypi | `click==8.5.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| click-8.5.x | pypi | `click==8.5.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | color-convert-2.0.x | npm | `color-convert@2.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | color-name-1.1.x | npm | `color-name@1.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | compression-1.8.x | npm | `compression@1.8.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
