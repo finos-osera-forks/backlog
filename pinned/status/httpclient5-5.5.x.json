@@ -1,9 +1,9 @@
 {
   "line": "httpclient5-5.5.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T10:06:13Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "fixed",
-  "chain": "complete",
+  "chain": "broken: 3 artifacts",
   "in_scope": 3,
   "fixed": [
     {
@@ -37,7 +37,10 @@
   "discrepancies": [
     "fixed, not in the backlog: CVE-2026-71290 on org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002",
     "promoted org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00001 is on base 5.4.4, the line has org.apache.httpcomponents.client5:httpclient5 at 5.5.2",
-    "promoted org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002 is on base 5.4.4, the line has org.apache.httpcomponents.client5:httpclient5 at 5.5.2"
+    "promoted org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002 is on base 5.4.4, the line has org.apache.httpcomponents.client5:httpclient5 at 5.5.2",
+    "CVE-2026-54399 on httpcore5 5.3.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-54428 on httpcore5-h2 5.3.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-64607 on httpclient5 5.5.2 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-httpclient5-5.5.x@2026.12.03"
 }

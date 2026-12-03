@@ -1,9 +1,9 @@
 {
   "line": "crypto-js-4.1.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "fixed",
-  "chain": "complete",
+  "chain": "broken: 1 artifact",
   "in_scope": 1,
   "fixed": [
     {
@@ -18,6 +18,8 @@
   "in_progress": [],
   "open": [],
   "not_remediable": [],
-  "discrepancies": [],
+  "discrepancies": [
+    "CVE-2023-46233 on crypto-js 4.1.2-osera-00001 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+  ],
   "consume": ""
 }

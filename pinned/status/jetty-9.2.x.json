@@ -1,9 +1,9 @@
 {
   "line": "jetty-9.2.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "in progress",
-  "chain": "complete",
+  "chain": "broken: 2 artifacts",
   "in_scope": 8,
   "fixed": [
     {
@@ -121,7 +121,14 @@
     "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00012 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428",
     "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00013 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428",
     "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00014 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428",
-    "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00015 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428"
+    "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00015 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428",
+    "CVE-2021-28165 on jetty-server 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2021-34428 on jetty-server 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2022-2047 on jetty-http 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2023-26048 on jetty-server 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2023-26049 on jetty-server 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2023-40167 on jetty-http 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2024-6763 on jetty-http 9.2.30.v20200428 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-jetty-9.2.x@2026.11.05"
 }
