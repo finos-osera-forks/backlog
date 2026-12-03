@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:43:05Z",
+  "generated_at": "2026-12-03T17:48:04Z",
   "feed_version": 341,
   "sets": [
     {
@@ -33669,10 +33669,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00002"
       ],
       "state": "held",
-      "held_since": "2026-11-27T14:42:55Z",
+      "held_since": "2026-12-03T17:48:04Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00002, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00002, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -33959,10 +33959,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-12-03T17:43:05Z",
+      "held_since": "2026-12-03T17:48:04Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -34075,10 +34075,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00009"
       ],
       "state": "held",
-      "held_since": "2026-11-27T15:32:54Z",
+      "held_since": "2026-12-03T17:48:04Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -100608,27 +100608,15 @@
         "org.springframework:spring-websocket@5.3.39.1-osera-00038"
       ],
       "state": "held",
-      "held_since": "2026-12-03T17:43:05Z",
+      "held_since": "2026-12-03T17:48:04Z",
       "reasons": [
         {
           "member": "org.springframework:spring-aop@5.3.39.1-osera-00038",
-          "why": "not promoted"
+          "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
         },
         {
           "member": "org.springframework:spring-aspects@5.3.39.1-osera-00038",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-context-support@5.3.39.1-osera-00038",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-instrument@5.3.39.1-osera-00038",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-webmvc@5.3.39.1-osera-00038",
-          "why": "not promoted"
+          "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
         },
         {
           "member": "org.springframework:spring-beans@5.3.39.1-osera-00038",
@@ -100636,6 +100624,10 @@
         },
         {
           "member": "org.springframework:spring-context-indexer@5.3.39.1-osera-00038",
+          "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
+        },
+        {
+          "member": "org.springframework:spring-context-support@5.3.39.1-osera-00038",
           "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
         },
         {
@@ -100652,6 +100644,10 @@
         },
         {
           "member": "org.springframework:spring-framework-bom@5.3.39.1-osera-00038",
+          "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
+        },
+        {
+          "member": "org.springframework:spring-instrument@5.3.39.1-osera-00038",
           "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
         },
         {
@@ -100696,6 +100692,10 @@
         },
         {
           "member": "org.springframework:spring-webflux@5.3.39.1-osera-00038",
+          "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
+        },
+        {
+          "member": "org.springframework:spring-webmvc@5.3.39.1-osera-00038",
           "why": "evidence chain not complete: upload: failed (uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne)"
         },
         {
