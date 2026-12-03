@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T09:55:35Z. Written by the line manager reconciler.
+Generated 2026-12-03T10:02:50Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -306,7 +306,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.apache.commons:commons-text | 1.8 | commons-text-1.8.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 1.8.1-osera-00002 | 1.8.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.commons:commons-text | 1.9 | commons-text-1.9.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 1.9.1-osera-00002 | 1.9.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.httpcomponents.client5:httpclient5 | 5.4.4 | httpclient5-5.4.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 5.4.4.1-osera-00002 | 5.4.4.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.apache.httpcomponents.client5:httpclient5 | 5.5.2 | httpclient5-5.5.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 5.5.2.1-osera-00001 | 5.5.2.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.httpcomponents.client5:httpclient5 | 5.5.2 | httpclient5-5.5.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 5.5.2.1-osera-00002 | 5.5.2.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.httpcomponents.core5:httpcore5 | 5.3.6 | httpclient5-5.4.x, httpclient5-5.5.x, httpcore5-5.3.x | own project on httpcore5-5.3.x (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 5.3.6.1-osera-00004 | 5.3.6.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.httpcomponents.core5:httpcore5-h2 | 5.3.6 | httpclient5-5.4.x, httpclient5-5.5.x, httpcore5-5.3.x | own project on httpcore5-5.3.x (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 5.3.6.1-osera-00004 | 5.3.6.1-osera-00004 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j-api | 2.17.2 | spring-boot-2.7.x | listed by the BOM at 2.17.2 (org.apache.logging.log4j:log4j-bom@2.17.2) | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
@@ -402,7 +402,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-569 libraries, 7190 patched version(s).
+571 libraries, 7192 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -789,6 +789,8 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.apache.cxf:cxf-tools-wsdlto-databinding-jaxb | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf:cxf-tools-wsdlto-frontend-javascript | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws | 3.5.11 | not listed by any line |  |  | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.httpcomponents.client5:httpclient5-cache | 5.5.2 | listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs | spring-boot-2.7.x, httpclient5-5.5.x, httpclient5-5.4.x |  | 5.5.2.1-osera-00002 | 5.5.2.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.httpcomponents.client5:httpclient5-fluent | 5.5.2 | listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs | spring-boot-2.7.x, httpclient5-5.5.x, httpclient5-5.4.x |  | 5.5.2.1-osera-00002 | 5.5.2.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j-1.2-api | 2.17.2 | listed by the BOM of spring-boot-2.7.x at 2.17.2 and log4j2-2.24.x at 2.24.3, not in their dependency graphs | spring-boot-2.7.x, log4j2-2.24.x |  | 2.17.2.1-osera-00001 2.17.2.1-osera-00002 2.17.2.1-osera-00003 2.17.2.1-osera-00004 2.17.2.1-osera-00005 2.17.2.1-osera-00006 | 2.17.2.1-osera-00006 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j-1.2-api | 2.24.3 | listed by the BOM of spring-boot-2.7.x at 2.17.2 and log4j2-2.24.x at 2.24.3, not in their dependency graphs | spring-boot-2.7.x, log4j2-2.24.x |  | 2.24.3.1-osera-00001 2.24.3.1-osera-00002 2.24.3.1-osera-00003 2.24.3.1-osera-00004 2.24.3.1-osera-00005 2.24.3.1-osera-00006 2.24.3.1-osera-00007 | 2.24.3.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j-api-test | 2.24.3 | listed by the BOM of log4j2-2.24.x at 2.24.3, not in its dependency graph | log4j2-2.24.x |  | 2.24.3.1-osera-00001 2.24.3.1-osera-00002 2.24.3.1-osera-00003 2.24.3.1-osera-00004 2.24.3.1-osera-00005 2.24.3.1-osera-00006 2.24.3.1-osera-00007 | 2.24.3.1-osera-00007 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
@@ -978,7 +980,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Released with the lines
 
-40 component(s), 950 patched version(s). Expected parts of a line release (REL-009), not unexpected uploads.
+41 component(s), 951 patched version(s). Expected parts of a line release (REL-009), not unexpected uploads.
 
 | name | version | kind | released with | why it is needed | patched_as | consumed | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1000,6 +1002,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.apache.cxf:cxf | 3.5.11 | parent | patch-cxf v3.5.11.1-osera-00011 | the patched modules name it as their parent, a build needs it to resolve them | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf:cxf-bom | 3.5.11 | BOM | patch-cxf v3.5.11.1-osera-00011 | pins the patched modules (REL-009: a pinning BOM releases again) | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.cxf:cxf-parent | 3.5.11 | parent | patch-cxf v3.5.11.1-osera-00011 | the patched modules name it as their parent, a build needs it to resolve them | 3.5.11.1-osera-00001 3.5.11.1-osera-00002 3.5.11.1-osera-00003 3.5.11.1-osera-00004 3.5.11.1-osera-00005 3.5.11.1-osera-00006 3.5.11.1-osera-00007 3.5.11.1-osera-00008 3.5.11.1-osera-00009 3.5.11.1-osera-00010 3.5.11.1-osera-00011 | 3.5.11.1-osera-00011 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.apache.httpcomponents.client5:httpclient5-parent | 5.5.2 | parent | patch-httpcomponents-client v5.5.2.1-osera-00002 | the patched modules name it as their parent, a build needs it to resolve them | 5.5.2.1-osera-00002 | 5.5.2.1-osera-00002 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.httpcomponents.core5:httpcore5-parent | 5.3.6 | parent | patch-httpcomponents-core v5.3.6.1-osera-00004 | the patched modules name it as their parent, a build needs it to resolve them | 5.3.6.1-osera-00001 5.3.6.1-osera-00002 5.3.6.1-osera-00003 5.3.6.1-osera-00004 | 5.3.6.1-osera-00004 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j | 2.17.2 | parent | patch-logging-log4j2 v2.17.2.1-osera-00006 | the patched modules name it as their parent, a build needs it to resolve them | 2.17.2.1-osera-00001 2.17.2.1-osera-00002 2.17.2.1-osera-00003 2.17.2.1-osera-00004 2.17.2.1-osera-00005 2.17.2.1-osera-00006 | 2.17.2.1-osera-00006 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.apache.logging.log4j:log4j | 2.24.3 | parent | patch-logging-log4j2 v2.24.3.1-osera-00007 | the patched modules name it as their parent, a build needs it to resolve them | 2.24.3.1-osera-00001 2.24.3.1-osera-00002 2.24.3.1-osera-00003 2.24.3.1-osera-00004 2.24.3.1-osera-00005 2.24.3.1-osera-00006 2.24.3.1-osera-00007 | 2.24.3.1-osera-00007 | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
