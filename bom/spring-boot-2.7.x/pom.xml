@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  The OSERA BOM of the spring-boot-2.7.x line, built 2026-12-03T14:23:04Z by the line manager.
+  The OSERA BOM of the spring-boot-2.7.x line, built 2026-12-03T15:16:55Z by the line manager.
   Every promoted patched version on the line, nothing else. Import it above the line's own dependency list.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.finos.osera</groupId>
   <artifactId>osera-bom-spring-boot-2.7.x</artifactId>
-  <version>2026.12.03.9</version>
+  <version>2026.12.03.10</version>
   <packaging>pom</packaging>
   <name>OSERA BOM for spring-boot-2.7.x</name>
   <dependencyManagement>
@@ -325,7 +325,7 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-aspects</artifactId>
-        <version>5.3.39.1-osera-00035</version>
+        <version>5.3.39.1-osera-00036</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -340,7 +340,7 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context-indexer</artifactId>
-        <version>5.3.39.1-osera-00035</version>
+        <version>5.3.39.1-osera-00036</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -360,7 +360,7 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-instrument</artifactId>
-        <version>5.3.39.1-osera-00035</version>
+        <version>5.3.39.1-osera-00036</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
