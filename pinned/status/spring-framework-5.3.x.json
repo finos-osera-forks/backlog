@@ -1,7 +1,7 @@
 {
   "line": "spring-framework-5.3.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T11:27:00Z",
+  "as_of": "2026-12-03T11:33:07Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 47,
@@ -503,5 +503,5 @@
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00034"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-framework-5.3.x@2026.12.03.3"
+  "consume": "org.finos.osera:osera-bom-spring-framework-5.3.x@2026.12.03.4"
 }
