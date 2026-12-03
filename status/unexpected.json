@@ -61717,6 +61717,18 @@
       "first_seen": "2026-11-20T13:53:11Z"
     },
     {
+      "coordinate": "net.minidev:json-smart@2.6.0.1-osera-00001",
+      "library": "net.minidev:json-smart",
+      "base": "2.6.0",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 2.4.11 and spring-security-5.7.x at 2.4.11, uploaded on 2.6.0",
+      "lines": [
+        "spring-boot-2.7.x",
+        "spring-security-5.7.x"
+      ],
+      "words": "net.minidev:json-smart@2.6.0.1-osera-00001: in the dependency graph of spring-boot-2.7.x at 2.4.11 and spring-security-5.7.x at 2.4.11, uploaded on 2.6.0",
+      "first_seen": "2026-12-03T12:48:01Z"
+    },
+    {
       "coordinate": "org.apache.activemq:activemq-all@5.14.5.1-osera-00001",
       "library": "org.apache.activemq:activemq-all",
       "base": "5.14.5",
