@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T12:48:01Z. Written by the line manager reconciler.
+Generated 2026-12-03T12:57:30Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -333,7 +333,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.eclipse.jetty:jetty-server | 9.2.30.v20200428 | jetty-9.2.x | own project (the anchor's group) | open | 5 | 4 | 80% | 1 | 0 | 1 | 0 | 9.2.30.v20200428-osera-00012 | 9.2.30.v20200428-osera-00012 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.eclipse.jetty:jetty-server | 9.4.58.v20250814 | spring-boot-2.7.x | listed by the BOM at 9.4.53.v20231009 (org.eclipse.jetty:jetty-bom@9.4.53.v20231009) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 9.4.58.v20250814-osera-00015 | 9.4.58.v20250814-osera-00015 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.lz4:lz4-java | 1.8.1 | lz4-java-1.8.x, spring-boot-2.7.x | own project on lz4-java-1.8.x (the anchor's group) | open | 7 | 0 | 0% | 0 | 0 | 7 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
-| org.springframework.amqp:spring-amqp | 2.4.17 | spring-boot-2.7.x | listed by the BOM at 2.4.17 | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2.4.17.1-osera-00002 | 2.4.17.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.springframework.amqp:spring-amqp | 2.4.17 | spring-boot-2.7.x | listed by the BOM at 2.4.17 | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.boot:spring-boot | 2.7.18 | spring-boot-2.7.x | own project (the anchor's group) | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 | 2.7.18.1-osera-00125 | 2.7.18.1-osera-00125 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.boot:spring-boot-autoconfigure | 2.7.18 | spring-boot-2.7.x | own project (the anchor's group) | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | org.springframework.boot:spring-boot-devtools | 2.7.18 | spring-boot-2.7.x | own project (the anchor's group) | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 | 2.7.18.1-osera-00125 | 2.7.18.1-osera-00125 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
@@ -402,7 +402,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-572 libraries, 7193 patched version(s).
+572 libraries, 7196 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -905,9 +905,9 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.hibernate:hibernate-spatial | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.hibernate:hibernate-testing | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.hibernate:hibernate-vibur | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.springframework.amqp:spring-rabbit-junit | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 | 2.4.17.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.springframework.amqp:spring-rabbit-stream | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 | 2.4.17.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
-| org.springframework.amqp:spring-rabbit-test | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 | 2.4.17.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.springframework.amqp:spring-rabbit-junit | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.springframework.amqp:spring-rabbit-stream | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.springframework.amqp:spring-rabbit-test | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.cloud:spring-cloud-gateway-server | 3.0.8 | not listed by any line |  |  | 3.0.8.1-osera-00001 3.0.8.1-osera-00002 | 3.0.8.1-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.data:spring-data-envers | 2.7.18 | listed by the BOM of spring-boot-2.7.x at 2.7.18, not in its dependency graph | spring-boot-2.7.x |  | 2.7.18.1-osera-00001 2.7.18.1-osera-00002 2.7.18.1-osera-00003 2.7.18.1-osera-00004 2.7.18.1-osera-00005 2.7.18.1-osera-00006 2.7.18.1-osera-00007 2.7.18.1-osera-00008 2.7.18.1-osera-00009 2.7.18.1-osera-00010 2.7.18.1-osera-00011 2.7.18.1-osera-00012 2.7.18.1-osera-00013 | 2.7.18.1-osera-00013 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.data:spring-data-geode | 2.7.18 | listed by the BOM of spring-boot-2.7.x at 2.7.18, not in its dependency graph | spring-boot-2.7.x |  | 2.7.18.1-osera-00001 2.7.18.1-osera-00002 2.7.18.1-osera-00003 2.7.18.1-osera-00004 2.7.18.1-osera-00005 2.7.18.1-osera-00006 2.7.18.1-osera-00007 2.7.18.1-osera-00008 2.7.18.1-osera-00009 2.7.18.1-osera-00010 2.7.18.1-osera-00011 2.7.18.1-osera-00012 2.7.18.1-osera-00013 | 2.7.18.1-osera-00013 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
