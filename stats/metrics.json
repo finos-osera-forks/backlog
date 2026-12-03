@@ -4482,6 +4482,196 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-140230",
+   "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140231",
+   "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140234",
+   "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140235",
+   "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140236",
+   "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140237",
+   "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 6.9,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140238",
+   "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140239",
+   "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140240",
+   "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140241",
+   "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140242",
+   "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140244",
+   "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140245",
+   "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140246",
+   "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140247",
+   "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140248",
+   "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140249",
+   "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140250",
+   "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140251",
+   "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
    "id": "CVE-2026-140099",
    "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
    "library": "node-forge",
@@ -6772,20 +6962,8 @@
    "status": "open",
    "cvss": 7.5,
    "cvss_version": "3.1"
-  },
-  {
-   "id": "CVE-2023-46233",
-   "summary": "crypto-js PBKDF2 1,000 times weaker than specified in 1993 and 1.3M times weaker than current standard",
-   "library": "crypto-js",
-   "version": "4.1.1",
-   "first_seen": "2026-11-02T22:31:56Z",
-   "status": "fixed",
-   "fixed_at": "2026-11-02T22:31:56Z",
-   "fixed_by": "crypto-js@4.1.2-osera-00001",
-   "cvss": 9.1,
-   "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-02T21:00:08Z",
+ "new_cves_as_of": "2026-12-03T08:00:03Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
