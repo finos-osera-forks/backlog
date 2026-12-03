@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T13:53:50Z. Written by the line manager reconciler.
+Generated 2026-12-03T13:59:27Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -65,59 +65,59 @@ The latest patch view: every library at the latest upstream patch release, the v
 | apache-airflow-providers-google-10.12.x | pypi | `apache-airflow-providers-google==10.12.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | apache-airflow-providers-http-5.5.x | pypi | `apache-airflow-providers-http==5.5.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | autocommand-2.2.x | pypi | `autocommand==2.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| balanced-match-1.0.x | npm | `balanced-match@1.0.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| body-parser-1.20.x | npm | `body-parser@1.20.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| backstage-errors-1.2.x | npm | `@backstage/errors@1.2.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| balanced-match-1.0.x | npm | `balanced-match@1.0.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| body-parser-1.20.x | npm | `body-parser@1.20.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brace-expansion-1.1.x | npm | `brace-expansion@1.1.22` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| braces-3.0.x | npm | `braces@3.0.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| braces-3.0.x | npm | `braces@3.0.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | brotli-1.1.x | pypi | `brotli==1.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| cacheable-request-7.0.x | npm | `cacheable-request@7.0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| cacheable-request-7.0.x | npm | `cacheable-request@7.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | certifi-2026.10.x | pypi | `certifi==2026.10.23` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | cffi-2.1.x | pypi | `cffi==2.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| chalk-4.1.x | npm | `chalk@4.1.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| chardet-3.0.x | pypi | `chardet==3.0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| charset-normalizer-3.5.x | pypi | `charset-normalizer==3.5.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| chalk-4.1.x | npm | `chalk@4.1.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| chardet-3.0.x | pypi | `chardet==3.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| charset-normalizer-3.5.x | pypi | `charset-normalizer==3.5.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | click-8.5.x | pypi | `click==8.5.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| color-convert-2.0.x | npm | `color-convert@2.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| color-convert-2.0.x | npm | `color-convert@2.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | color-name-1.1.x | npm | `color-name@1.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| compression-1.8.x | npm | `compression@1.8.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| compression-1.8.x | npm | `compression@1.8.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | cryptography-50.0.x | pypi | `cryptography==50.0.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| cssom-0.3.x | npm | `cssom@0.3.8` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| datasets-5.0.x | pypi | `datasets==5.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| cssom-0.3.x | npm | `cssom@0.3.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| datasets-5.0.x | pypi | `datasets==5.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | dbus-python-1.2.x | pypi | `dbus-python==1.2.18` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| debug-2.6.x | npm | `debug@2.6.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| decode-uri-component-0.2.x | npm | `decode-uri-component@0.2.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| debug-2.6.x | npm | `debug@2.6.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| decode-uri-component-0.2.x | npm | `decode-uri-component@0.2.2` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | decorator-4.2.x | pypi | `decorator==4.2.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| deepmerge-4.3.x | npm | `deepmerge@4.3.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| diff-5.2.x | npm | `diff@5.2.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| dnspython-2.8.x | pypi | `dnspython==2.8.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| deepmerge-4.3.x | npm | `deepmerge@4.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| diff-5.2.x | npm | `diff@5.2.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| dnspython-2.8.x | pypi | `dnspython==2.8.0` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
 | dulwich-1.2.x | pypi | `dulwich==1.2.21` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ecdsa-0.19.x | pypi | `ecdsa==0.19.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ejs-3.1.x | npm | `ejs@3.1.10` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ecdsa-0.19.x | pypi | `ecdsa==0.19.2` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
+| ejs-3.1.x | npm | `ejs@3.1.10` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | emoji-regex-8.0.x | npm | `emoji-regex@8.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ethtool-0.14.x | pypi | `ethtool==0.14` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | fastapi-0.141.x | pypi | `fastapi==0.141.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| flask-httpauth-4.8.x | pypi | `flask-httpauth==4.8.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| flask-httpauth-4.8.x | pypi | `flask-httpauth==4.8.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | follow-redirects-1.16.x | npm | `follow-redirects@1.16.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | gdal-3.4.x | pypi | `gdal==3.4.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| glob-7.2.x | npm | `glob@7.2.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| glob-7.2.x | npm | `glob@7.2.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | google-auth-2.62.x | pypi | `google-auth==2.62.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| graceful-fs-4.2.x | npm | `graceful-fs@4.2.12` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| graceful-fs-4.2.x | npm | `graceful-fs@4.2.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | h11-0.16.x | pypi | `h11==0.16.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | handlebars-4.7.x | npm | `handlebars@4.7.10` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | has-flag-4.0.x | npm | `has-flag@4.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| http-cache-semantics-4.1.x | npm | `http-cache-semantics@4.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| http-proxy-middleware-2.0.x | npm | `http-proxy-middleware@2.0.12` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| https-proxy-agent-7.0.x | npm | `https-proxy-agent@7.0.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| iconv-lite-0.6.x | npm | `iconv-lite@0.6.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| http-cache-semantics-4.1.x | npm | `http-cache-semantics@4.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| http-proxy-middleware-2.0.x | npm | `http-proxy-middleware@2.0.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| https-proxy-agent-7.0.x | npm | `https-proxy-agent@7.0.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| iconv-lite-0.6.x | npm | `iconv-lite@0.6.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | idna-2.5.x | pypi | `idna==2.5` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
-| importlib-metadata-8.7.x | pypi | `importlib-metadata==8.7.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| importlib-metadata-8.7.x | pypi | `importlib-metadata==8.7.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | inflect-7.3.x | pypi | `inflect==7.3.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| inherits-2.0.x | npm | `inherits@2.0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| inherits-2.0.x | npm | `inherits@2.0.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | iniparse-0.4.x | pypi | `iniparse==0.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ip-2.0.x | npm | `ip@2.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| ip-address-9.0.x | npm | `ip-address@9.0.5` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| is-fullwidth-code-point-3.0.x | npm | `is-fullwidth-code-point@3.0.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| ip-2.0.x | npm | `ip@2.0.1` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
+| ip-address-9.0.x | npm | `ip-address@9.0.5` | not fixed | 6 | 0 | 0% | 0 | 0 | 6 | 0 |
+| is-fullwidth-code-point-3.0.x | npm | `is-fullwidth-code-point@3.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | isexe-2.0.x | npm | `isexe@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | jest-util-29.7.x | npm | `jest-util@29.7.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | jinja2-3.1.x | pypi | `jinja2==3.1.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
