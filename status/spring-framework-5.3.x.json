@@ -1,7 +1,7 @@
 {
   "line": "spring-framework-5.3.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T15:15:07Z",
+  "as_of": "2026-12-03T15:18:42Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 47,
@@ -9,10 +9,10 @@
     {
       "cve": "CVE-2016-1000027",
       "library": "org.springframework:spring-web",
-      "coordinate": "org.springframework:spring-web@5.3.39.1-osera-00035",
-      "patch": "00035",
-      "named_by": "org.springframework:spring-web@5.3.39.1-osera-00035",
-      "at": "2026-12-03T12:34:05Z"
+      "coordinate": "org.springframework:spring-web@5.3.39.1-osera-00036",
+      "patch": "00036",
+      "named_by": "org.springframework:spring-web@5.3.39.1-osera-00036",
+      "at": "2026-12-03T15:18:42Z"
     },
     {
       "cve": "CVE-2024-38816",
@@ -57,10 +57,10 @@
     {
       "cve": "CVE-2024-38820",
       "library": "org.springframework:spring-web",
-      "coordinate": "org.springframework:spring-web@5.3.39.1-osera-00035",
-      "patch": "00035",
-      "named_by": "org.springframework:spring-web@5.3.39.1-osera-00035",
-      "at": "2026-12-03T12:34:05Z"
+      "coordinate": "org.springframework:spring-web@5.3.39.1-osera-00036",
+      "patch": "00036",
+      "named_by": "org.springframework:spring-web@5.3.39.1-osera-00036",
+      "at": "2026-12-03T15:18:42Z"
     },
     {
       "cve": "CVE-2025-22233",
@@ -385,6 +385,7 @@
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00016",
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00017",
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00018",
@@ -405,6 +406,7 @@
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2025-41249 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00017",
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00018",
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00019",
@@ -424,6 +426,7 @@
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-22735 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00016",
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00017",
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00018",
@@ -444,6 +447,7 @@
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-22740 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00029",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00030",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00031",
@@ -452,6 +456,7 @@
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00035",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00036",
+    "fixed, not in the backlog: CVE-2026-41840 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00016",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00017",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00018",
@@ -472,6 +477,7 @@
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00023",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00025",
@@ -502,6 +508,7 @@
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00036",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00025",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00026",
@@ -532,7 +539,8 @@
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00032",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00034",
-    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00035"
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00036"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-framework-5.3.x@2026.12.03.9"
+  "consume": "org.finos.osera:osera-bom-spring-framework-5.3.x@2026.12.03.10"
 }
