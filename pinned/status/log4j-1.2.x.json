@@ -1,9 +1,9 @@
 {
   "line": "log4j-1.2.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "fixed",
-  "chain": "complete",
+  "chain": "broken: 1 artifact",
   "in_scope": 6,
   "fixed": [
     {
@@ -61,7 +61,13 @@
   "discrepancies": [
     "fixed, not in the backlog: CVE-2020-9488 on log4j:log4j@1.2.17.1-osera-00006",
     "fixed, not in the backlog: CVE-2020-9488 on log4j:log4j@1.2.17.1-osera-00007",
-    "fixed, not in the backlog: CVE-2020-9488 on log4j:log4j@1.2.17.1-osera-00008"
+    "fixed, not in the backlog: CVE-2020-9488 on log4j:log4j@1.2.17.1-osera-00008",
+    "CVE-2019-17571 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2021-4104 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2022-23302 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2022-23305 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2022-23307 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2023-26464 on log4j 1.2.17 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-log4j-1.2.x@2026.11.05"
 }

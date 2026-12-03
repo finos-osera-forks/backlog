@@ -1,9 +1,9 @@
 {
   "line": "commons-configuration-1.9.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "fixed",
-  "chain": "complete",
+  "chain": "broken: 2 artifacts",
   "in_scope": 2,
   "fixed": [
     {
@@ -28,7 +28,9 @@
   "not_remediable": [],
   "discrepancies": [
     "promoted commons-configuration:commons-configuration@1.1.1-osera-00001 is on base 1.1, the line has commons-configuration:commons-configuration at 1.9",
-    "promoted commons-configuration:commons-configuration@1.1.1-osera-00002 is on base 1.1, the line has commons-configuration:commons-configuration at 1.9"
+    "promoted commons-configuration:commons-configuration@1.1.1-osera-00002 is on base 1.1, the line has commons-configuration:commons-configuration at 1.9",
+    "CVE-2025-46392 on commons-configuration 1.9 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2025-48924 on commons-lang 2.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-commons-configuration-1.9.x@2026.11.13"
 }

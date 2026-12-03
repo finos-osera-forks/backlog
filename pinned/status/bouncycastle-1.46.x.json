@@ -1,9 +1,9 @@
 {
   "line": "bouncycastle-1.46.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "in progress",
-  "chain": "complete",
+  "chain": "broken: 1 artifact",
   "in_scope": 4,
   "fixed": [
     {
@@ -485,7 +485,9 @@
     "fixed, not in the backlog: CVE-2026-97873 on org.bouncycastle:bcprov-jdk15@1.46.1-osera-00028",
     "fixed, not in the backlog: CVE-2026-97873 on org.bouncycastle:bcprov-jdk15@1.46.1-osera-00029",
     "fixed, not in the backlog: CVE-2026-97873 on org.bouncycastle:bcprov-jdk15@1.46.1-osera-00030",
-    "fixed, not in the backlog: CVE-2026-97873 on org.bouncycastle:bcprov-jdk15@1.46.1-osera-00031"
+    "fixed, not in the backlog: CVE-2026-97873 on org.bouncycastle:bcprov-jdk15@1.46.1-osera-00031",
+    "CVE-2016-1000338 on bcprov-jdk15 1.46 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2020-26939 on bcprov-jdk15 1.46 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-bouncycastle-1.46.x@2026.11.29"
 }

@@ -1,9 +1,9 @@
 {
   "line": "log4j2-2.24.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T14:46:58Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "fixed",
-  "chain": "complete",
+  "chain": "broken: 2 artifacts",
   "in_scope": 6,
   "fixed": [
     {
@@ -70,7 +70,13 @@
     "promoted org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00003 is on base 2.17.2, the line has org.apache.logging.log4j:log4j-core at 2.24.3",
     "promoted org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00004 is on base 2.17.2, the line has org.apache.logging.log4j:log4j-core at 2.24.3",
     "promoted org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00005 is on base 2.17.2, the line has org.apache.logging.log4j:log4j-core at 2.24.3",
-    "promoted org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00006 is on base 2.17.2, the line has org.apache.logging.log4j:log4j-core at 2.24.3"
+    "promoted org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00006 is on base 2.17.2, the line has org.apache.logging.log4j:log4j-core at 2.24.3",
+    "CVE-2025-68161 on log4j-core 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-34477 on log4j-core 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-34478 on log4j-core 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-34479 on log4j-core 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-34480 on log4j-core 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-49844 on log4j-api 2.24.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-log4j2-2.24.x@2026.12.03.2"
 }

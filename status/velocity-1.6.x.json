@@ -1,9 +1,9 @@
 {
   "line": "velocity-1.6.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "in progress",
-  "chain": "complete",
+  "chain": "broken: 1 artifact",
   "in_scope": 2,
   "fixed": [
     {
@@ -26,7 +26,8 @@
   "discrepancies": [
     "promoted commons-lang:commons-lang@2.6.1-osera-00001 is on base 2.6, the line has commons-lang:commons-lang at 2.4",
     "promoted org.apache.velocity:velocity@1.7.1-osera-00001 is on base 1.7, the line has org.apache.velocity:velocity at 1.6.4",
-    "promoted org.apache.velocity:velocity@1.7.1-osera-00002 is on base 1.7, the line has org.apache.velocity:velocity at 1.6.4"
+    "promoted org.apache.velocity:velocity@1.7.1-osera-00002 is on base 1.7, the line has org.apache.velocity:velocity at 1.6.4",
+    "CVE-2020-13936 on velocity 1.6.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-velocity-1.6.x@2026.11.05"
 }

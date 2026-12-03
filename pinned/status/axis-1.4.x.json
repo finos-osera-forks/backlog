@@ -1,9 +1,9 @@
 {
   "line": "axis-1.4.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T17:33:10Z",
   "status": "in progress",
-  "chain": "complete",
+  "chain": "broken: 1 artifact",
   "in_scope": 3,
   "fixed": [
     {
@@ -38,7 +38,9 @@
     "fixed, not in the backlog: CVE-2014-3596 on org.apache.axis:axis@1.4.1-osera-00003",
     "fixed, not in the backlog: CVE-2014-3596 on org.apache.axis:axis@1.4.1-osera-00004",
     "fixed, not in the backlog: CVE-2014-3596 on org.apache.axis:axis@1.4.1-osera-00005",
-    "fixed, not in the backlog: CVE-2026-90436 on org.apache.axis:axis@1.4.1-osera-00005"
+    "fixed, not in the backlog: CVE-2026-90436 on org.apache.axis:axis@1.4.1-osera-00005",
+    "CVE-2018-8032 on axis 1.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2023-40743 on axis 1.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
   "consume": "org.finos.osera:osera-bom-axis-1.4.x@2026.11.30"
 }
