@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T12:57:30Z. Written by the line manager reconciler.
+Generated 2026-12-03T13:22:24Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -402,7 +402,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 
 ## Libraries promoted, not in the backlog
 
-572 libraries, 7196 patched version(s).
+573 libraries, 7197 patched version(s).
 
 | name | base_version | reason | lines | same group on | patched_as | consumed | consumption_readiness | chain | files | evidence | signatures | document | producer | verdict | fork | tag | upload | tagger |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -905,6 +905,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | org.hibernate:hibernate-spatial | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.hibernate:hibernate-testing | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.hibernate:hibernate-vibur | 5.6.15.Final | listed by the BOM of spring-boot-2.7.x at 5.6.15.Final, not in its dependency graph | spring-boot-2.7.x |  | 5.6.15.Final-osera-00001 5.6.15.Final-osera-00002 | 5.6.15.Final-osera-00002 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
+| org.postgresql:postgresql | 42.3.10 | listed by the BOM of spring-boot-2.7.x at 42.3.8, not in its dependency graph | spring-boot-2.7.x |  | 42.3.10.1-osera-00001 | 42.3.10.1-osera-00001 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.amqp:spring-rabbit-junit | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.amqp:spring-rabbit-stream | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
 | org.springframework.amqp:spring-rabbit-test | 2.4.17 | listed by the BOM of spring-boot-2.7.x at 2.4.17, not in its dependency graph | spring-boot-2.7.x |  | 2.4.17.1-osera-00001 2.4.17.1-osera-00002 2.4.17.1-osera-00003 | 2.4.17.1-osera-00003 | ready | complete | OK | OK | OK | OK | OK | OK | OK | OK | OK | OK |
