@@ -1756,6 +1756,15 @@
       "first_seen": "2026-11-17T16:58:27Z"
     },
     {
+      "coordinate": "org.apache.logging.log4j:log4j@2.24.3.1-osera-00008",
+      "library": "org.apache.logging.log4j:log4j",
+      "base": "2.24.3",
+      "kind": "parent",
+      "released_with": "patch-logging-log4j2 v2.24.3.1-osera-00008",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-03T13:50:04Z"
+    },
+    {
       "coordinate": "org.apache.struts:struts2-parent@2.3.37.1-osera-00001",
       "library": "org.apache.struts:struts2-parent",
       "base": "2.3.37",
