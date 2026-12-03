@@ -85465,6 +85465,17 @@
       "first_seen": "2026-11-05T07:33:38Z"
     },
     {
+      "coordinate": "org.postgresql:postgresql@42.3.10.1-osera-00001",
+      "library": "org.postgresql:postgresql",
+      "base": "42.3.10",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 42.3.8, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.postgresql:postgresql@42.3.10.1-osera-00001: listed by the BOM of spring-boot-2.7.x at 42.3.8, not in its dependency graph",
+      "first_seen": "2026-12-03T13:22:24Z"
+    },
+    {
       "coordinate": "org.springframework.amqp:spring-rabbit-junit@2.4.17.1-osera-00001",
       "library": "org.springframework.amqp:spring-rabbit-junit",
       "base": "2.4.17",
