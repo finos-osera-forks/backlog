@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T04:44:01Z. Written by the line manager reconciler.
+Generated 2026-12-03T07:56:01Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -151,7 +151,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | opentelemetry-core-2.2.x | npm | `@opentelemetry/core@2.2.0` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | opentelemetry-resources-2.2.x | npm | `@opentelemetry/resources@2.2.0` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | packaging-26.3.x | pypi | `packaging==26.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| pacote-20.0.x | npm | `pacote@20.0.1` | not fixed | 8 | 0 | 0% | 0 | 0 | 8 | 0 |
+| pacote-20.0.x | npm | `pacote@20.0.1` | not fixed | 27 | 0 | 0% | 0 | 0 | 27 | 0 |
 | picomatch-2.3.x | npm | `picomatch@2.3.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pip-9.0.x | pypi | `pip==9.0.3` | not fixed | 9 | 0 | 0% | 0 | 0 | 9 | 0 |
 | piscina-4.8.x | npm | `piscina@4.8.0` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
@@ -391,7 +391,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | soupsieve | 2.9.2 | soupsieve-2.9.x | pulled in by a dependency (soupsieve@2.9.2) | open | 4 | 0 | 0% | 0 | 0 | 4 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | sqlparse | 0.3.1 | sqlparse-0.3.x | pulled in by a dependency (sqlparse@0.3.1) | open | 8 | 0 | 0% | 0 | 0 | 8 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | tar | 6.2.1 | tar-6.2.x | pulled in by a dependency (tar@6.2.1) | open | 12 | 0 | 0% | 0 | 0 | 12 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
-| tar | 7.5.23 | pacote-20.0.x, sigstore-3.1.x | pulled in by a dependency (cacache@19.0.1) | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
+| tar | 7.5.23 | pacote-20.0.x, sigstore-3.1.x | pulled in by a dependency (cacache@19.0.1) | open | 20 | 0 | 0% | 0 | 0 | 20 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | tmp | 0.0.33 | tmp-0.0.x | pulled in by a dependency (tmp@0.0.33) | open | 2 | 0 | 0% | 0 | 0 | 2 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | urllib3 | 1.24.3 | requests-2.20.x, urllib3-1.24.x | pulled in by a dependency on requests-2.20.x (requests@2.20.1) | open | 10 | 0 | 0% | 0 | 0 | 10 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
 | uuid | 8.3.2 | webpack-dev-server-5.2.x | pulled in by a dependency (sockjs@0.3.24) | open | 1 | 0 | 0% | 0 | 0 | 1 | 0 |  |  | not claimed |  |  |  |  |  |  |  |  |  |  |  |
