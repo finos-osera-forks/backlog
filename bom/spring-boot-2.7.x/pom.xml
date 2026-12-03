@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  The OSERA BOM of the spring-boot-2.7.x line, built 2026-12-03T12:59:49Z by the line manager.
+  The OSERA BOM of the spring-boot-2.7.x line, built 2026-12-03T14:16:17Z by the line manager.
   Every promoted patched version on the line, nothing else. Import it above the line's own dependency list.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.finos.osera</groupId>
   <artifactId>osera-bom-spring-boot-2.7.x</artifactId>
-  <version>2026.12.03.7</version>
+  <version>2026.12.03.8</version>
   <packaging>pom</packaging>
   <name>OSERA BOM for spring-boot-2.7.x</name>
   <dependencyManagement>
@@ -325,7 +325,7 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-aspects</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -335,7 +335,7 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -345,12 +345,12 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-context-support</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-core</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -380,12 +380,12 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-messaging</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-orm</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
@@ -395,17 +395,17 @@
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-r2dbc</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-test</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>
         <artifactId>spring-tx</artifactId>
-        <version>5.3.39.1-osera-00034</version>
+        <version>5.3.39.1-osera-00035</version>
       </dependency>
       <dependency>
         <groupId>org.springframework</groupId>

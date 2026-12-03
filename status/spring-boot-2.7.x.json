@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T13:50:04Z",
+  "as_of": "2026-12-03T14:14:27Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 196,
@@ -201,10 +201,10 @@
     {
       "cve": "CVE-2024-38820",
       "library": "org.springframework:spring-context",
-      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00034",
-      "patch": "00034",
-      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00034",
-      "at": "2026-12-03T11:23:29Z"
+      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00035",
+      "patch": "00035",
+      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00035",
+      "at": "2026-12-03T14:14:27Z"
     },
     {
       "cve": "CVE-2024-38820",
@@ -249,10 +249,10 @@
     {
       "cve": "CVE-2025-22233",
       "library": "org.springframework:spring-context",
-      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00034",
-      "patch": "00034",
-      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00034",
-      "at": "2026-12-03T11:23:29Z"
+      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00035",
+      "patch": "00035",
+      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00035",
+      "at": "2026-12-03T14:14:27Z"
     },
     {
       "cve": "CVE-2025-22235",
@@ -273,10 +273,10 @@
     {
       "cve": "CVE-2025-41249",
       "library": "org.springframework:spring-core",
-      "coordinate": "org.springframework:spring-core@5.3.39.1-osera-00034",
-      "patch": "00034",
-      "named_by": "org.springframework:spring-core@5.3.39.1-osera-00034",
-      "at": "2026-12-03T11:23:29Z"
+      "coordinate": "org.springframework:spring-core@5.3.39.1-osera-00035",
+      "patch": "00035",
+      "named_by": "org.springframework:spring-core@5.3.39.1-osera-00035",
+      "at": "2026-12-03T14:14:27Z"
     },
     {
       "cve": "CVE-2025-48734",
@@ -889,10 +889,10 @@
     {
       "cve": "CVE-2026-41848",
       "library": "org.springframework:spring-core",
-      "coordinate": "org.springframework:spring-core@5.3.39.1-osera-00034",
-      "patch": "00034",
-      "named_by": "org.springframework:spring-core@5.3.39.1-osera-00034",
-      "at": "2026-12-03T11:23:29Z"
+      "coordinate": "org.springframework:spring-core@5.3.39.1-osera-00035",
+      "patch": "00035",
+      "named_by": "org.springframework:spring-core@5.3.39.1-osera-00035",
+      "at": "2026-12-03T14:14:27Z"
     },
     {
       "cve": "CVE-2026-41849",
@@ -1414,6 +1414,7 @@
     "fixed, not in the backlog: CVE-2024-38820 on org.springframework:spring-core@5.3.39.1-osera-00032",
     "fixed, not in the backlog: CVE-2024-38820 on org.springframework:spring-core@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2024-38820 on org.springframework:spring-core@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2024-38820 on org.springframework:spring-core@5.3.39.1-osera-00035",
     "fixed, not in the backlog: CVE-2025-11143 on org.eclipse.jetty:jetty-http@9.4.58.v20250814-osera-00003",
     "fixed, not in the backlog: CVE-2025-11143 on org.eclipse.jetty:jetty-http@9.4.58.v20250814-osera-00004",
     "fixed, not in the backlog: CVE-2025-11143 on org.eclipse.jetty:jetty-http@9.4.58.v20250814-osera-00005",
@@ -1466,8 +1467,10 @@
     "fixed, not in the backlog: CVE-2025-22233 on org.springframework:spring-core@5.3.39.1-osera-00032",
     "fixed, not in the backlog: CVE-2025-22233 on org.springframework:spring-core@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2025-22233 on org.springframework:spring-core@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2025-22233 on org.springframework:spring-core@5.3.39.1-osera-00035",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-core@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-core@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-core@5.3.39.1-osera-00035",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00034",
     "fixed, not in the backlog: CVE-2025-41242 on org.springframework:spring-web@5.3.39.1-osera-00035",
@@ -1868,6 +1871,7 @@
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00032",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00033",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00035",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00080",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00081",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00082",
@@ -2815,5 +2819,5 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00004 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.03.7"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.03.8"
 }
