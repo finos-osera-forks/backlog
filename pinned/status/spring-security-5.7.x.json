@@ -1,7 +1,7 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:45:28Z",
+  "as_of": "2026-12-03T17:49:51Z",
   "status": "in progress",
   "chain": "broken: 7 artifacts",
   "in_scope": 73,
@@ -1592,6 +1592,7 @@
     "promoted org.springframework:spring-web@5.3.39.1-osera-00036 is on base 5.3.39, the line has org.springframework:spring-web at 5.3.29",
     "promoted org.springframework:spring-web@5.3.39.1-osera-00037 is on base 5.3.39, the line has org.springframework:spring-web at 5.3.29",
     "promoted org.springframework:spring-web@5.3.39.1-osera-00038 is on base 5.3.39, the line has org.springframework:spring-web at 5.3.29",
+    "promoted org.springframework:spring-web@5.3.39.1-osera-00039 is on base 5.3.39, the line has org.springframework:spring-web at 5.3.29",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00001 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00002 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00003 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
@@ -1615,5 +1616,5 @@
     "CVE-2026-102554 on guava 20.0 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-5588 on bcpkix-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-security-5.7.x@2026.12.03.13"
+  "consume": "org.finos.osera:osera-bom-spring-security-5.7.x@2026.12.03.14"
 }
