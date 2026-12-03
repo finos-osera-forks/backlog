@@ -1,7 +1,7 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T20:22:24Z",
+  "as_of": "2026-12-03T21:11:12Z",
   "status": "in progress",
   "chain": "broken: 18 artifacts",
   "in_scope": 56,
@@ -121,10 +121,10 @@
     {
       "cve": "CVE-2024-38820",
       "library": "org.springframework:spring-context",
-      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00039",
-      "at": "2026-12-03T17:45:28Z"
+      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2024-38820",
@@ -145,10 +145,10 @@
     {
       "cve": "CVE-2025-22233",
       "library": "org.springframework:spring-context",
-      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00039",
-      "at": "2026-12-03T17:45:28Z"
+      "coordinate": "org.springframework:spring-context@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-context@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2025-41249",
@@ -265,34 +265,34 @@
     {
       "cve": "CVE-2026-41849",
       "library": "org.springframework:spring-expression",
-      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "at": "2026-12-03T18:44:08Z"
+      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2026-41850",
       "library": "org.springframework:spring-expression",
-      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "at": "2026-12-03T18:44:08Z"
+      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2026-41851",
       "library": "org.springframework:spring-expression",
-      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "at": "2026-12-03T18:44:08Z"
+      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2026-41852",
       "library": "org.springframework:spring-expression",
-      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "patch": "00039",
-      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00039",
-      "at": "2026-12-03T18:44:08Z"
+      "coordinate": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "patch": "00040",
+      "named_by": "org.springframework:spring-expression@5.3.39.1-osera-00040",
+      "at": "2026-12-03T21:11:12Z"
     },
     {
       "cve": "CVE-2026-47838",
@@ -990,6 +990,7 @@
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00037",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00039",
+    "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00020",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00021",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00022",
@@ -1152,6 +1153,7 @@
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00037",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00039",
+    "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00018",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00019",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00020",
@@ -1708,5 +1710,5 @@
     "CVE-2026-91776 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-91777 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-security-5.7.x@2026.12.03.18"
+  "consume": "org.finos.osera:osera-bom-spring-security-5.7.x@2026.12.03.19"
 }
