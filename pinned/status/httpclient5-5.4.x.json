@@ -1,7 +1,7 @@
 {
   "line": "httpclient5-5.4.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-01T10:01:34Z",
+  "as_of": "2026-12-03T10:02:50Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 3,
@@ -30,6 +30,7 @@
   "discrepancies": [
     "fixed, not in the backlog: CVE-2026-71290 on org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
     "promoted org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00001 is on base 5.5.2, the line has org.apache.httpcomponents.client5:httpclient5 at 5.4.4",
+    "promoted org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002 is on base 5.5.2, the line has org.apache.httpcomponents.client5:httpclient5 at 5.4.4",
     "promoted org.apache.httpcomponents.core5:httpcore5-h2@5.3.6.1-osera-00001 is on base 5.3.6, the line has org.apache.httpcomponents.core5:httpcore5-h2 at 5.3.4",
     "promoted org.apache.httpcomponents.core5:httpcore5-h2@5.3.6.1-osera-00002 is on base 5.3.6, the line has org.apache.httpcomponents.core5:httpcore5-h2 at 5.3.4",
     "promoted org.apache.httpcomponents.core5:httpcore5-h2@5.3.6.1-osera-00003 is on base 5.3.6, the line has org.apache.httpcomponents.core5:httpcore5-h2 at 5.3.4",

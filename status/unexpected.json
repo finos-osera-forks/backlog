@@ -71893,6 +71893,32 @@
       "first_seen": "2026-12-01T14:37:24Z"
     },
     {
+      "coordinate": "org.apache.httpcomponents.client5:httpclient5-cache@5.5.2.1-osera-00002",
+      "library": "org.apache.httpcomponents.client5:httpclient5-cache",
+      "base": "5.5.2",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "httpclient5-5.5.x",
+        "httpclient5-5.4.x"
+      ],
+      "words": "org.apache.httpcomponents.client5:httpclient5-cache@5.5.2.1-osera-00002: listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs",
+      "first_seen": "2026-12-03T10:02:50Z"
+    },
+    {
+      "coordinate": "org.apache.httpcomponents.client5:httpclient5-fluent@5.5.2.1-osera-00002",
+      "library": "org.apache.httpcomponents.client5:httpclient5-fluent",
+      "base": "5.5.2",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs",
+      "lines": [
+        "spring-boot-2.7.x",
+        "httpclient5-5.5.x",
+        "httpclient5-5.4.x"
+      ],
+      "words": "org.apache.httpcomponents.client5:httpclient5-fluent@5.5.2.1-osera-00002: listed by the BOM of spring-boot-2.7.x at 5.1.4 and httpclient5-5.5.x at 5.5.2 and httpclient5-5.4.x at 5.4.4, not in their dependency graphs",
+      "first_seen": "2026-12-03T10:02:50Z"
+    },
+    {
       "coordinate": "org.apache.logging.log4j:log4j-1.2-api@2.17.2.1-osera-00001",
       "library": "org.apache.logging.log4j:log4j-1.2-api",
       "base": "2.17.2",
