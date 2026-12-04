@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-04T01:54:47Z. Written by the line manager reconciler.
+Generated 2026-12-04T01:57:51Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -32,23 +32,23 @@ The latest patch view: every library at the latest upstream patch release, the v
 | snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.31.x | maven | `org.yaml:snakeyaml@1.31` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
 | snakeyaml-1.33.x | maven | `org.yaml:snakeyaml@1.33` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
-| jackson-2.19.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.19.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| jackson-2.15.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.15.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| jackson-2.19.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.19.4` | fixed | 16 | 16 | 100% | 0 | 0 | 0 | 0 |
+| jackson-2.15.x | maven | `com.fasterxml.jackson.core:jackson-databind@2.15.4` | fixed | 15 | 15 | 100% | 0 | 0 | 0 | 0 |
 | c3p0-0.9.x | maven | `com.mchange:c3p0@0.9.5.5` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
-| bouncycastle-1.46.x | maven | `org.bouncycastle:bcmail-jdk15@1.46` | - | 0 | 0 | - | 10 | 0 | 0 | 0 |
-| jetty-9.2.x | maven | `org.eclipse.jetty:jetty-security@9.2.30.v20200428` | - | 0 | 0 | - | 1 | 0 | 0 | 0 |
+| bouncycastle-1.46.x | maven | `org.bouncycastle:bcmail-jdk15@1.46` | in progress | 4 | 2 | 50% | 10 | 0 | 2 | 0 |
+| jetty-9.2.x | maven | `org.eclipse.jetty:jetty-security@9.2.30.v20200428` | in progress | 8 | 7 | 88% | 1 | 0 | 1 | 0 |
 | httpcore5-5.3.x | maven | `org.apache.httpcomponents.core5:httpcore5-h2@5.3.6` | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 |
-| commons-configuration-1.9.x | maven | `commons-configuration:commons-configuration@1.9` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| commons-configuration-1.1.x | maven | `commons-configuration:commons-configuration@1.1` | - | 0 | 0 | - | 4 | 0 | 0 | 0 |
-| struts-1.3.x | maven | `org.apache.struts:struts-tiles@1.3.10` | - | 0 | 0 | - | 4 | 0 | 0 | 0 |
+| commons-configuration-1.9.x | maven | `commons-configuration:commons-configuration@1.9` | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 |
+| commons-configuration-1.1.x | maven | `commons-configuration:commons-configuration@1.1` | in progress | 9 | 7 | 78% | 4 | 0 | 2 | 0 |
+| struts-1.3.x | maven | `org.apache.struts:struts-tiles@1.3.10` | fixed | 4 | 4 | 100% | 4 | 0 | 0 | 0 |
 | mchange-commons-0.2.x | maven | `com.mchange:mchange-commons-java@0.2.20` | fixed | 2 | 2 | 100% | 0 | 0 | 0 | 0 |
 | log4j2-2.24.x | maven | `org.apache.logging.log4j:log4j-core@2.24.3` | fixed | 6 | 6 | 100% | 0 | 0 | 0 | 0 |
-| lz4-java-1.8.x | maven | `org.lz4:lz4-java@1.8.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| bouncycastle-1.70.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.70` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| bouncycastle-1.69.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.69` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| httpclient5-5.5.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.5.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| httpclient5-5.4.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.4.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| crypto-js-4.1.x | npm | `crypto-js@4.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| lz4-java-1.8.x | maven | `org.lz4:lz4-java@1.8.1` | in progress | 14 | 7 | 50% | 0 | 0 | 7 | 0 |
+| bouncycastle-1.70.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.70` | fixed | 6 | 6 | 100% | 0 | 0 | 0 | 0 |
+| bouncycastle-1.69.x | maven | `org.bouncycastle:bcpkix-jdk15on@1.69` | fixed | 7 | 7 | 100% | 0 | 0 | 0 | 0 |
+| httpclient5-5.5.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.5.2` | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 |
+| httpclient5-5.4.x | maven | `org.apache.httpcomponents.client5:httpclient5@5.4.4` | fixed | 3 | 3 | 100% | 0 | 0 | 0 | 0 |
+| crypto-js-4.1.x | npm | `crypto-js@4.1.1` | fixed | 1 | 1 | 100% | 0 | 0 | 0 | 0 |
 | adm-zip-0.6.x | npm | `adm-zip@0.6.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | agent-base-7.1.x | npm | `agent-base@7.1.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | ajv-6.12.x | npm | `ajv@6.12.6` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
@@ -182,24 +182,24 @@ The latest patch view: every library at the latest upstream patch release, the v
 | readable-stream-3.6.x | npm | `readable-stream@3.6.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | requests-2.20.x | pypi | `requests==2.20.1` | not fixed | 16 | 0 | 0% | 0 | 0 | 16 | 0 |
 | safe-buffer-5.2.x | npm | `safe-buffer@5.2.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| selenium-3.141.x | pypi | `selenium==3.141.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| semver-6.3.x | npm | `semver@6.3.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| serialize-javascript-6.0.x | npm | `serialize-javascript@6.0.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| selenium-3.141.x | pypi | `selenium==3.141.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| semver-6.3.x | npm | `semver@6.3.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| serialize-javascript-6.0.x | npm | `serialize-javascript@6.0.2` | not fixed | 3 | 0 | 0% | 0 | 0 | 3 | 0 |
 | setuptools-39.2.x | pypi | `setuptools==39.2.0` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
-| shell-quote-1.8.x | npm | `shell-quote@1.8.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| signal-exit-4.1.x | npm | `signal-exit@4.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| shell-quote-1.8.x | npm | `shell-quote@1.8.4` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
+| signal-exit-4.1.x | npm | `signal-exit@4.1.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | sigstore-3.1.x | npm | `sigstore@3.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | sigstore-verify-2.1.x | npm | `@sigstore/verify@2.1.1` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | six-1.11.x | pypi | `six==1.11.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | socket.io-parser-4.2.x | npm | `socket.io-parser@4.2.7` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| soupsieve-2.9.x | pypi | `soupsieve==2.9.2` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| source-map-0.6.x | npm | `source-map@0.6.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| source-map-js-1.2.x | npm | `source-map-js@1.2.4` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| sqlparse-0.3.x | pypi | `sqlparse==0.3.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| string-width-4.2.x | npm | `string-width@4.2.3` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| string_decoder-1.1.x | npm | `string_decoder@1.1.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| strip-ansi-6.0.x | npm | `strip-ansi@6.0.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| supports-color-7.2.x | npm | `supports-color@7.2.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| soupsieve-2.9.x | pypi | `soupsieve==2.9.2` | not fixed | 4 | 0 | 0% | 0 | 0 | 4 | 0 |
+| source-map-0.6.x | npm | `source-map@0.6.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| source-map-js-1.2.x | npm | `source-map-js@1.2.4` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| sqlparse-0.3.x | pypi | `sqlparse==0.3.1` | not fixed | 8 | 0 | 0% | 0 | 0 | 8 | 0 |
+| string-width-4.2.x | npm | `string-width@4.2.3` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| string_decoder-1.1.x | npm | `string_decoder@1.1.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| strip-ansi-6.0.x | npm | `strip-ansi@6.0.1` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| supports-color-7.2.x | npm | `supports-color@7.2.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tar-6.2.x | npm | `tar@6.2.1` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | thrift-0.16.x | pypi | `thrift==0.16.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | tmp-0.0.x | npm | `tmp@0.0.33` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
