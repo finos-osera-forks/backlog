@@ -1,9 +1,9 @@
 {
   "line": "lz4-java-1.8.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:33:10Z",
+  "as_of": "2026-12-04T13:50:09Z",
   "status": "in progress",
-  "chain": "broken: 1 artifact",
+  "chain": "complete",
   "in_scope": 14,
   "fixed": [
     {
@@ -98,14 +98,7 @@
   "discrepancies": [
     "issue #878 for CVE-2025-66566 is closed in backlog while the entry on org.lz4:lz4-java is open",
     "issue #884 for CVE-2026-106451 is closed in backlog while the entry on org.lz4:lz4-java is open",
-    "issue #906 for CVE-2026-59949 is closed in backlog while the entry on org.lz4:lz4-java is open",
-    "CVE-2025-66566 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-106449 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-106450 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-106451 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-106452 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-106453 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59949 on lz4-java 1.8.1 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+    "issue #906 for CVE-2026-59949 is closed in backlog while the entry on org.lz4:lz4-java is open"
   ],
   "consume": "org.finos.osera:osera-bom-lz4-java-1.8.x@2026.11.05"
 }

@@ -1,9 +1,9 @@
 {
   "line": "bouncycastle-1.70.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:33:10Z",
+  "as_of": "2026-12-04T13:50:09Z",
   "status": "fixed",
-  "chain": "broken: 2 artifacts",
+  "chain": "complete",
   "in_scope": 6,
   "fixed": [
     {
@@ -887,13 +887,7 @@
     "promoted org.bouncycastle:bcprov-jdk15on@1.69.1-osera-00035 is on base 1.69, the line has org.bouncycastle:bcprov-jdk15on at 1.70",
     "promoted org.bouncycastle:bcprov-jdk15on@1.69.1-osera-00036 is on base 1.69, the line has org.bouncycastle:bcprov-jdk15on at 1.70",
     "promoted org.bouncycastle:bcprov-jdk15on@1.69.1-osera-00037 is on base 1.69, the line has org.bouncycastle:bcprov-jdk15on at 1.70",
-    "promoted org.bouncycastle:bcprov-jdk15on@1.69.1-osera-00038 is on base 1.69, the line has org.bouncycastle:bcprov-jdk15on at 1.70",
-    "CVE-2023-33201 on bcprov-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2024-29857 on bcprov-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2024-30171 on bcprov-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2024-34447 on bcprov-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2025-8916 on bcpkix-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-5588 on bcpkix-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+    "promoted org.bouncycastle:bcprov-jdk15on@1.69.1-osera-00038 is on base 1.69, the line has org.bouncycastle:bcprov-jdk15on at 1.70"
   ],
   "consume": "org.finos.osera:osera-bom-bouncycastle-1.70.x@2026.11.12"
 }
