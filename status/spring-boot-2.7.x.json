@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-04T11:14:26Z",
+  "as_of": "2026-12-04T11:49:21Z",
   "status": "in progress",
   "chain": "broken: 56 artifacts",
   "in_scope": 197,
@@ -585,10 +585,10 @@
     {
       "cve": "CVE-2026-39304",
       "library": "org.apache.activemq:activemq-client",
-      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00001",
-      "patch": "00001",
-      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00001",
-      "at": "2026-12-04T09:44:53Z"
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
+      "patch": "00002",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
+      "at": "2026-12-04T11:49:21Z"
     },
     {
       "cve": "CVE-2026-40477",
@@ -1950,6 +1950,8 @@
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-34197 on org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
+    "fixed, not in the backlog: CVE-2026-40466 on org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00080",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00081",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00082",
@@ -3089,5 +3091,5 @@
     "CVE-2026-91777 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-9828 on logback-core 1.2.13 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.04.2"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.04.3"
 }
