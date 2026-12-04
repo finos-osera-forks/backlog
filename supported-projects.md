@@ -1,6 +1,6 @@
 # Supported projects
 
-Generated 2026-12-03T21:11:12Z. Written by the line manager reconciler.
+Generated 2026-12-04T01:42:34Z. Written by the line manager reconciler.
 
 The latest patch view: every library at the latest upstream patch release, the view the work follows. Every library and version the exchange maintains, ordered by library and then by version. A library that sits on more than one line is one row, with every line it belongs to named. For reporting only.
 
@@ -27,7 +27,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | snakeyaml-1.17.x | maven | `org.yaml:snakeyaml@1.17` | in progress | 9 | 8 | 89% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.16.x | maven | `org.yaml:snakeyaml@1.16` | in progress | 9 | 8 | 89% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.29.x | maven | `org.yaml:snakeyaml@1.29` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
-| snakeyaml-1.28.x | maven | `org.yaml:snakeyaml@1.28` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
+| snakeyaml-1.28.x | maven | `org.yaml:snakeyaml@1.28` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | snakeyaml-1.27.x | maven | `org.yaml:snakeyaml@1.27` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.26.x | maven | `org.yaml:snakeyaml@1.26` | in progress | 8 | 7 | 88% | 0 | 0 | 1 | 0 |
 | snakeyaml-1.31.x | maven | `org.yaml:snakeyaml@1.31` | fixed | 4 | 4 | 100% | 0 | 0 | 0 | 0 |
@@ -120,7 +120,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | is-fullwidth-code-point-3.0.x | npm | `is-fullwidth-code-point@3.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | isexe-2.0.x | npm | `isexe@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | jest-util-29.7.x | npm | `jest-util@29.7.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| jinja2-3.1.x | pypi | `jinja2==3.1.6` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| jinja2-3.1.x | pypi | `jinja2==3.1.6` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | jose-4.15.x | npm | `jose@4.15.9` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | json-schema-traverse-1.0.x | npm | `json-schema-traverse@1.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | kafka-python-2.0.x | pypi | `kafka-python==2.0.6` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
@@ -162,7 +162,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | promzard-2.0.x | npm | `promzard@2.0.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | protobuf-7.36.x | pypi | `protobuf==7.36.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | proxy-addr-2.0.x | npm | `proxy-addr@2.0.8` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
-| py-1.11.x | pypi | `py==1.11.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| py-1.11.x | pypi | `py==1.11.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pyasn1-0.6.x | pypi | `pyasn1==0.6.5` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pyasn1-modules-0.4.x | pypi | `pyasn1-modules==0.4.2` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | pycparser-3.12.x | pypi | `pycparser==3.12` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
@@ -187,7 +187,7 @@ The latest patch view: every library at the latest upstream patch release, the v
 | serialize-javascript-6.0.x | npm | `serialize-javascript@6.0.2` | not fixed | 3 | 0 | 0% | 0 | 0 | 3 | 0 |
 | setuptools-39.2.x | pypi | `setuptools==39.2.0` | not fixed | 5 | 0 | 0% | 0 | 0 | 5 | 0 |
 | shell-quote-1.8.x | npm | `shell-quote@1.8.4` | not fixed | 2 | 0 | 0% | 0 | 0 | 2 | 0 |
-| signal-exit-4.1.x | npm | `signal-exit@4.1.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
+| signal-exit-4.1.x | npm | `signal-exit@4.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | sigstore-3.1.x | npm | `sigstore@3.1.0` | - | 0 | 0 | - | 0 | 0 | 0 | 0 |
 | sigstore-verify-2.1.x | npm | `@sigstore/verify@2.1.1` | not fixed | 1 | 0 | 0% | 0 | 0 | 1 | 0 |
 | six-1.11.x | pypi | `six==1.11.0` | nothing in scope | 0 | 0 | - | 0 | 0 | 0 | 0 |
