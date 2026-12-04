@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-04T09:48:50Z",
+  "as_of": "2026-12-04T10:30:57Z",
   "status": "in progress",
   "chain": "broken: 44 artifacts",
-  "in_scope": 370,
+  "in_scope": 366,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -943,14 +943,6 @@
       "at": "2026-12-03T20:22:24Z"
     },
     {
-      "cve": "CVE-2026-47893",
-      "library": "org.springframework:spring-webflux",
-      "coordinate": "org.springframework:spring-webflux@5.3.39.1-osera-00040",
-      "patch": "00040",
-      "named_by": "org.springframework:spring-webflux@5.3.39.1-osera-00040",
-      "at": "2026-12-03T20:22:24Z"
-    },
-    {
       "cve": "CVE-2026-50193",
       "library": "com.fasterxml.jackson.core:jackson-databind",
       "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00019",
@@ -997,30 +989,6 @@
       "patch": "00039",
       "named_by": "org.bouncycastle:bcpkix-jdk15on@1.70.1-osera-00039",
       "at": "2026-11-12T12:36:42Z"
-    },
-    {
-      "cve": "CVE-2026-59286",
-      "library": "org.springframework.graphql:spring-graphql",
-      "coordinate": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
-      "patch": "00005",
-      "named_by": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
-      "at": "2026-11-05T08:33:00Z"
-    },
-    {
-      "cve": "CVE-2026-59288",
-      "library": "org.springframework.graphql:spring-graphql",
-      "coordinate": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
-      "patch": "00005",
-      "named_by": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
-      "at": "2026-11-05T08:33:00Z"
-    },
-    {
-      "cve": "CVE-2026-59313",
-      "library": "org.springframework:spring-webmvc",
-      "coordinate": "org.springframework:spring-webmvc@5.3.39.1-osera-00040",
-      "patch": "00040",
-      "named_by": "org.springframework:spring-webmvc@5.3.39.1-osera-00040",
-      "at": "2026-12-03T20:22:24Z"
     },
     {
       "cve": "CVE-2026-59889",
@@ -1518,10 +1486,6 @@
       "library": "com.fasterxml.jackson.core:jackson-databind"
     },
     {
-      "cve": "CVE-2026-19203",
-      "library": "org.eclipse.jetty:jetty-http"
-    },
-    {
       "cve": "CVE-2026-22732",
       "library": "org.springframework.security:spring-security-web"
     },
@@ -1884,6 +1848,10 @@
     {
       "cve": "CVE-2026-56819",
       "library": "io.netty:netty-codec-http2"
+    },
+    {
+      "cve": "CVE-2026-59281",
+      "library": "org.springframework:spring-web"
     },
     {
       "cve": "CVE-2026-59889",
@@ -2719,6 +2687,28 @@
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00019",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00020",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00021",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00022",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00024",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00025",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00026",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00027",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00028",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00029",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00030",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00031",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00032",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00033",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00036",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00037",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00038",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00039",
+    "fixed, not in the backlog: CVE-2026-47893 on org.springframework:spring-webflux@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00019",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00020",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00021",
@@ -2861,6 +2851,11 @@
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-59283 on org.springframework:spring-expression@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-59286 on org.springframework.graphql:spring-graphql@1.0.6.1-osera-00003",
+    "fixed, not in the backlog: CVE-2026-59286 on org.springframework.graphql:spring-graphql@1.0.6.1-osera-00004",
+    "fixed, not in the backlog: CVE-2026-59286 on org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
+    "fixed, not in the backlog: CVE-2026-59288 on org.springframework.graphql:spring-graphql@1.0.6.1-osera-00004",
+    "fixed, not in the backlog: CVE-2026-59288 on org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00018",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00019",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00020",
@@ -2884,6 +2879,29 @@
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-web@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00018",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00019",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00020",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00021",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00022",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00023",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00024",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00025",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00026",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00027",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00028",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00029",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00030",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00031",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00032",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00033",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00034",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00035",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00036",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00037",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00038",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00039",
+    "fixed, not in the backlog: CVE-2026-59313 on org.springframework:spring-webmvc@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-59639 on org.bouncycastle:bcpkix-jdk15on@1.70.1-osera-00012",
     "fixed, not in the backlog: CVE-2026-59639 on org.bouncycastle:bcpkix-jdk15on@1.70.1-osera-00013",
     "fixed, not in the backlog: CVE-2026-59639 on org.bouncycastle:bcpkix-jdk15on@1.70.1-osera-00014",
@@ -3845,16 +3863,12 @@
     "CVE-2026-41901 on thymeleaf-spring5 3.0.15.RELEASE is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-47884 on spring-webmvc 5.3.39 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-47892 on spring-webflux 5.3.39 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-47893 on spring-webflux 5.3.39 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-50193 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-54512 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-54513 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-54514 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-54515 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-5588 on bcpkix-jdk15on 1.70 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59286 on spring-graphql 1.0.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59288 on spring-graphql 1.0.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59313 on spring-webmvc 5.3.39 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-59889 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-61634 on amqp-client 5.14.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-63335 on amqp-client 5.14.3 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",

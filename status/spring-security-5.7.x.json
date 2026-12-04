@@ -1,10 +1,10 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T21:15:12Z",
+  "as_of": "2026-12-04T10:30:57Z",
   "status": "in progress",
   "chain": "broken: 18 artifacts",
-  "in_scope": 56,
+  "in_scope": 57,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -432,6 +432,10 @@
     {
       "cve": "CVE-2026-41694",
       "library": "org.springframework.security:spring-security-saml2-service-provider"
+    },
+    {
+      "cve": "CVE-2026-59281",
+      "library": "org.springframework:spring-web"
     }
   ],
   "not_remediable": [],
