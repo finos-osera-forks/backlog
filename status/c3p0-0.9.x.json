@@ -1,9 +1,9 @@
 {
   "line": "c3p0-0.9.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:33:10Z",
+  "as_of": "2026-12-04T13:50:09Z",
   "status": "fixed",
-  "chain": "broken: 2 artifacts",
+  "chain": "complete",
   "in_scope": 4,
   "fixed": [
     {
@@ -44,11 +44,7 @@
   "not_remediable": [],
   "discrepancies": [
     "fixed, not in the backlog: CVE-2026-55153 on com.mchange:c3p0@0.9.5.5.1-osera-00003",
-    "fixed, not in the backlog: CVE-2026-55153 on com.mchange:c3p0@0.9.5.5.1-osera-00004",
-    "CVE-2026-27727 on mchange-commons-java 0.2.20 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-27830 on c3p0 0.9.5.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-55153 on mchange-commons-java 0.2.20 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-55223 on c3p0 0.9.5.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+    "fixed, not in the backlog: CVE-2026-55153 on com.mchange:c3p0@0.9.5.5.1-osera-00004"
   ],
   "consume": "org.finos.osera:osera-bom-c3p0-0.9.x@2026.11.05"
 }

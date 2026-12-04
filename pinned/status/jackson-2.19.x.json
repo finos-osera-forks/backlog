@@ -1,9 +1,9 @@
 {
   "line": "jackson-2.19.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:33:10Z",
+  "as_of": "2026-12-04T13:50:09Z",
   "status": "fixed",
-  "chain": "broken: 2 artifacts",
+  "chain": "complete",
   "in_scope": 16,
   "fixed": [
     {
@@ -248,6 +248,7 @@
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00007 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00008 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00009 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
+    "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00010 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00011 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00012 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00013 is on base 2.13.5, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
@@ -291,23 +292,7 @@
     "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00010 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00011 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00012 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
-    "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00013 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4",
-    "CVE-2026-18401 on jackson-core 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-19032 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-54512 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-54513 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-54514 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-54515 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59888 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-59889 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-68494 on jackson-core 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-68497 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-77310 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-83557 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-89407 on jackson-core 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-89425 on jackson-core 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-91776 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
-    "CVE-2026-91777 on jackson-databind 2.19.4 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+    "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00013 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.19.4"
   ],
   "consume": "org.finos.osera:osera-bom-jackson-2.19.x@2026.11.29"
 }

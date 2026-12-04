@@ -1,9 +1,9 @@
 {
   "line": "commons-text-1.6.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T17:33:10Z",
+  "as_of": "2026-12-04T13:50:09Z",
   "status": "in progress",
-  "chain": "broken: 1 artifact",
+  "chain": "complete",
   "in_scope": 2,
   "fixed": [
     {
@@ -29,8 +29,7 @@
     "promoted org.apache.commons:commons-text@1.8.1-osera-00001 is on base 1.8, the line has org.apache.commons:commons-text at 1.6",
     "promoted org.apache.commons:commons-text@1.8.1-osera-00002 is on base 1.8, the line has org.apache.commons:commons-text at 1.6",
     "promoted org.apache.commons:commons-text@1.9.1-osera-00001 is on base 1.9, the line has org.apache.commons:commons-text at 1.6",
-    "promoted org.apache.commons:commons-text@1.9.1-osera-00002 is on base 1.9, the line has org.apache.commons:commons-text at 1.6",
-    "CVE-2022-42889 on commons-text 1.6 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
+    "promoted org.apache.commons:commons-text@1.9.1-osera-00002 is on base 1.9, the line has org.apache.commons:commons-text at 1.6"
   ],
   "consume": "org.finos.osera:osera-bom-commons-text-1.6.x@2026.11.04"
 }
