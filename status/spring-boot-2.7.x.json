@@ -1,9 +1,9 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-03T21:15:12Z",
+  "as_of": "2026-12-04T09:44:53Z",
   "status": "in progress",
-  "chain": "broken: 54 artifacts",
+  "chain": "broken: 56 artifacts",
   "in_scope": 196,
   "fixed": [
     {
@@ -573,6 +573,22 @@
       "patch": "00006",
       "named_by": "org.apache.logging.log4j:log4j-core@2.17.2.1-osera-00006",
       "at": "2026-11-05T13:19:38Z"
+    },
+    {
+      "cve": "CVE-2026-39304",
+      "library": "org.apache.activemq:activemq-broker",
+      "coordinate": "org.apache.activemq:activemq-broker@5.16.8.1-osera-00001",
+      "patch": "00001",
+      "named_by": "org.apache.activemq:activemq-broker@5.16.8.1-osera-00001",
+      "at": "2026-12-04T09:44:53Z"
+    },
+    {
+      "cve": "CVE-2026-39304",
+      "library": "org.apache.activemq:activemq-client",
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00001",
+      "patch": "00001",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00001",
+      "at": "2026-12-04T09:44:53Z"
     },
     {
       "cve": "CVE-2026-40477",
@@ -1336,14 +1352,6 @@
     {
       "cve": "CVE-2026-34477",
       "library": "org.apache.logging.log4j:log4j-core"
-    },
-    {
-      "cve": "CVE-2026-39304",
-      "library": "org.apache.activemq:activemq-broker"
-    },
-    {
-      "cve": "CVE-2026-39304",
-      "library": "org.apache.activemq:activemq-client"
     },
     {
       "cve": "CVE-2026-40466",
@@ -2990,6 +2998,8 @@
     "CVE-2026-27727 on mchange-commons-java 0.2.20 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-34479 on log4j-core 2.17.2 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-34480 on log4j-core 2.17.2 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-39304 on activemq-broker 5.16.8 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
+    "CVE-2026-39304 on activemq-client 5.16.8 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-40477 on thymeleaf 3.0.15.RELEASE is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-40477 on thymeleaf-spring5 3.0.15.RELEASE is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-40478 on thymeleaf 3.0.15.RELEASE is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
@@ -3075,5 +3085,5 @@
     "CVE-2026-91777 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-9828 on logback-core 1.2.13 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.03.22"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.04"
 }
