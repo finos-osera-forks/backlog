@@ -60825,6 +60825,17 @@
       "first_seen": "2026-12-04T14:21:36Z"
     },
     {
+      "coordinate": "dom4j:dom4j@1.6.1.1-osera-00003",
+      "library": "dom4j:dom4j",
+      "base": "1.6.1",
+      "reason": "in the dependency graph of commons-configuration-1.1.x at 1.4, uploaded on 1.6.1",
+      "lines": [
+        "commons-configuration-1.1.x"
+      ],
+      "words": "dom4j:dom4j@1.6.1.1-osera-00003: in the dependency graph of commons-configuration-1.1.x at 1.4, uploaded on 1.6.1",
+      "first_seen": "2026-12-04T14:35:13Z"
+    },
+    {
       "coordinate": "glob-parent@3.1.1-osera-00001",
       "library": "glob-parent",
       "base": "3.1.0",
