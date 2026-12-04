@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-04T12:23:26Z",
+  "as_of": "2026-12-04T12:29:41Z",
   "status": "in progress",
   "chain": "broken: 44 artifacts",
   "in_scope": 371,
@@ -3877,5 +3877,5 @@
     "CVE-2026-91776 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne",
     "CVE-2026-91777 on jackson-databind 2.13.5 is patched, the evidence chain is broken: uploaded by moderne-deploy, the registry says 04286468-7051-70f0-cb1b-21d1f23a9b84 for producer moderne"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.04.3"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.04.4"
 }
