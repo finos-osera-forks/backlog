@@ -991,6 +991,15 @@
       "first_seen": "2026-12-04T11:49:21Z"
     },
     {
+      "coordinate": "org.apache.activemq:activemq-parent@5.16.8.1-osera-00014",
+      "library": "org.apache.activemq:activemq-parent",
+      "base": "5.16.8",
+      "kind": "parent",
+      "released_with": "patch-activemq v5.16.8.1-osera-00014",
+      "why": "the patched modules name it as their parent, a build needs it to resolve them",
+      "first_seen": "2026-12-06T18:41:46Z"
+    },
+    {
       "coordinate": "org.apache.activemq:apache-activemq@5.14.5.1-osera-00001",
       "library": "org.apache.activemq:apache-activemq",
       "base": "5.14.5",
