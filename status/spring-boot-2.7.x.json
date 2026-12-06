@@ -1,9 +1,9 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-06T18:08:42Z",
+  "as_of": "2026-12-06T18:38:28Z",
   "status": "in progress",
-  "chain": "broken: 2 artifacts",
+  "chain": "broken: 1 artifact",
   "in_scope": 197,
   "fixed": [
     {
@@ -575,6 +575,14 @@
       "at": "2026-12-06T18:08:42Z"
     },
     {
+      "cve": "CVE-2026-33227",
+      "library": "org.apache.activemq:activemq-client",
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "patch": "00014",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "at": "2026-12-06T18:38:28Z"
+    },
+    {
       "cve": "CVE-2026-34197",
       "library": "org.apache.activemq:activemq-broker",
       "coordinate": "org.apache.activemq:activemq-broker@5.16.8.1-osera-00014",
@@ -609,10 +617,10 @@
     {
       "cve": "CVE-2026-39304",
       "library": "org.apache.activemq:activemq-client",
-      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
-      "patch": "00002",
-      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
-      "at": "2026-12-04T11:49:21Z"
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "patch": "00014",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "at": "2026-12-06T18:38:28Z"
     },
     {
       "cve": "CVE-2026-40466",
@@ -1143,12 +1151,28 @@
       "at": "2026-11-17T16:22:32Z"
     },
     {
+      "cve": "CVE-2026-50734",
+      "library": "org.apache.activemq:activemq-client",
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "patch": "00014",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "at": "2026-12-06T18:38:28Z"
+    },
+    {
       "cve": "CVE-2026-53917",
       "library": "org.apache.activemq:activemq-broker",
       "coordinate": "org.apache.activemq:activemq-broker@5.16.8.1-osera-00014",
       "patch": "00014",
       "named_by": "org.apache.activemq:activemq-broker@5.16.8.1-osera-00014",
       "at": "2026-12-06T18:08:42Z"
+    },
+    {
+      "cve": "CVE-2026-53917",
+      "library": "org.apache.activemq:activemq-client",
+      "coordinate": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "patch": "00014",
+      "named_by": "org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+      "at": "2026-12-06T18:38:28Z"
     },
     {
       "cve": "CVE-2026-54475",
@@ -1430,10 +1454,6 @@
       "library": "io.undertow:undertow-core"
     },
     {
-      "cve": "CVE-2026-33227",
-      "library": "org.apache.activemq:activemq-client"
-    },
-    {
       "cve": "CVE-2026-34477",
       "library": "org.apache.logging.log4j:log4j-core"
     },
@@ -1452,14 +1472,6 @@
     {
       "cve": "CVE-2026-49844",
       "library": "org.apache.logging.log4j:log4j-api"
-    },
-    {
-      "cve": "CVE-2026-50734",
-      "library": "org.apache.activemq:activemq-client"
-    },
-    {
-      "cve": "CVE-2026-53917",
-      "library": "org.apache.activemq:activemq-client"
     },
     {
       "cve": "CVE-2026-59281",
@@ -2005,7 +2017,9 @@
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-22745 on org.springframework:spring-core@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-34197 on org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
+    "fixed, not in the backlog: CVE-2026-34197 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-40466 on org.apache.activemq:activemq-client@5.16.8.1-osera-00002",
+    "fixed, not in the backlog: CVE-2026-40466 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00080",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00081",
     "fixed, not in the backlog: CVE-2026-40974 on org.springframework.boot:spring-boot-autoconfigure@2.7.18.1-osera-00082",
@@ -2097,6 +2111,8 @@
     "fixed, not in the backlog: CVE-2026-40975 on org.springframework.boot:spring-boot@2.7.18.1-osera-00123",
     "fixed, not in the backlog: CVE-2026-40975 on org.springframework.boot:spring-boot@2.7.18.1-osera-00124",
     "fixed, not in the backlog: CVE-2026-40975 on org.springframework.boot:spring-boot@2.7.18.1-osera-00125",
+    "fixed, not in the backlog: CVE-2026-41043 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+    "fixed, not in the backlog: CVE-2026-41044 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-41715 on io.projectreactor.netty:reactor-netty-http@1.0.48.1-osera-00002",
     "fixed, not in the backlog: CVE-2026-41715 on io.projectreactor.netty:reactor-netty-http@1.0.48.1-osera-00003",
     "fixed, not in the backlog: CVE-2026-41839 on org.springframework:spring-web@5.3.39.1-osera-00038",
@@ -2133,6 +2149,8 @@
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-41845 on org.springframework:spring-web@5.3.39.1-osera-00040",
     "fixed, not in the backlog: CVE-2026-41853 on org.springframework:spring-core@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-42588 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+    "fixed, not in the backlog: CVE-2026-45505 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00023",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00024",
     "fixed, not in the backlog: CVE-2026-47886 on org.springframework:spring-expression@5.3.39.1-osera-00025",
@@ -2172,7 +2190,10 @@
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00038",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00039",
     "fixed, not in the backlog: CVE-2026-47891 on org.springframework:spring-web@5.3.39.1-osera-00040",
+    "fixed, not in the backlog: CVE-2026-49270 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
+    "fixed, not in the backlog: CVE-2026-49434 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-50734 on org.apache.activemq:activemq-broker@5.16.8.1-osera-00014",
+    "fixed, not in the backlog: CVE-2026-54475 on org.apache.activemq:activemq-client@5.16.8.1-osera-00014",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00019",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00020",
     "fixed, not in the backlog: CVE-2026-58059 on org.bouncycastle:bcprov-jdk15on@1.70.1-osera-00021",
@@ -2988,8 +3009,7 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00003 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00004 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
-    "CVE-2026-113730 on ognl 3.1.29 is patched, the evidence chain is broken: CP-ACCT-001: files with approved uploader: 0 of 18; files without approved uploader: 18 (osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.sha1 (uploaded by moderne-deploy))",
-    "CVE-2026-39304 on activemq-client 5.16.8 is patched, the evidence chain is broken: CP-ACCT-001: files with approved uploader: 0 of 21; files without approved uploader: 21 (osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-cyclonedx.json (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-cyclonedx.json.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-cyclonedx.json.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-javadoc.jar (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-javadoc.jar.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-javadoc.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-sources.jar (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-sources.jar.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-sources.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.jar (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.jar.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.zip (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.zip.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002-tests.zip.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.jar (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.jar.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.pom (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.pom.asc (uploaded by moderne-deploy), osera-staging-maven/org/apache/activemq/activemq-client/5.16.8.1-osera-00002/activemq-client-5.16.8.1-osera-00002.pom.sha1 (uploaded by moderne-deploy))"
+    "CVE-2026-113730 on ognl 3.1.29 is patched, the evidence chain is broken: CP-ACCT-001: files with approved uploader: 0 of 18; files without approved uploader: 18 (osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.sha1 (uploaded by moderne-deploy))"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.06"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.06.2"
 }
