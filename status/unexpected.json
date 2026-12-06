@@ -60792,6 +60792,17 @@
       "first_seen": "2026-11-15T09:25:23Z"
     },
     {
+      "coordinate": "com.mysql:mysql-connector-j@8.0.33.1-osera-00002",
+      "library": "com.mysql:mysql-connector-j",
+      "base": "8.0.33",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 8.0.33, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "com.mysql:mysql-connector-j@8.0.33.1-osera-00002: listed by the BOM of spring-boot-2.7.x at 8.0.33, not in its dependency graph",
+      "first_seen": "2026-12-06T18:28:14Z"
+    },
+    {
       "coordinate": "commons-io:commons-io@2.6.1-osera-00001",
       "library": "commons-io:commons-io",
       "base": "2.6",
