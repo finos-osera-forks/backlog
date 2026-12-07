@@ -63995,6 +63995,17 @@
       "first_seen": "2026-12-07T21:10:28Z"
     },
     {
+      "coordinate": "org.apache.activemq:activemq-client@5.14.5.1-osera-00010",
+      "library": "org.apache.activemq:activemq-client",
+      "base": "5.14.5",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 5.16.8, uploaded on 5.14.5",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.apache.activemq:activemq-client@5.14.5.1-osera-00010: in the dependency graph of spring-boot-2.7.x at 5.16.8, uploaded on 5.14.5",
+      "first_seen": "2026-12-07T22:23:08Z"
+    },
+    {
       "coordinate": "org.apache.activemq:activemq-console@5.16.8.1-osera-00001",
       "library": "org.apache.activemq:activemq-console",
       "base": "5.16.8",
@@ -64501,6 +64512,17 @@
       "first_seen": "2026-12-07T21:13:48Z"
     },
     {
+      "coordinate": "org.apache.activemq:activemq-mqtt@5.14.5.1-osera-00010",
+      "library": "org.apache.activemq:activemq-mqtt",
+      "base": "5.14.5",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.apache.activemq:activemq-mqtt@5.14.5.1-osera-00010: listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "first_seen": "2026-12-07T22:23:08Z"
+    },
+    {
       "coordinate": "org.apache.activemq:activemq-mqtt@5.16.8.1-osera-00001",
       "library": "org.apache.activemq:activemq-mqtt",
       "base": "5.16.8",
@@ -64774,6 +64796,17 @@
       ],
       "words": "org.apache.activemq:activemq-osgi@5.14.5.1-osera-00009: listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
       "first_seen": "2026-12-07T21:13:48Z"
+    },
+    {
+      "coordinate": "org.apache.activemq:activemq-osgi@5.14.5.1-osera-00010",
+      "library": "org.apache.activemq:activemq-osgi",
+      "base": "5.14.5",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.apache.activemq:activemq-osgi@5.14.5.1-osera-00010: listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "first_seen": "2026-12-07T22:23:08Z"
     },
     {
       "coordinate": "org.apache.activemq:activemq-osgi@5.16.8.1-osera-00001",
