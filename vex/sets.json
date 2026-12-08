@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T03:01:04Z",
-  "feed_version": 345,
+  "generated_at": "2026-12-08T03:06:05Z",
+  "feed_version": 346,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -668,10 +668,11 @@
     },
     {
       "set": "finos-osera-forks/patch-activemq@v5.16.8.1-osera-00014",
-      "members": 40,
+      "members": 42,
       "coordinates": [
         "org.apache.activemq:activemq-all@5.14.5.1-osera-00014",
         "org.apache.activemq:activemq-all@5.16.8.1-osera-00014",
+        "org.apache.activemq:activemq-amqp@5.14.5.1-osera-00014",
         "org.apache.activemq:activemq-amqp@5.16.8.1-osera-00014",
         "org.apache.activemq:activemq-blueprint@5.16.8.1-osera-00014",
         "org.apache.activemq:activemq-broker@5.14.5.1-osera-00014",
@@ -706,13 +707,14 @@
         "org.apache.activemq:activemq-shiro@5.16.8.1-osera-00014",
         "org.apache.activemq:activemq-spring@5.14.5.1-osera-00014",
         "org.apache.activemq:activemq-spring@5.16.8.1-osera-00014",
+        "org.apache.activemq:activemq-stomp@5.14.5.1-osera-00014",
         "org.apache.activemq:activemq-stomp@5.16.8.1-osera-00014",
         "org.apache.activemq:activemq-web@5.14.5.1-osera-00014",
         "org.apache.activemq:activemq-web@5.16.8.1-osera-00014",
         "org.apache.activemq:apache-activemq@5.16.8.1-osera-00014"
       ],
       "state": "in the feed",
-      "statements": 278
+      "statements": 308
     },
     {
       "set": "finos-osera-forks/patch-assertj-core@v3.22.0.1-osera-00001",
@@ -10129,10 +10131,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00012"
       ],
       "state": "held",
-      "held_since": "2026-12-08T02:06:10Z",
+      "held_since": "2026-12-08T03:06:05Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00012, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00012, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
