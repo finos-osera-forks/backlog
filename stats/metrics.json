@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T11:26:17Z",
+ "as_of": "2026-12-08T11:56:07Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 649,
   "library_versions": 894,
-  "releases": 2340,
+  "releases": 2341,
   "forks": 107,
-  "artifacts": 19222,
-  "cves": 365,
-  "cve_statements": 8496,
-  "release_sets": 756,
+  "artifacts": 19223,
+  "cves": 366,
+  "cve_statements": 8498,
+  "release_sets": 757,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -32,7 +32,7 @@
   },
   {
    "date": "2026-12-08",
-   "count": 63
+   "count": 64
   }
  ],
  "top_cves": [
@@ -1465,9 +1465,9 @@
   {
    "library": "org.apache.commons:commons-compress",
    "ecosystem": "Java",
-   "releases": 6,
-   "latest": "1.21.1-osera-00001",
-   "fixed_entries": 16
+   "releases": 7,
+   "latest": "1.21.1-osera-00002",
+   "fixed_entries": 18
   },
   {
    "library": "org.apache.commons:commons-lang3",
