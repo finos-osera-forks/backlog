@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T02:56:04Z",
+ "as_of": "2026-12-08T03:26:04Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -11,9 +11,9 @@
   "library_versions": 893,
   "releases": 2336,
   "forks": 107,
-  "artifacts": 19171,
+  "artifacts": 19173,
   "cves": 361,
-  "cve_statements": 7662,
+  "cve_statements": 7692,
   "release_sets": 752,
   "undated_artifacts": 0
  },
@@ -32,7 +32,7 @@
   },
   {
    "date": "2026-12-08",
-   "count": 12
+   "count": 14
   }
  ],
  "top_cves": [
@@ -1253,9 +1253,9 @@
   {
    "library": "org.apache.activemq:activemq-amqp",
    "ecosystem": "Java",
-   "releases": 5,
+   "releases": 6,
    "latest": "5.16.8.1-osera-00014",
-   "fixed_entries": 20
+   "fixed_entries": 35
   },
   {
    "library": "org.apache.activemq:activemq-blueprint",
@@ -1435,9 +1435,9 @@
   {
    "library": "org.apache.activemq:activemq-stomp",
    "ecosystem": "Java",
-   "releases": 5,
+   "releases": 6,
    "latest": "5.16.8.1-osera-00014",
-   "fixed_entries": 20
+   "fixed_entries": 35
   },
   {
    "library": "org.apache.activemq:activemq-web",
