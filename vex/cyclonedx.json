@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 347,
+  "version": 348,
   "metadata": {
-    "timestamp": "2026-12-08T04:26:09Z",
+    "timestamp": "2026-12-08T05:21:08Z",
     "tools": {
       "components": [
         {
@@ -3016,6 +3016,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-all",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-all@5.16.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3090,6 +3101,17 @@
       "name": "activemq-amqp",
       "version": "5.14.5.1-osera-00016",
       "purl": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-amqp",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
     },
     {
       "type": "library",
@@ -3170,6 +3192,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-broker",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-broker@5.16.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3244,6 +3277,17 @@
       "name": "activemq-client",
       "version": "5.14.5.1-osera-00016",
       "purl": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-client",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
     },
     {
       "type": "library",
@@ -3324,6 +3368,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-jdbc-store",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.16.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3398,6 +3453,17 @@
       "name": "activemq-mqtt",
       "version": "5.14.5.1-osera-00016",
       "purl": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-mqtt",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
     },
     {
       "type": "library",
@@ -3478,6 +3544,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-openwire-legacy",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3519,6 +3596,17 @@
       "name": "activemq-osgi",
       "version": "5.14.5.1-osera-00016",
       "purl": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-osgi",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
     },
     {
       "type": "library",
@@ -3599,6 +3687,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-spring",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-spring@5.16.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3676,6 +3775,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-stomp",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.16.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -3750,6 +3860,17 @@
       "name": "activemq-web",
       "version": "5.14.5.1-osera-00016",
       "purl": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.activemq",
+      "name": "activemq-web",
+      "version": "5.14.5.1-osera-00017",
+      "purl": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
     },
     {
       "type": "library",
@@ -51513,6 +51634,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-all@5.16.8.1-osera-00001",
       "id": "CVE-2026-39304",
       "source": {
@@ -52861,6 +53450,474 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00017"
         }
       ]
     },
@@ -54217,6 +55274,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-broker@5.16.8.1-osera-00001",
       "id": "CVE-2026-39304",
       "source": {
@@ -55565,6 +57090,474 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00017"
         }
       ]
     },
@@ -56921,6 +58914,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-jdbc-store@5.16.8.1-osera-00001",
       "id": "CVE-2026-39304",
       "source": {
@@ -58269,6 +60730,474 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:09Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00017"
         }
       ]
     },
@@ -59625,6 +62554,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00001",
       "id": "CVE-2023-46604",
       "source": {
@@ -60531,6 +63928,474 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00017"
         }
       ]
     },
@@ -61887,6 +65752,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:24Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-spring@5.16.8.1-osera-00001",
       "id": "CVE-2026-39304",
       "source": {
@@ -63239,6 +67572,474 @@
       ]
     },
     {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T04:29:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-stomp@5.16.8.1-osera-00001",
       "id": "CVE-2026-39304",
       "source": {
@@ -64587,6 +69388,474 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-11775 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2018-11775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-11775"
+      },
+      "references": [
+        {
+          "id": "GHSA-m9w8-v359-9ffr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m9w8-v359-9ffr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-13920 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2020-13920",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13920"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgrx-xpv2-6vp4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgrx-xpv2-6vp4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-46604 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2023-46604",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46604"
+      },
+      "references": [
+        {
+          "id": "GHSA-crg9-44h2-xw35",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-crg9-44h2-xw35"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-27533 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2025-27533",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27533"
+      },
+      "references": [
+        {
+          "id": "GHSA-whxr-3p84-rf3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whxr-3p84-rf3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-66168 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2025-66168",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-66168"
+      },
+      "references": [
+        {
+          "id": "GHSA-c825-6ph3-4h84",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-c825-6ph3-4h84"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33227 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-33227",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33227"
+      },
+      "references": [
+        {
+          "id": "GHSA-h2h4-5m64-m273",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h2h4-5m64-m273"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-34197 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-34197",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+      },
+      "references": [
+        {
+          "id": "GHSA-rxpj-7qvf-xv32",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rxpj-7qvf-xv32"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-39304 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-39304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39304"
+      },
+      "references": [
+        {
+          "id": "GHSA-5568-6qcg-g7fx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5568-6qcg-g7fx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40466 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-40466",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40466"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3w2-mpp5-92gm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3w2-mpp5-92gm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41043 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41043",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41043"
+      },
+      "references": [
+        {
+          "id": "GHSA-2jp3-2923-9h52",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2jp3-2923-9h52"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41044 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-41044",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41044"
+      },
+      "references": [
+        {
+          "id": "GHSA-mr6m-xj7v-3cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mr6m-xj7v-3cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-42588 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-42588",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42588"
+      },
+      "references": [
+        {
+          "id": "GHSA-hg6c-8mvr-jqc9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hg6c-8mvr-jqc9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45505 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-45505",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45505"
+      },
+      "references": [
+        {
+          "id": "GHSA-v853-w46p-fv2h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v853-w46p-fv2h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49270 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49270"
+      },
+      "references": [
+        {
+          "id": "GHSA-hf52-78x8-6w3w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hf52-78x8-6w3w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49434 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-49434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49434"
+      },
+      "references": [
+        {
+          "id": "GHSA-h5gm-rvw6-2xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h5gm-rvw6-2xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50734 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-50734",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50734"
+      },
+      "references": [
+        {
+          "id": "GHSA-7259-vf48-52q3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7259-vf48-52q3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-53917 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-53917",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53917"
+      },
+      "references": [
+        {
+          "id": "GHSA-f77w-px59-cqf5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f77w-px59-cqf5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54475 on pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017",
+      "id": "CVE-2026-54475",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54475"
+      },
+      "references": [
+        {
+          "id": "GHSA-mhp6-f224-j2c3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mhp6-f224-j2c3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T05:12:31Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00017"
         }
       ]
     },
