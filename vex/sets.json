@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:31:04Z",
-  "feed_version": 342,
+  "generated_at": "2026-12-08T00:36:11Z",
+  "feed_version": 343,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -2774,6 +2774,15 @@
       ],
       "state": "in the feed",
       "statements": 5
+    },
+    {
+      "set": "finos-osera-forks/patch-commons-compress@v1.21.1-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "org.apache.commons:commons-compress@1.21.1-osera-00001"
+      ],
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "finos-osera-forks/patch-commons-configuration@v1.1.1-osera-00001",
@@ -9844,10 +9853,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00008"
       ],
       "state": "held",
-      "held_since": "2026-12-08T00:31:04Z",
+      "held_since": "2026-12-08T00:36:11Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
