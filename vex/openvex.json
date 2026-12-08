@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-08T00:36:11Z",
-  "version": 343,
+  "last_updated": "2026-12-08T01:56:06Z",
+  "version": 344,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -22088,6 +22088,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48924",
+        "aliases": [
+          "GHSA-j288-q9x7-2f5v"
+        ]
+      },
+      "timestamp": "2026-12-08T01:48:57Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.commons/commons-lang3@3.8.1.1-osera-00001"
         }
       ],
       "status": "fixed",
