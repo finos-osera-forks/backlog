@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08T04:56:24Z",
+ "as_of": "2026-12-08T05:56:03Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 649,
   "library_versions": 893,
-  "releases": 2337,
+  "releases": 2338,
   "forks": 107,
-  "artifacts": 19185,
-  "cves": 362,
-  "cve_statements": 7879,
-  "release_sets": 753,
+  "artifacts": 19197,
+  "cves": 363,
+  "cve_statements": 8077,
+  "release_sets": 754,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -32,7 +32,7 @@
   },
   {
    "date": "2026-12-08",
-   "count": 26
+   "count": 38
   }
  ],
  "top_cves": [
@@ -1246,16 +1246,16 @@
   {
    "library": "org.apache.activemq:activemq-all",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-amqp",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-blueprint",
@@ -1267,9 +1267,9 @@
   {
    "library": "org.apache.activemq:activemq-broker",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-camel",
@@ -1281,9 +1281,9 @@
   {
    "library": "org.apache.activemq:activemq-client",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-console",
@@ -1309,9 +1309,9 @@
   {
    "library": "org.apache.activemq:activemq-jdbc-store",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-jms-pool",
@@ -1351,9 +1351,9 @@
   {
    "library": "org.apache.activemq:activemq-mqtt",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-openwire-generator",
@@ -1365,22 +1365,22 @@
   {
    "library": "org.apache.activemq:activemq-openwire-legacy",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 35
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 53
   },
   {
    "library": "org.apache.activemq:activemq-osgi",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-parent",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
    "fixed_entries": 0
   },
   {
@@ -1428,23 +1428,23 @@
   {
    "library": "org.apache.activemq:activemq-spring",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-stomp",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:activemq-web",
    "ecosystem": "Java",
-   "releases": 7,
-   "latest": "5.14.5.1-osera-00016",
-   "fixed_entries": 52
+   "releases": 8,
+   "latest": "5.14.5.1-osera-00017",
+   "fixed_entries": 70
   },
   {
    "library": "org.apache.activemq:apache-activemq",
