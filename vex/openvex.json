@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-08T01:56:06Z",
-  "version": 344,
+  "last_updated": "2026-12-08T02:06:10Z",
+  "version": 345,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -18098,6 +18098,246 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-39304",
         "aliases": [
           "GHSA-5568-6qcg-g7fx"
@@ -18738,6 +18978,246 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-39304",
         "aliases": [
           "GHSA-5568-6qcg-g7fx"
@@ -19051,6 +19531,246 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00014"
         }
       ],
       "status": "fixed",
@@ -19378,6 +20098,246 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-39304",
         "aliases": [
           "GHSA-5568-6qcg-g7fx"
@@ -19691,6 +20651,246 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:33Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00014"
         }
       ],
       "status": "fixed",
@@ -20018,6 +21218,246 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:37Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2023-46604",
         "aliases": [
           "GHSA-crg9-44h2-xw35"
@@ -20059,6 +21499,246 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00014"
         }
       ],
       "status": "fixed",
@@ -20379,6 +22059,246 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00014"
         }
       ],
       "status": "fixed",
@@ -21019,6 +22939,246 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11775",
+        "aliases": [
+          "GHSA-m9w8-v359-9ffr"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-46604",
+        "aliases": [
+          "GHSA-crg9-44h2-xw35"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27533",
+        "aliases": [
+          "GHSA-whxr-3p84-rf3c"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33227",
+        "aliases": [
+          "GHSA-h2h4-5m64-m273"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-34197",
+        "aliases": [
+          "GHSA-rxpj-7qvf-xv32"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39304",
+        "aliases": [
+          "GHSA-5568-6qcg-g7fx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40466",
+        "aliases": [
+          "GHSA-w3w2-mpp5-92gm"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41044",
+        "aliases": [
+          "GHSA-mr6m-xj7v-3cv3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42588",
+        "aliases": [
+          "GHSA-hg6c-8mvr-jqc9"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45505",
+        "aliases": [
+          "GHSA-v853-w46p-fv2h"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49270",
+        "aliases": [
+          "GHSA-hf52-78x8-6w3w"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49434",
+        "aliases": [
+          "GHSA-h5gm-rvw6-2xpx"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50734",
+        "aliases": [
+          "GHSA-7259-vf48-52q3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53917",
+        "aliases": [
+          "GHSA-f77w-px59-cqf5"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54475",
+        "aliases": [
+          "GHSA-mhp6-f224-j2c3"
+        ]
+      },
+      "timestamp": "2026-12-08T01:58:38Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00014"
         }
       ],
       "status": "fixed",
