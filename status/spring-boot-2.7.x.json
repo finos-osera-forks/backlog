@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-08T11:26:58Z",
+  "as_of": "2026-12-08T23:14:49Z",
   "status": "in progress",
   "chain": "broken: 1 artifact",
-  "in_scope": 197,
+  "in_scope": 196,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -1448,10 +1448,6 @@
     {
       "cve": "CVE-2026-106453",
       "library": "org.lz4:lz4-java"
-    },
-    {
-      "cve": "CVE-2026-133325",
-      "library": "org.apache.tomcat.embed:tomcat-embed-core"
     },
     {
       "cve": "CVE-2026-22746",
