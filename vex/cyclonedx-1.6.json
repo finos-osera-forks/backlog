@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 350,
+  "version": 351,
   "metadata": {
-    "timestamp": "2026-12-08T07:31:27Z",
+    "timestamp": "2026-12-08T11:31:12Z",
     "tools": {
       "components": [
         {
@@ -4319,6 +4319,17 @@
       "name": "commons-compress",
       "version": "1.21.1-osera-00001",
       "purl": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.commons",
+      "name": "commons-compress",
+      "version": "1.21.1-osera-00002",
+      "purl": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002"
     },
     {
       "type": "library",
@@ -82733,6 +82744,58 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-25710 on pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002",
+      "id": "CVE-2024-25710",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25710"
+      },
+      "references": [
+        {
+          "id": "GHSA-4g9r-vxhx-9pgx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4g9r-vxhx-9pgx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T11:26:47Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-26308 on pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002",
+      "id": "CVE-2024-26308",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-26308"
+      },
+      "references": [
+        {
+          "id": "GHSA-4265-ccf5-phj5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4265-ccf5-phj5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-08T11:26:47Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.commons/commons-compress@1.21.1-osera-00002"
         }
       ]
     },
