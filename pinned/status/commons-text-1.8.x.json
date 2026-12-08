@@ -1,7 +1,7 @@
 {
   "line": "commons-text-1.8.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-04T13:50:09Z",
+  "as_of": "2026-12-08T01:47:43Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 2,
@@ -24,6 +24,7 @@
   ],
   "not_remediable": [],
   "discrepancies": [
+    "promoted org.apache.commons:commons-lang3@3.8.1.1-osera-00001 is on base 3.8.1, the line has org.apache.commons:commons-lang3 at 3.9",
     "promoted org.apache.commons:commons-text@1.6.1-osera-00001 is on base 1.6, the line has org.apache.commons:commons-text at 1.8",
     "promoted org.apache.commons:commons-text@1.6.1-osera-00002 is on base 1.6, the line has org.apache.commons:commons-text at 1.8",
     "promoted org.apache.commons:commons-text@1.7.1-osera-00001 is on base 1.7, the line has org.apache.commons:commons-text at 1.8",
