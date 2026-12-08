@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-08T06:25:44Z",
+  "as_of": "2026-12-08T11:26:58Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 371,
@@ -137,10 +137,18 @@
     {
       "cve": "CVE-2024-25710",
       "library": "org.apache.commons:commons-compress",
-      "coordinate": "org.apache.commons:commons-compress@1.21.1-osera-00001",
-      "patch": "00001",
-      "named_by": "org.apache.commons:commons-compress@1.21.1-osera-00001",
-      "at": "2026-12-08T00:31:23Z"
+      "coordinate": "org.apache.commons:commons-compress@1.21.1-osera-00002",
+      "patch": "00002",
+      "named_by": "org.apache.commons:commons-compress@1.21.1-osera-00002",
+      "at": "2026-12-08T11:26:58Z"
+    },
+    {
+      "cve": "CVE-2024-26308",
+      "library": "org.apache.commons:commons-compress",
+      "coordinate": "org.apache.commons:commons-compress@1.21.1-osera-00002",
+      "patch": "00002",
+      "named_by": "org.apache.commons:commons-compress@1.21.1-osera-00002",
+      "at": "2026-12-08T11:26:58Z"
     },
     {
       "cve": "CVE-2024-29857",
@@ -1240,10 +1248,6 @@
     {
       "cve": "CVE-2024-24549",
       "library": "org.apache.tomcat.embed:tomcat-embed-core"
-    },
-    {
-      "cve": "CVE-2024-26308",
-      "library": "org.apache.commons:commons-compress"
     },
     {
       "cve": "CVE-2024-29025",
