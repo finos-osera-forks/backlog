@@ -64652,6 +64652,17 @@
       "first_seen": "2026-12-08T04:28:40Z"
     },
     {
+      "coordinate": "org.apache.activemq:activemq-jdbc-store@5.14.5.1-osera-00018",
+      "library": "org.apache.activemq:activemq-jdbc-store",
+      "base": "5.14.5",
+      "reason": "listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.apache.activemq:activemq-jdbc-store@5.14.5.1-osera-00018: listed by the BOM of spring-boot-2.7.x at 5.16.7, not in its dependency graph",
+      "first_seen": "2026-12-08T06:16:45Z"
+    },
+    {
       "coordinate": "org.apache.activemq:activemq-jdbc-store@5.16.8.1-osera-00001",
       "library": "org.apache.activemq:activemq-jdbc-store",
       "base": "5.16.8",
