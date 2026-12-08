@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:31:05Z",
+  "generated_at": "2026-12-08T06:36:04Z",
   "feed_version": 349,
   "sets": [
     {
@@ -493,6 +493,37 @@
       ],
       "state": "in the feed",
       "statements": 209
+    },
+    {
+      "set": "finos-osera-forks/patch-activemq@v5.14.5.1-osera-00019",
+      "members": 13,
+      "coordinates": [
+        "org.apache.activemq:activemq-all@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-amqp@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-broker@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-client@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-jaas@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-jdbc-store@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-mqtt@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-openwire-legacy@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-osgi@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-parent@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-spring@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-stomp@5.14.5.1-osera-00019",
+        "org.apache.activemq:activemq-web@5.14.5.1-osera-00019"
+      ],
+      "state": "held",
+      "held_since": "2026-12-08T06:36:04Z",
+      "reasons": [
+        {
+          "member": "org.apache.activemq:activemq-all@5.14.5.1-osera-00019",
+          "why": "not promoted"
+        },
+        {
+          "member": "org.apache.activemq:activemq-jdbc-store@5.14.5.1-osera-00019",
+          "why": "not promoted"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-activemq@v5.16.8.1-osera-00001",
