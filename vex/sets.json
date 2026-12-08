@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:46:09Z",
+  "generated_at": "2026-12-08T00:51:08Z",
   "feed_version": 343,
   "sets": [
     {
@@ -344,20 +344,8 @@
         "org.apache.activemq:apache-activemq@5.14.5.1-osera-00012"
       ],
       "state": "held",
-      "held_since": "2026-12-07T23:56:02Z",
+      "held_since": "2026-12-08T00:51:08Z",
       "reasons": [
-        {
-          "member": "org.apache.activemq:activemq-amqp@5.14.5.1-osera-00012",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.apache.activemq:activemq-broker@5.14.5.1-osera-00012",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.apache.activemq:activemq-parent@5.14.5.1-osera-00012",
-          "why": "not promoted"
-        },
         {
           "member": "org.apache.activemq:activemq-rar@5.14.5.1-osera-00012",
           "why": "not promoted"
