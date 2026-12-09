@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T16:56:09Z",
+ "as_of": "2026-12-09T17:21:51Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -4729,7 +4729,9 @@
    "library": "org.springframework:spring-web",
    "version": "5.3.39",
    "first_seen": "2026-12-07T23:00:08Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-09T17:17:23Z",
+   "fixed_by": "org.springframework:spring-web@5.3.39.1-osera-00041",
    "cvss": 6.1,
    "cvss_version": "3.1"
   }
