@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T17:21:51Z",
-  "feed_version": 355,
+  "generated_at": "2026-12-09T17:31:05Z",
+  "feed_version": 356,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -26019,30 +26019,8 @@
         "org.springframework:spring-webmvc@5.3.39.1-osera-00041",
         "org.springframework:spring-websocket@5.3.39.1-osera-00041"
       ],
-      "state": "held",
-      "held_since": "2026-12-09T17:21:51Z",
-      "reasons": [
-        {
-          "member": "org.springframework:spring-tx@5.3.39.1-osera-00041",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-web@5.3.39.1-osera-00041",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-webflux@5.3.39.1-osera-00041",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-webmvc@5.3.39.1-osera-00041",
-          "why": "not promoted"
-        },
-        {
-          "member": "org.springframework:spring-websocket@5.3.39.1-osera-00041",
-          "why": "not promoted"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 57
     },
     {
       "set": "finos-osera-forks/patch-spring-graphql@v1.0.6.1-osera-00001",
