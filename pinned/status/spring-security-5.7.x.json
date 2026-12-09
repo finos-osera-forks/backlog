@@ -1,7 +1,7 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-06T23:13:24Z",
+  "as_of": "2026-12-09T09:50:57Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 74,
@@ -29,6 +29,14 @@
       "patch": "00002",
       "named_by": "org.apache.velocity:velocity@1.7.1-osera-00002",
       "at": "2026-11-05T13:02:43Z"
+    },
+    {
+      "cve": "CVE-2020-14338",
+      "library": "xerces:xercesImpl",
+      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00001",
+      "patch": "00001",
+      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00001",
+      "at": "2026-12-09T09:50:57Z"
     },
     {
       "cve": "CVE-2020-8908",
@@ -152,10 +160,6 @@
     {
       "cve": "CVE-2016-1000027",
       "library": "org.springframework:spring-web"
-    },
-    {
-      "cve": "CVE-2020-14338",
-      "library": "xerces:xercesImpl"
     },
     {
       "cve": "CVE-2020-36518",
