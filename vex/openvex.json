@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-09T17:56:14Z",
-  "version": 358,
+  "last_updated": "2026-12-09T18:56:11Z",
+  "version": 359,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -104462,6 +104462,38 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2026-22746",
+        "aliases": [
+          "GHSA-vxf7-qj7q-83fh"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:00Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-core@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41694",
+        "aliases": [
+          "GHSA-ww38-37g9-m3q3"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:00Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-core@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2025-22228"
       },
       "timestamp": "2026-09-24T19:49:03Z",
@@ -104553,6 +104585,19 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2025-22228"
+      },
+      "timestamp": "2026-12-09T18:04:01Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-crypto@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-59270"
       },
       "timestamp": "2026-10-28T21:52:32Z",
@@ -104611,6 +104656,19 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-ldap@5.7.14.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59270"
+      },
+      "timestamp": "2026-12-09T18:04:05Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-ldap@5.7.14.1-osera-00011"
         }
       ],
       "status": "fixed",
@@ -104755,6 +104813,54 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40988",
+        "aliases": [
+          "GHSA-m69x-pw9p-7j3q"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41003",
+        "aliases": [
+          "GHSA-3pjj-qpw6-5fcm"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41694",
+        "aliases": [
+          "GHSA-ww38-37g9-m3q3"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00011"
         }
       ],
       "status": "fixed",
@@ -105171,6 +105277,86 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-22732",
+        "aliases": [
+          "GHSA-mf92-479x-3373"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:18Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41003",
+        "aliases": [
+          "GHSA-3pjj-qpw6-5fcm"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:18Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41694",
+        "aliases": [
+          "GHSA-ww38-37g9-m3q3"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:18Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41706",
+        "aliases": [
+          "GHSA-x2r2-rvhq-2mqv"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:18Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47838",
+        "aliases": [
+          "GHSA-293q-567p-wmwq"
+        ]
+      },
+      "timestamp": "2026-12-09T18:04:18Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00011"
         }
       ],
       "status": "fixed",

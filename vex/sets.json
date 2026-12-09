@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T18:51:14Z",
-  "feed_version": 358,
+  "generated_at": "2026-12-09T18:56:11Z",
+  "feed_version": 359,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -9986,10 +9986,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-12-09T18:51:14Z",
+      "held_since": "2026-12-09T18:56:11Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10044,10 +10044,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00008"
       ],
       "state": "held",
-      "held_since": "2026-12-09T18:36:05Z",
+      "held_since": "2026-12-09T18:56:11Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10218,10 +10218,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00011"
       ],
       "state": "held",
-      "held_since": "2026-12-09T18:51:14Z",
+      "held_since": "2026-12-09T18:56:11Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -26740,14 +26740,8 @@
         "org.springframework.security:spring-security-test@5.7.14.1-osera-00011",
         "org.springframework.security:spring-security-web@5.7.14.1-osera-00011"
       ],
-      "state": "held",
-      "held_since": "2026-12-09T18:11:08Z",
-      "reasons": [
-        {
-          "member": "org.springframework.security:spring-security-aspects@5.7.14.1-osera-00011",
-          "why": "not promoted"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 12
     },
     {
       "set": "finos-osera-forks/patch-spring-ws@v3.1.8.1-osera-00001",
