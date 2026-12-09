@@ -221,8 +221,8 @@
       ]
     },
     "spring-framework-5.3.x": {
-      "remediated": false,
-      "since": "2026-12-03T20:22:24Z",
+      "remediated": true,
+      "since": "2026-12-09T17:17:23Z",
       "editions": [
         {
           "at": "2026-10-15T13:43:44Z",
@@ -255,6 +255,23 @@
             "org.springframework:spring-webflux@5.3.39.1-osera-00040",
             "org.springframework:spring-webmvc@5.3.39.1-osera-00040",
             "org.springframework:spring-websocket@5.3.39.1-osera-00040"
+          ]
+        },
+        {
+          "at": "2026-12-09T17:17:23Z",
+          "anchor": "org.springframework:spring-framework-bom@5.3.39.3-osera-00003",
+          "lists": [
+            "org.springframework:spring-framework-bom@5.3.39.3-osera-00003"
+          ],
+          "patched": [
+            "org.springframework:spring-context@5.3.39.1-osera-00041",
+            "org.springframework:spring-core@5.3.39.1-osera-00041",
+            "org.springframework:spring-expression@5.3.39.1-osera-00041",
+            "org.springframework:spring-jms@5.3.39.1-osera-00041",
+            "org.springframework:spring-web@5.3.39.1-osera-00041",
+            "org.springframework:spring-webflux@5.3.39.1-osera-00041",
+            "org.springframework:spring-webmvc@5.3.39.1-osera-00041",
+            "org.springframework:spring-websocket@5.3.39.1-osera-00041"
           ]
         }
       ]
@@ -342,7 +359,7 @@
       ]
     },
     "org.springframework:spring-framework-bom@5.3.39": {
-      "last": 2,
+      "last": 3,
       "editions": [
         {
           "number": 1,
@@ -357,6 +374,13 @@
           "sha256": "e029c8ac8185e7a6695e0071bc2767d2678de76e6ec2b79c1b03291e4376a3fd",
           "line": "spring-framework-5.3.x",
           "at": "2026-12-03T20:22:24Z"
+        },
+        {
+          "number": 3,
+          "version": "5.3.39.3-osera-00003",
+          "sha256": "57a7a2b9161adb8c9cfb93611fb8f78943146f77f55c471c0a80c98a2d8413cc",
+          "line": "spring-framework-5.3.x",
+          "at": "2026-12-09T17:17:23Z"
         }
       ]
     }
