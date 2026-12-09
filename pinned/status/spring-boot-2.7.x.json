@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-09T09:50:57Z",
+  "as_of": "2026-12-09T09:55:38Z",
   "status": "in progress",
   "chain": "complete",
   "in_scope": 371,
@@ -41,10 +41,10 @@
     {
       "cve": "CVE-2020-14338",
       "library": "xerces:xercesImpl",
-      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00001",
-      "patch": "00001",
-      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00001",
-      "at": "2026-12-09T09:50:57Z"
+      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "patch": "00002",
+      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "at": "2026-12-09T09:55:38Z"
     },
     {
       "cve": "CVE-2020-8908",
@@ -69,6 +69,14 @@
       "patch": "00002",
       "named_by": "org.yaml:snakeyaml@1.33.1-osera-00002",
       "at": "2026-11-05T07:17:00Z"
+    },
+    {
+      "cve": "CVE-2022-23437",
+      "library": "xerces:xercesImpl",
+      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "patch": "00002",
+      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "at": "2026-12-09T09:55:38Z"
     },
     {
       "cve": "CVE-2022-40152",
@@ -1160,10 +1168,6 @@
     {
       "cve": "CVE-2022-1471",
       "library": "org.yaml:snakeyaml"
-    },
-    {
-      "cve": "CVE-2022-23437",
-      "library": "xerces:xercesImpl"
     },
     {
       "cve": "CVE-2022-25857",
@@ -3817,5 +3821,5 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00004 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.08.2"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.09"
 }
