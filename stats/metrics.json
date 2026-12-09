@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T17:21:51Z",
+ "as_of": "2026-12-09T17:56:14Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 649,
   "library_versions": 897,
-  "releases": 2345,
+  "releases": 2348,
   "forks": 107,
-  "artifacts": 19227,
-  "cves": 367,
-  "cve_statements": 8503,
-  "release_sets": 761,
+  "artifacts": 19292,
+  "cves": 370,
+  "cve_statements": 8576,
+  "release_sets": 764,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -36,7 +36,7 @@
   },
   {
    "date": "2026-12-09",
-   "count": 2
+   "count": 67
   }
  ],
  "top_cves": [
@@ -4297,149 +4297,149 @@
   {
    "library": "org.springframework.security:spring-security-acl",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-aspects",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-bom",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-cas",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-config",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-core",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
-   "fixed_entries": 0
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
+   "fixed_entries": 2
   },
   {
    "library": "org.springframework.security:spring-security-crypto",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
-   "fixed_entries": 5
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
+   "fixed_entries": 7
   },
   {
    "library": "org.springframework.security:spring-security-data",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-ldap",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
-   "fixed_entries": 3
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
+   "fixed_entries": 5
   },
   {
    "library": "org.springframework.security:spring-security-messaging",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-oauth2-client",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-oauth2-core",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-oauth2-jose",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-oauth2-resource-server",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-openid",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-remoting",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-rsocket",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-saml2-service-provider",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
-   "fixed_entries": 6
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
+   "fixed_entries": 9
   },
   {
    "library": "org.springframework.security:spring-security-taglibs",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-test",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework.security:spring-security-web",
    "ecosystem": "Java",
-   "releases": 8,
-   "latest": "5.7.14.1-osera-00008",
-   "fixed_entries": 19
+   "releases": 10,
+   "latest": "5.7.14.1-osera-00010",
+   "fixed_entries": 26
   },
   {
    "library": "org.springframework.ws:spring-ws",
@@ -4493,163 +4493,163 @@
   {
    "library": "org.springframework:spring-aop",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-aspects",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-beans",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 20
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 21
   },
   {
    "library": "org.springframework:spring-context",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 18
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 20
   },
   {
    "library": "org.springframework:spring-context-indexer",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-context-support",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-core",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 107
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 114
   },
   {
    "library": "org.springframework:spring-expression",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 148
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 154
   },
   {
    "library": "org.springframework:spring-framework-bom",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-instrument",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-jcl",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-jdbc",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-jms",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 26
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 27
   },
   {
    "library": "org.springframework:spring-messaging",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 19
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 20
   },
   {
    "library": "org.springframework:spring-orm",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-oxm",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-r2dbc",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-test",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-tx",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
    "fixed_entries": 0
   },
   {
    "library": "org.springframework:spring-web",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 201
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 213
   },
   {
    "library": "org.springframework:spring-webflux",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 238
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 250
   },
   {
    "library": "org.springframework:spring-webmvc",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 307
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 320
   },
   {
    "library": "org.springframework:spring-websocket",
    "ecosystem": "Java",
-   "releases": 40,
-   "latest": "5.3.39.1-osera-00040",
-   "fixed_entries": 40
+   "releases": 41,
+   "latest": "5.3.39.1-osera-00041",
+   "fixed_entries": 42
   },
   {
    "library": "org.thymeleaf:thymeleaf",
