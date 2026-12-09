@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-09T17:17:23Z",
+  "as_of": "2026-12-09T17:40:52Z",
   "status": "in progress",
   "chain": "broken: 1 artifact",
   "in_scope": 196,
@@ -281,10 +281,10 @@
     {
       "cve": "CVE-2025-22228",
       "library": "org.springframework.security:spring-security-crypto",
-      "coordinate": "org.springframework.security:spring-security-crypto@5.7.14.1-osera-00008",
-      "patch": "00008",
-      "named_by": "org.springframework.security:spring-security-crypto@5.7.14.1-osera-00008",
-      "at": "2026-11-12T17:37:26Z"
+      "coordinate": "org.springframework.security:spring-security-crypto@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-crypto@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2025-22233",
@@ -489,10 +489,10 @@
     {
       "cve": "CVE-2026-22732",
       "library": "org.springframework.security:spring-security-web",
-      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "patch": "00008",
-      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "at": "2026-11-12T17:37:26Z"
+      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2026-22733",
@@ -573,6 +573,14 @@
       "patch": "00041",
       "named_by": "org.springframework:spring-webmvc@5.3.39.1-osera-00041",
       "at": "2026-12-09T17:17:23Z"
+    },
+    {
+      "cve": "CVE-2026-22746",
+      "library": "org.springframework.security:spring-security-core",
+      "coordinate": "org.springframework.security:spring-security-core@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-core@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2026-2332",
@@ -721,10 +729,10 @@
     {
       "cve": "CVE-2026-40988",
       "library": "org.springframework.security:spring-security-saml2-service-provider",
-      "coordinate": "org.springframework.security:spring-security-saml2-service-provider@5.7.14.1-osera-00008",
-      "patch": "00008",
-      "named_by": "org.springframework.security:spring-security-saml2-service-provider@5.7.14.1-osera-00008",
-      "at": "2026-11-12T17:37:26Z"
+      "coordinate": "org.springframework.security:spring-security-saml2-service-provider@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-saml2-service-provider@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2026-40998",
@@ -809,10 +817,10 @@
     {
       "cve": "CVE-2026-41706",
       "library": "org.springframework.security:spring-security-web",
-      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "patch": "00008",
-      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "at": "2026-11-12T17:37:26Z"
+      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2026-41710",
@@ -1129,10 +1137,10 @@
     {
       "cve": "CVE-2026-47838",
       "library": "org.springframework.security:spring-security-web",
-      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "patch": "00008",
-      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00008",
-      "at": "2026-11-12T17:37:26Z"
+      "coordinate": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "patch": "00009",
+      "named_by": "org.springframework.security:spring-security-web@5.7.14.1-osera-00009",
+      "at": "2026-12-09T17:38:04Z"
     },
     {
       "cve": "CVE-2026-47884",
@@ -1464,10 +1472,6 @@
     {
       "cve": "CVE-2026-106453",
       "library": "org.lz4:lz4-java"
-    },
-    {
-      "cve": "CVE-2026-22746",
-      "library": "org.springframework.security:spring-security-core"
     },
     {
       "cve": "CVE-2026-3260",
@@ -3084,5 +3088,5 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "CVE-2026-113730 on ognl 3.1.29 is patched, the evidence chain is broken: CP-ACCT-001: files with approved uploader: 0 of 18; files without approved uploader: 18 (osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.sha1 (uploaded by moderne-deploy))"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.09.4"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.09.5"
 }
