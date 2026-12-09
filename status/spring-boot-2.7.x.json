@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-09T09:50:57Z",
+  "as_of": "2026-12-09T09:55:38Z",
   "status": "in progress",
   "chain": "broken: 1 artifact",
   "in_scope": 196,
@@ -41,10 +41,10 @@
     {
       "cve": "CVE-2020-14338",
       "library": "xerces:xercesImpl",
-      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00001",
-      "patch": "00001",
-      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00001",
-      "at": "2026-12-09T09:50:57Z"
+      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "patch": "00002",
+      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "at": "2026-12-09T09:55:38Z"
     },
     {
       "cve": "CVE-2020-8908",
@@ -69,6 +69,14 @@
       "patch": "00002",
       "named_by": "org.yaml:snakeyaml@1.33.1-osera-00002",
       "at": "2026-11-05T07:17:00Z"
+    },
+    {
+      "cve": "CVE-2022-23437",
+      "library": "xerces:xercesImpl",
+      "coordinate": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "patch": "00002",
+      "named_by": "xerces:xercesImpl@2.11.0.1-osera-00002",
+      "at": "2026-12-09T09:55:38Z"
     },
     {
       "cve": "CVE-2022-40152",
@@ -1409,10 +1417,6 @@
   ],
   "in_progress": [],
   "open": [
-    {
-      "cve": "CVE-2022-23437",
-      "library": "xerces:xercesImpl"
-    },
     {
       "cve": "CVE-2023-46120",
       "library": "com.rabbitmq:amqp-client"
@@ -3059,5 +3063,5 @@
     "promoted xerces:xercesImpl@2.2.1.1-osera-00005 is on base 2.2.1, the line has xerces:xercesImpl at 2.11.0",
     "CVE-2026-113730 on ognl 3.1.29 is patched, the evidence chain is broken: CP-ACCT-001: files with approved uploader: 0 of 18; files without approved uploader: 18 (osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-cyclonedx.json.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-javadoc.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-sources.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001-tests.zip.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.jar.sha1 (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.asc (uploaded by moderne-deploy), osera-staging-maven/ognl/ognl/3.1.29.1-osera-00001/ognl-3.1.29.1-osera-00001.pom.sha1 (uploaded by moderne-deploy))"
   ],
-  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.09"
+  "consume": "org.finos.osera:osera-bom-spring-boot-2.7.x@2026.12.09.2"
 }
