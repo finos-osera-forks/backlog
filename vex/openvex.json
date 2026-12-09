@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-09T09:56:05Z",
-  "version": 354,
+  "last_updated": "2026-12-09T10:01:13Z",
+  "version": 355,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -128524,6 +128524,38 @@
       "products": [
         {
           "@id": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-14338",
+        "aliases": [
+          "GHSA-w4jq-qh47-hvjq"
+        ]
+      },
+      "timestamp": "2026-12-09T09:56:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2022-23437",
+        "aliases": [
+          "GHSA-h65f-jvqw-m9fj"
+        ]
+      },
+      "timestamp": "2026-12-09T09:56:34Z",
+      "products": [
+        {
+          "@id": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00002"
         }
       ],
       "status": "fixed",
