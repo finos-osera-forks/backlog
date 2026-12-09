@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 353,
+  "version": 354,
   "metadata": {
-    "timestamp": "2026-12-08T22:21:06Z",
+    "timestamp": "2026-12-09T09:56:05Z",
     "tools": {
       "components": [
         {
@@ -21779,6 +21779,17 @@
       "name": "snakeyaml",
       "version": "1.9.1-osera-00007",
       "purl": "pkg:maven/org.yaml/snakeyaml@1.9.1-osera-00007"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "xerces",
+      "name": "xercesImpl",
+      "version": "2.11.0.1-osera-00001",
+      "purl": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001"
     },
     {
       "type": "library",
@@ -220723,6 +220734,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.yaml/snakeyaml@1.9.1-osera-00007"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2020-14338 on pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001",
+      "id": "CVE-2020-14338",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-14338"
+      },
+      "references": [
+        {
+          "id": "GHSA-w4jq-qh47-hvjq",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w4jq-qh47-hvjq"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T09:45:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001"
         }
       ]
     },

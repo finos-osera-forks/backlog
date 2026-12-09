@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-08T22:21:06Z",
-  "version": 353,
+  "last_updated": "2026-12-09T09:56:05Z",
+  "version": 354,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -128508,6 +128508,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.yaml/snakeyaml@1.9.1-osera-00007"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-14338",
+        "aliases": [
+          "GHSA-w4jq-qh47-hvjq"
+        ]
+      },
+      "timestamp": "2026-12-09T09:45:01Z",
+      "products": [
+        {
+          "@id": "pkg:maven/xerces/xercesImpl@2.11.0.1-osera-00001"
         }
       ],
       "status": "fixed",
