@@ -8434,6 +8434,15 @@
       "first_seen": "2026-12-09T17:40:52Z"
     },
     {
+      "coordinate": "org.springframework.security:spring-security-bom@5.7.14.1-osera-00010",
+      "library": "org.springframework.security:spring-security-bom",
+      "base": "5.7.14",
+      "kind": "BOM",
+      "released_with": "the anchor of spring-security-5.7.x; imported by org.springframework.boot:spring-boot-dependencies@2.7.18 at 5.7.11",
+      "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
+      "first_seen": "2026-12-09T17:51:42Z"
+    },
+    {
       "coordinate": "org.springframework.ws:spring-ws-bom@4.0.17.1-osera-00001",
       "library": "org.springframework.ws:spring-ws-bom",
       "base": "4.0.17",
