@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 355,
+  "version": 356,
   "metadata": {
-    "timestamp": "2026-12-09T10:01:13Z",
+    "timestamp": "2026-12-09T17:31:05Z",
     "tools": {
       "components": [
         {
@@ -17943,6 +17943,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-beans@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00032",
       "supplier": {
         "name": "moderne"
@@ -18039,6 +18050,17 @@
       "name": "spring-context",
       "version": "5.3.39.1-osera-00040",
       "purl": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00040"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-context",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041"
     },
     {
       "type": "library",
@@ -18449,6 +18471,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -18812,6 +18845,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00015",
       "supplier": {
         "name": "moderne"
@@ -19098,6 +19142,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-jms",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00022",
       "supplier": {
         "name": "moderne"
@@ -19304,6 +19359,17 @@
       "name": "spring-messaging",
       "version": "5.3.39.1-osera-00040",
       "purl": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00040"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-messaging",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00041"
     },
     {
       "type": "library",
@@ -19747,6 +19813,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-web",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00009",
       "supplier": {
         "name": "moderne"
@@ -20096,6 +20173,17 @@
       "name": "spring-webflux",
       "version": "5.3.39.1-osera-00040",
       "purl": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00040"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-webflux",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
     },
     {
       "type": "library",
@@ -20528,6 +20616,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-webmvc",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00005",
       "supplier": {
         "name": "moderne"
@@ -20921,6 +21020,17 @@
       "name": "spring-websocket",
       "version": "5.3.39.1-osera-00040",
       "purl": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00040"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.springframework",
+      "name": "spring-websocket",
+      "version": "5.3.39.1-osera-00041",
+      "purl": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041"
     },
     {
       "type": "library",
@@ -186182,6 +186292,23 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-59282 on pkg:maven/org.springframework/spring-beans@5.3.39.1-osera-00041",
+      "id": "CVE-2026-59282",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59282"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:55Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-beans@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2024-38820 on pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00032",
       "id": "CVE-2024-38820",
       "source": {
@@ -186646,6 +186773,58 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38820 on pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38820",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38820"
+      },
+      "references": [
+        {
+          "id": "GHSA-4gc7-5j7h-4qph",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4gc7-5j7h-4qph"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:55Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-22233 on pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041",
+      "id": "CVE-2025-22233",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-22233"
+      },
+      "references": [
+        {
+          "id": "GHSA-4wp7-92pw-q264",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4wp7-92pw-q264"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:55Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-context@5.3.39.1-osera-00041"
         }
       ]
     },
@@ -189428,6 +189607,188 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38820 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38820",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38820"
+      },
+      "references": [
+        {
+          "id": "GHSA-4gc7-5j7h-4qph",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4gc7-5j7h-4qph"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-22233 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2025-22233",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-22233"
+      },
+      "references": [
+        {
+          "id": "GHSA-4wp7-92pw-q264",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4wp7-92pw-q264"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-41242 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2025-41242",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41242"
+      },
+      "references": [
+        {
+          "id": "GHSA-r936-gwx5-v52f",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r936-gwx5-v52f"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-41249 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2025-41249",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41249"
+      },
+      "references": [
+        {
+          "id": "GHSA-jmp9-x22r-554x",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jmp9-x22r-554x"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22745 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22745",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22745"
+      },
+      "references": [
+        {
+          "id": "GHSA-6p4f-wcwh-5vvm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6p4f-wcwh-5vvm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41848 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41848",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41848"
+      },
+      "references": [
+        {
+          "id": "GHSA-659m-px2c-25wj",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-659m-px2c-25wj"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41853 on pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41853",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41853"
+      },
+      "references": [
+        {
+          "id": "GHSA-cjpg-rgq5-fr37",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cjpg-rgq5-fr37"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-core@5.3.39.1-osera-00041"
         }
       ]
     },
@@ -192668,6 +193029,135 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-41849 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41849",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41849"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41850 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41850",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41850"
+      },
+      "references": [
+        {
+          "id": "GHSA-r5w3-xv2f-j59q",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r5w3-xv2f-j59q"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41851 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41851",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41851"
+      },
+      "references": [
+        {
+          "id": "GHSA-wxpp-56q6-5pcg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wxpp-56q6-5pcg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41852 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41852",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41852"
+      },
+      "references": [
+        {
+          "id": "GHSA-9f52-rjqv-25qv",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-9f52-rjqv-25qv"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47886 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47886",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47886"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59283 on pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041",
+      "id": "CVE-2026-59283",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59283"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:14:56Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-expression@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-41855 on pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00015",
       "id": "CVE-2026-41855",
       "source": {
@@ -193344,6 +193834,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-41855 on pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41855",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41855"
+      },
+      "references": [
+        {
+          "id": "GHSA-x863-p983-p4f7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-x863-p983-p4f7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:00Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-jms@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-47888 on pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00022",
       "id": "CVE-2026-47888",
       "source": {
@@ -193663,6 +194179,23 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47888 on pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47888",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47888"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-messaging@5.3.39.1-osera-00041"
         }
       ]
     },
@@ -198493,6 +199026,300 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2016-1000027 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2016-1000027",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-1000027"
+      },
+      "references": [
+        {
+          "id": "GHSA-4wrc-f8pq-fpqp",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4wrc-f8pq-fpqp"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38828 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38828",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38828"
+      },
+      "references": [
+        {
+          "id": "GHSA-w3c8-7r8f-9jp8",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w3c8-7r8f-9jp8"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-41242 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2025-41242",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41242"
+      },
+      "references": [
+        {
+          "id": "GHSA-r936-gwx5-v52f",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r936-gwx5-v52f"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-41249 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2025-41249",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41249"
+      },
+      "references": [
+        {
+          "id": "GHSA-jmp9-x22r-554x",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jmp9-x22r-554x"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22735 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22735",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22735"
+      },
+      "references": [
+        {
+          "id": "GHSA-6hcq-hmm3-jj3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6hcq-hmm3-jj3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22740 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22740",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22740"
+      },
+      "references": [
+        {
+          "id": "GHSA-5843-p793-ghmm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5843-p793-ghmm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41839 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41839",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41839"
+      },
+      "references": [
+        {
+          "id": "GHSA-4hfh-6x8g-gwpp",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4hfh-6x8g-gwpp"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41840 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41840",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41840"
+      },
+      "references": [
+        {
+          "id": "GHSA-83f7-v6px-pp3h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-83f7-v6px-pp3h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41845 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41845",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41845"
+      },
+      "references": [
+        {
+          "id": "GHSA-3chg-m5w7-qfv5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-3chg-m5w7-qfv5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47891 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47891",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47891"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59281 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-59281",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59281"
+      },
+      "references": [
+        {
+          "id": "GHSA-549f-4rpc-3rw9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-549f-4rpc-3rw9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59313 on pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041",
+      "id": "CVE-2026-59313",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59313"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-web@5.3.39.1-osera-00041"
         }
       ]
     },
@@ -204114,6 +204941,291 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38816 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38816",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38816"
+      },
+      "references": [
+        {
+          "id": "GHSA-cx7f-g6mp-7hqm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cx7f-g6mp-7hqm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38819 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38819",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38819"
+      },
+      "references": [
+        {
+          "id": "GHSA-g5vr-rgqm-vf78",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-g5vr-rgqm-vf78"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22737 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22737",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22737"
+      },
+      "references": [
+        {
+          "id": "GHSA-4773-3jfm-qmx3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4773-3jfm-qmx3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22740 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22740",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22740"
+      },
+      "references": [
+        {
+          "id": "GHSA-5843-p793-ghmm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5843-p793-ghmm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22741 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22741",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22741"
+      },
+      "references": [
+        {
+          "id": "GHSA-wg35-8jpf-2xv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wg35-8jpf-2xv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41841 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41841",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41841"
+      },
+      "references": [
+        {
+          "id": "GHSA-mq64-j8f9-9gcj",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mq64-j8f9-9gcj"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41842 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41842",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41842"
+      },
+      "references": [
+        {
+          "id": "GHSA-x23c-287f-qqv5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-x23c-287f-qqv5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41843 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41843",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41843"
+      },
+      "references": [
+        {
+          "id": "GHSA-72pg-x5f8-j25j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-72pg-x5f8-j25j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41844 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41844",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41844"
+      },
+      "references": [
+        {
+          "id": "GHSA-h3qp-gqrc-q736",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h3qp-gqrc-q736"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41847 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41847",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41847"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47892 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47892",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47892"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47893 on pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47893",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47893"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:12Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webflux@5.3.39.1-osera-00041"
         }
       ]
     },
@@ -211893,6 +213005,335 @@
       ]
     },
     {
+      "bom-ref": "CVE-2024-38816 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38816",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38816"
+      },
+      "references": [
+        {
+          "id": "GHSA-cx7f-g6mp-7hqm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cx7f-g6mp-7hqm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-38819 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2024-38819",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38819"
+      },
+      "references": [
+        {
+          "id": "GHSA-g5vr-rgqm-vf78",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-g5vr-rgqm-vf78"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22735 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22735",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22735"
+      },
+      "references": [
+        {
+          "id": "GHSA-6hcq-hmm3-jj3c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6hcq-hmm3-jj3c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22737 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22737",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22737"
+      },
+      "references": [
+        {
+          "id": "GHSA-4773-3jfm-qmx3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4773-3jfm-qmx3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-22741 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-22741",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22741"
+      },
+      "references": [
+        {
+          "id": "GHSA-wg35-8jpf-2xv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wg35-8jpf-2xv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41841 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41841",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41841"
+      },
+      "references": [
+        {
+          "id": "GHSA-mq64-j8f9-9gcj",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-mq64-j8f9-9gcj"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41842 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41842",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41842"
+      },
+      "references": [
+        {
+          "id": "GHSA-x23c-287f-qqv5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-x23c-287f-qqv5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41843 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41843",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41843"
+      },
+      "references": [
+        {
+          "id": "GHSA-72pg-x5f8-j25j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-72pg-x5f8-j25j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41844 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41844",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41844"
+      },
+      "references": [
+        {
+          "id": "GHSA-h3qp-gqrc-q736",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h3qp-gqrc-q736"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41845 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41845",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41845"
+      },
+      "references": [
+        {
+          "id": "GHSA-3chg-m5w7-qfv5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-3chg-m5w7-qfv5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41846 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41846",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41846"
+      },
+      "references": [
+        {
+          "id": "GHSA-957g-f97v-vppc",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-957g-f97v-vppc"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-47884 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-47884",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47884"
+      },
+      "references": [
+        {
+          "id": "GHSA-pc63-qcmh-9cmg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-pc63-qcmh-9cmg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59313 on pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041",
+      "id": "CVE-2026-59313",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59313"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-41838 on pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00005",
       "id": "CVE-2026-41838",
       "source": {
@@ -212893,6 +214334,49 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00040"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-41254 on pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041",
+      "id": "CVE-2025-41254",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41254"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41838 on pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041",
+      "id": "CVE-2026-41838",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41838"
+      },
+      "references": [
+        {
+          "id": "GHSA-q723-847q-5g8g",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-q723-847q-5g8g"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-09T17:15:13Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-websocket@5.3.39.1-osera-00041"
         }
       ]
     },
