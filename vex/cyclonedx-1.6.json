@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 363,
+  "version": 364,
   "metadata": {
-    "timestamp": "2026-12-10T13:56:26Z",
+    "timestamp": "2026-12-10T15:16:30Z",
     "tools": {
       "components": [
         {
@@ -1000,6 +1000,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-core",
+      "version": "2.19.4.1-osera-00028",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5.1-osera-00003",
       "supplier": {
         "name": "moderne"
@@ -1605,6 +1616,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "com.fasterxml.jackson.core",
+      "name": "jackson-databind",
+      "version": "2.19.4.1-osera-00028",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.8.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -1781,6 +1803,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "com.fasterxml.jackson.dataformat",
+      "name": "jackson-dataformat-cbor",
+      "version": "2.19.4.1-osera-00028",
+      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.9.10.1-osera-00011",
       "supplier": {
         "name": "moderne"
@@ -1844,6 +1877,17 @@
       "name": "jackson-dataformat-smile",
       "version": "2.19.4.1-osera-00027",
       "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00027"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "com.fasterxml.jackson.dataformat",
+      "name": "jackson-dataformat-smile",
+      "version": "2.19.4.1-osera-00028",
+      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028"
     },
     {
       "type": "library",
@@ -2174,6 +2218,17 @@
       "name": "jackson-jr-all",
       "version": "2.19.4.1-osera-00027",
       "purl": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00027"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "com.fasterxml.jackson.jr",
+      "name": "jackson-jr-all",
+      "version": "2.19.4.1-osera-00028",
+      "purl": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
     },
     {
       "type": "library",
@@ -30534,6 +30589,136 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-18401 on pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "id": "CVE-2026-18401",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18401"
+      },
+      "references": [
+        {
+          "id": "GHSA-72hv-8253-57qq",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-72hv-8253-57qq"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68494 on pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68494",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68494"
+      },
+      "references": [
+        {
+          "id": "GHSA-r7wm-3cxj-wff9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r7wm-3cxj-wff9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68498 on pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68498",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68498"
+      },
+      "references": [
+        {
+          "id": "GHSA-649p-m576-vr99",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-649p-m576-vr99"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-89407 on pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "id": "CVE-2026-89407",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89407"
+      },
+      "references": [
+        {
+          "id": "GHSA-p6pp-m3f8-5c89",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-p6pp-m3f8-5c89"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-89425 on pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028",
+      "id": "CVE-2026-89425",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89425"
+      },
+      "references": [
+        {
+          "id": "GHSA-7hhh-6rmp-j9qf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7hhh-6rmp-j9qf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-54513 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.5.1-osera-00003",
       "id": "CVE-2026-54513",
       "source": {
@@ -43135,6 +43320,413 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-110879 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-110879",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110879"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-19032 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-19032",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19032"
+      },
+      "references": [
+        {
+          "id": "GHSA-wjgm-6hv5-3cvf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wjgm-6hv5-3cvf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54512 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54512",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54512"
+      },
+      "references": [
+        {
+          "id": "GHSA-j3rv-43j4-c7qm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-j3rv-43j4-c7qm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54513 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54513",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54513"
+      },
+      "references": [
+        {
+          "id": "GHSA-rmj7-2vxq-3g9f",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rmj7-2vxq-3g9f"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54514 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54514",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54514"
+      },
+      "references": [
+        {
+          "id": "GHSA-hgj6-7826-r7m5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hgj6-7826-r7m5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54515 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54515",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54515"
+      },
+      "references": [
+        {
+          "id": "GHSA-5jmj-h7xm-6q6v",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5jmj-h7xm-6q6v"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54516 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54516",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54516"
+      },
+      "references": [
+        {
+          "id": "GHSA-9fxm-vc8v-hj55",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-9fxm-vc8v-hj55"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54517 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54517",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54517"
+      },
+      "references": [
+        {
+          "id": "GHSA-5hh8-q8hv-fr38",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5hh8-q8hv-fr38"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54518 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-54518",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54518"
+      },
+      "references": [
+        {
+          "id": "GHSA-rcqc-6cw3-h962",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rcqc-6cw3-h962"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59888 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-59888",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59888"
+      },
+      "references": [
+        {
+          "id": "GHSA-3pjw-73gf-8qr5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-3pjw-73gf-8qr5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-59889 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-59889",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59889"
+      },
+      "references": [
+        {
+          "id": "GHSA-5gvw-p9qm-jgwh",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5gvw-p9qm-jgwh"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68497 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68497",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68497"
+      },
+      "references": [
+        {
+          "id": "GHSA-q4xh-88c3-wmh7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-q4xh-88c3-wmh7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-77310 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-77310",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77310"
+      },
+      "references": [
+        {
+          "id": "GHSA-vvgp-rfg2-7rr6",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-vvgp-rfg2-7rr6"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-83557 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-83557",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83557"
+      },
+      "references": [
+        {
+          "id": "GHSA-gx83-3vf8-gh7j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-gx83-3vf8-gh7j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-91776 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-91776",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91776"
+      },
+      "references": [
+        {
+          "id": "GHSA-wv8q-qhhj-9h54",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wv8q-qhhj-9h54"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-91777 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028",
+      "id": "CVE-2026-91777",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91777"
+      },
+      "references": [
+        {
+          "id": "GHSA-cxp5-3px4-pw24",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cxp5-3px4-pw24"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2020-36518 on pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.10.8.1-osera-00001",
       "id": "CVE-2020-36518",
       "source": {
@@ -45489,6 +46081,65 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-106554 on pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028",
+      "id": "CVE-2026-106554",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106554"
+      },
+      "references": [
+        {
+          "id": "GHSA-cjg7-h3pr-p927",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cjg7-h3pr-p927"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:38Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68495 on pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68495",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68495"
+      },
+      "references": [
+        {
+          "id": "CVE-2026-68496",
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68496"
+          }
+        },
+        {
+          "id": "GHSA-3v8f-v6vx-fmrm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-3v8f-v6vx-fmrm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:38Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2020-28491 on pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor@2.9.10.1-osera-00011",
       "id": "CVE-2020-28491",
       "source": {
@@ -45707,6 +46358,65 @@
       "affects": [
         {
           "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00027"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-104895 on pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028",
+      "id": "CVE-2026-104895",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104895"
+      },
+      "references": [
+        {
+          "id": "GHSA-h3c2-2m49-r49w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h3c2-2m49-r49w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:46Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68496 on pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68496",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68496"
+      },
+      "references": [
+        {
+          "id": "CVE-2026-68495",
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68495"
+          }
+        },
+        {
+          "id": "GHSA-3v8f-v6vx-fmrm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-3v8f-v6vx-fmrm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:00:46Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-smile@2.19.4.1-osera-00028"
         }
       ]
     },
@@ -47995,6 +48705,136 @@
       "affects": [
         {
           "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00027"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-18401 on pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "id": "CVE-2026-18401",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18401"
+      },
+      "references": [
+        {
+          "id": "GHSA-72hv-8253-57qq",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-72hv-8253-57qq"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:01:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68494 on pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68494",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68494"
+      },
+      "references": [
+        {
+          "id": "GHSA-r7wm-3cxj-wff9",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r7wm-3cxj-wff9"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:01:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68498 on pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "id": "CVE-2026-68498",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68498"
+      },
+      "references": [
+        {
+          "id": "GHSA-649p-m576-vr99",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-649p-m576-vr99"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:01:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-89407 on pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "id": "CVE-2026-89407",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89407"
+      },
+      "references": [
+        {
+          "id": "GHSA-p6pp-m3f8-5c89",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-p6pp-m3f8-5c89"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:01:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-89425 on pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028",
+      "id": "CVE-2026-89425",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89425"
+      },
+      "references": [
+        {
+          "id": "GHSA-7hhh-6rmp-j9qf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7hhh-6rmp-j9qf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T14:01:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.jr/jackson-jr-all@2.19.4.1-osera-00028"
         }
       ]
     },
