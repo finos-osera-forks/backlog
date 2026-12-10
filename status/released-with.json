@@ -811,6 +811,15 @@
       "first_seen": "2026-12-10T12:46:42Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson:jackson-bom@2.19.4.1-osera-00028",
+      "library": "com.fasterxml.jackson:jackson-bom",
+      "base": "2.19.4",
+      "kind": "BOM",
+      "released_with": "imported by org.apache.logging.log4j:log4j@2.24.3 at 2.17.2, org.springframework.boot:spring-boot-dependencies@2.7.18 at 2.13.5",
+      "why": "pins the patched modules (REL-009: a pinning BOM releases again)",
+      "first_seen": "2026-12-10T14:01:47Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson:jackson-bom@2.9.10.20210106.1-osera-00001",
       "library": "com.fasterxml.jackson:jackson-bom",
       "base": "2.9.10.20210106",
