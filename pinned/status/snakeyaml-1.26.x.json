@@ -1,67 +1,70 @@
 {
   "line": "snakeyaml-1.26.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-10T17:32:35Z",
-  "status": "in progress",
+  "as_of": "2026-12-10T18:41:29Z",
+  "status": "fixed",
   "chain": "complete",
   "in_scope": 7,
   "fixed": [
     {
       "cve": "CVE-2022-1471",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     },
     {
       "cve": "CVE-2022-25857",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     },
     {
       "cve": "CVE-2022-38749",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
+    },
+    {
+      "cve": "CVE-2022-38750",
+      "library": "org.yaml:snakeyaml",
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     },
     {
       "cve": "CVE-2022-38751",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     },
     {
       "cve": "CVE-2022-38752",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     },
     {
       "cve": "CVE-2022-41854",
       "library": "org.yaml:snakeyaml",
-      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "patch": "00007",
-      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00007",
-      "at": "2026-11-04T16:52:44Z"
+      "coordinate": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "patch": "00008",
+      "named_by": "org.yaml:snakeyaml@1.26.1-osera-00008",
+      "at": "2026-12-10T18:41:29Z"
     }
   ],
   "in_progress": [],
-  "open": [
-    {
-      "cve": "CVE-2022-38750",
-      "library": "org.yaml:snakeyaml"
-    }
-  ],
+  "open": [],
   "not_remediable": [],
   "discrepancies": [
     "promoted org.yaml:snakeyaml@1.16.1-osera-00001 is on base 1.16, the line has org.yaml:snakeyaml at 1.26",

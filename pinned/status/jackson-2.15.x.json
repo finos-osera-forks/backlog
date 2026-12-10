@@ -1,7 +1,7 @@
 {
   "line": "jackson-2.15.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-10T18:34:47Z",
+  "as_of": "2026-12-10T18:41:29Z",
   "status": "fixed",
   "chain": "complete",
   "in_scope": 15,
@@ -304,5 +304,5 @@
     "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00012 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.15.4",
     "promoted com.fasterxml.jackson.core:jackson-databind@2.9.10.8.1-osera-00013 is on base 2.9.10.8, the line has com.fasterxml.jackson.core:jackson-databind at 2.15.4"
   ],
-  "consume": "org.finos.osera:osera-bom-jackson-2.15.x@2026.12.10.2"
+  "consume": "org.finos.osera:osera-bom-jackson-2.15.x@2026.12.10.3"
 }
