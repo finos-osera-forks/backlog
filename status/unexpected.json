@@ -7699,6 +7699,17 @@
       "first_seen": "2026-12-10T11:20:28Z"
     },
     {
+      "coordinate": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile@2.19.4.1-osera-00027",
+      "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile",
+      "base": "2.19.4",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile@2.19.4.1-osera-00027: in the dependency graph of spring-boot-2.7.x at 2.13.5, uploaded on 2.19.4",
+      "first_seen": "2026-12-10T13:47:43Z"
+    },
+    {
       "coordinate": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile@2.9.10.1-osera-00001",
       "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile",
       "base": "2.9.10",
