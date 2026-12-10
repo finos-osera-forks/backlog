@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T13:51:17Z",
-  "feed_version": 362,
+  "generated_at": "2026-12-10T13:56:26Z",
+  "feed_version": 363,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -9812,22 +9812,8 @@
         "com.fasterxml.jackson.module:jackson-module-scala_3@2.19.4.1-osera-00027",
         "com.fasterxml.jackson:jackson-bom@2.19.4.1-osera-00027"
       ],
-      "state": "held",
-      "held_since": "2026-12-10T12:56:17Z",
-      "reasons": [
-        {
-          "member": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile@2.19.4.1-osera-00027",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.datatype:jackson-datatype-hibernate5-jakarta@2.19.4.1-osera-00027",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-scala_2.11@2.19.4.1-osera-00027",
-          "why": "not promoted"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 29
     },
     {
       "set": "finos-osera-forks/patch-jackson-bom@v2.9.10.1-osera-00001",
