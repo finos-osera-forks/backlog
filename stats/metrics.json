@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T08:26:06Z",
+ "as_of": "2026-12-10T08:56:06Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 649,
   "library_versions": 897,
-  "releases": 2349,
+  "releases": 2352,
   "forks": 107,
-  "artifacts": 19313,
-  "cves": 371,
-  "cve_statements": 8588,
-  "release_sets": 765,
+  "artifacts": 19316,
+  "cves": 372,
+  "cve_statements": 8612,
+  "release_sets": 768,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -37,6 +37,10 @@
   {
    "date": "2026-12-09",
    "count": 88
+  },
+  {
+   "date": "2026-12-10",
+   "count": 3
   }
  ],
  "top_cves": [
@@ -4710,9 +4714,9 @@
   {
    "library": "org.yaml:snakeyaml",
    "ecosystem": "Java",
-   "releases": 73,
-   "latest": "1.9.1-osera-00007",
-   "fixed_entries": 291
+   "releases": 76,
+   "latest": "1.16.1-osera-00009",
+   "fixed_entries": 315
   },
   {
    "library": "xerces:xercesImpl",
