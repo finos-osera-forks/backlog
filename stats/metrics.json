@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T08:56:06Z",
+ "as_of": "2026-12-10T10:56:03Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -8,13 +8,13 @@
  "totals": {
   "supported_lines": 41,
   "libraries": 649,
-  "library_versions": 897,
-  "releases": 2352,
+  "library_versions": 898,
+  "releases": 2353,
   "forks": 107,
-  "artifacts": 19316,
-  "cves": 372,
-  "cve_statements": 8612,
-  "release_sets": 768,
+  "artifacts": 19322,
+  "cves": 373,
+  "cve_statements": 8626,
+  "release_sets": 769,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -40,7 +40,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 3
+   "count": 9
   }
  ],
  "top_cves": [
@@ -2985,9 +2985,9 @@
   {
    "library": "org.eclipse.jetty:jetty-http",
    "ecosystem": "Java",
-   "releases": 27,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 73
+   "releases": 28,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 79
   },
   {
    "library": "org.eclipse.jetty:jetty-http-spi",
@@ -2999,9 +2999,9 @@
   {
    "library": "org.eclipse.jetty:jetty-io",
    "ecosystem": "Java",
-   "releases": 27,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 12
+   "releases": 28,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 13
   },
   {
    "library": "org.eclipse.jetty:jetty-jaas",
@@ -3083,23 +3083,23 @@
   {
    "library": "org.eclipse.jetty:jetty-security",
    "ecosystem": "Java",
-   "releases": 27,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 16
+   "releases": 28,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 17
   },
   {
    "library": "org.eclipse.jetty:jetty-server",
    "ecosystem": "Java",
-   "releases": 27,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 31
+   "releases": 28,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 35
   },
   {
    "library": "org.eclipse.jetty:jetty-servlet",
    "ecosystem": "Java",
-   "releases": 15,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 0
+   "releases": 16,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 1
   },
   {
    "library": "org.eclipse.jetty:jetty-servlets",
@@ -3125,9 +3125,9 @@
   {
    "library": "org.eclipse.jetty:jetty-util",
    "ecosystem": "Java",
-   "releases": 27,
-   "latest": "9.4.58.v20250814-osera-00015",
-   "fixed_entries": 18
+   "releases": 28,
+   "latest": "9.2.30.v20200428-osera-00013",
+   "fixed_entries": 19
   },
   {
    "library": "org.eclipse.jetty:jetty-util-ajax",
