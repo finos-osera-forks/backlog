@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T23:31:09Z",
-  "feed_version": 371,
+  "generated_at": "2026-12-10T23:36:18Z",
+  "feed_version": 372,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -14787,6 +14787,15 @@
       ],
       "state": "in the feed",
       "statements": 6
+    },
+    {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.28.1-osera-00008",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.28.1-osera-00008"
+      ],
+      "state": "in the feed",
+      "statements": 7
     },
     {
       "set": "finos-osera-forks/patch-snakeyaml@v1.29.1-osera-00001",
