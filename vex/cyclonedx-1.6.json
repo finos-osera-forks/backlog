@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 360,
+  "version": 361,
   "metadata": {
-    "timestamp": "2026-12-10T08:41:14Z",
+    "timestamp": "2026-12-10T09:36:23Z",
     "tools": {
       "components": [
         {
@@ -10438,6 +10438,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-http",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.58.v20250814-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -10735,6 +10746,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-io@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-io",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-io@9.2.30.v20200428-osera-00013"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-jaspi@9.4.58.v20250814-osera-00004",
       "supplier": {
         "name": "moderne"
@@ -10952,6 +10974,17 @@
       "name": "jetty-security",
       "version": "9.2.30.v20200428-osera-00012",
       "purl": "pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00012"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-security",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00013"
     },
     {
       "type": "library",
@@ -11230,6 +11263,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-server",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.58.v20250814-osera-00015",
       "supplier": {
         "name": "moderne"
@@ -11238,6 +11282,17 @@
       "name": "jetty-server",
       "version": "9.4.58.v20250814-osera-00015",
       "purl": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.58.v20250814-osera-00015"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-servlet@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-servlet",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-servlet@9.2.30.v20200428-osera-00013"
     },
     {
       "type": "library",
@@ -11315,6 +11370,17 @@
       "name": "jetty-util",
       "version": "9.2.30.v20200428-osera-00012",
       "purl": "pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00012"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00013",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.eclipse.jetty",
+      "name": "jetty-util",
+      "version": "9.2.30.v20200428-osera-00013",
+      "purl": "pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00013"
     },
     {
       "type": "library",
@@ -161231,6 +161297,162 @@
       ]
     },
     {
+      "bom-ref": "CVE-2022-2047 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2022-2047",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-2047"
+      },
+      "references": [
+        {
+          "id": "GHSA-cj7v-27pg-wf7q",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-cj7v-27pg-wf7q"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-40167 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2023-40167",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-40167"
+      },
+      "references": [
+        {
+          "id": "GHSA-hmr7-m48g-48f6",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hmr7-m48g-48f6"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-6763 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2024-6763",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6763"
+      },
+      "references": [
+        {
+          "id": "GHSA-qh8g-58pp-2wxh",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qh8g-58pp-2wxh"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-11143 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2025-11143",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11143"
+      },
+      "references": [
+        {
+          "id": "GHSA-wjpw-4j6x-6rwh",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wjpw-4j6x-6rwh"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-19203 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2026-19203",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19203"
+      },
+      "references": [
+        {
+          "id": "GHSA-xc35-c22g-239h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xc35-c22g-239h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-2332 on pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2026-2332",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2332"
+      },
+      "references": [
+        {
+          "id": "GHSA-355h-qmc2-wpwf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-355h-qmc2-wpwf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:01Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-http@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-2332 on pkg:maven/org.eclipse.jetty/jetty-http@9.4.58.v20250814-osera-00001",
       "id": "CVE-2026-2332",
       "source": {
@@ -162505,6 +162727,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2021-28165 on pkg:maven/org.eclipse.jetty/jetty-io@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2021-28165",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28165"
+      },
+      "references": [
+        {
+          "id": "GHSA-26vr-8j45-3r4w",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-26vr-8j45-3r4w"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-io@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-5795 on pkg:maven/org.eclipse.jetty/jetty-jaspi@9.4.58.v20250814-osera-00004",
       "id": "CVE-2026-5795",
       "source": {
@@ -163021,6 +163269,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-10050 on pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2026-10050",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10050"
+      },
+      "references": [
+        {
+          "id": "GHSA-2fvj-hgj9-j2gr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2fvj-hgj9-j2gr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-security@9.2.30.v20200428-osera-00013"
         }
       ]
     },
@@ -164169,6 +164443,110 @@
       ]
     },
     {
+      "bom-ref": "CVE-2021-34428 on pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2021-34428",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-34428"
+      },
+      "references": [
+        {
+          "id": "GHSA-m6cp-vxjx-65j6",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m6cp-vxjx-65j6"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-26048 on pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2023-26048",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26048"
+      },
+      "references": [
+        {
+          "id": "GHSA-qw69-rqj8-6qw8",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qw69-rqj8-6qw8"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-26049 on pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2023-26049",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26049"
+      },
+      "references": [
+        {
+          "id": "GHSA-p26g-97m4-6q7c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-p26g-97m4-6q7c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2024-6763 on pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2024-6763",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6763"
+      },
+      "references": [
+        {
+          "id": "GHSA-qh8g-58pp-2wxh",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qh8g-58pp-2wxh"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.2.30.v20200428-osera-00013"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-6790 on pkg:maven/org.eclipse.jetty/jetty-server@9.4.58.v20250814-osera-00015",
       "id": "CVE-2026-6790",
       "source": {
@@ -164191,6 +164569,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.eclipse.jetty/jetty-server@9.4.58.v20250814-osera-00015"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2018-12536 on pkg:maven/org.eclipse.jetty/jetty-servlet@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2018-12536",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-12536"
+      },
+      "references": [
+        {
+          "id": "GHSA-9rgv-h7x4-qw8g",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-9rgv-h7x4-qw8g"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T09:29:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-servlet@9.2.30.v20200428-osera-00013"
         }
       ]
     },
@@ -164373,6 +164777,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-26048 on pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00013",
+      "id": "CVE-2023-26048",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26048"
+      },
+      "references": [
+        {
+          "id": "GHSA-qw69-rqj8-6qw8",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qw69-rqj8-6qw8"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T08:33:02Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.eclipse.jetty/jetty-util@9.2.30.v20200428-osera-00013"
         }
       ]
     },
