@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 369,
+  "version": 370,
   "metadata": {
-    "timestamp": "2026-12-10T18:51:05Z",
+    "timestamp": "2026-12-10T22:56:05Z",
     "tools": {
       "components": [
         {
@@ -22725,6 +22725,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/ajv@6.12.7-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "ajv",
+      "version": "6.12.7-osera-00001",
+      "purl": "pkg:npm/ajv@6.12.7-osera-00001"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/crypto-js@4.1.2-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -22736,6 +22747,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/dicer@0.2.6-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "dicer",
+      "version": "0.2.6-osera-00001",
+      "purl": "pkg:npm/dicer@0.2.6-osera-00001"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/glob-parent@3.1.1-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -22744,6 +22766,61 @@
       "name": "glob-parent",
       "version": "3.1.1-osera-00001",
       "purl": "pkg:npm/glob-parent@3.1.1-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.24-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "lodash",
+      "version": "4.17.24-osera-00001",
+      "purl": "pkg:npm/lodash@4.17.24-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/multer@1.4.5-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "multer",
+      "version": "1.4.5-osera-00001",
+      "purl": "pkg:npm/multer@1.4.5-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/node-forge@1.3.4-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "node-forge",
+      "version": "1.3.4-osera-00001",
+      "purl": "pkg:npm/node-forge@1.3.4-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/serialize-javascript@6.0.3-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "serialize-javascript",
+      "version": "6.0.3-osera-00001",
+      "purl": "pkg:npm/serialize-javascript@6.0.3-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tar@6.2.2-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "tar",
+      "version": "6.2.2-osera-00001",
+      "purl": "pkg:npm/tar@6.2.2-osera-00001"
     }
   ],
   "vulnerabilities": [
@@ -231738,6 +231815,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2025-69873 on pkg:npm/ajv@6.12.7-osera-00001",
+      "id": "CVE-2025-69873",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69873"
+      },
+      "references": [
+        {
+          "id": "GHSA-2g4f-4pwh-qvx6",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2g4f-4pwh-qvx6"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/ajv@6.12.7-osera-00001"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2023-46233 on pkg:npm/crypto-js@4.1.2-osera-00001",
       "id": "CVE-2023-46233",
       "source": {
@@ -231764,6 +231867,23 @@
       ]
     },
     {
+      "bom-ref": "CVE-2022-24434 on pkg:npm/dicer@0.2.6-osera-00001",
+      "id": "CVE-2022-24434",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-24434"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:38Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/dicer@0.2.6-osera-00001"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2020-28469 on pkg:npm/glob-parent@3.1.1-osera-00001",
       "id": "CVE-2020-28469",
       "source": {
@@ -231786,6 +231906,127 @@
       "affects": [
         {
           "ref": "pkg:npm/glob-parent@3.1.1-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-4800 on pkg:npm/lodash@4.17.24-osera-00001",
+      "id": "CVE-2026-4800",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4800"
+      },
+      "references": [
+        {
+          "id": "GHSA-r5fr-rjxr-66jc",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:27Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/lodash@4.17.24-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-47935 on pkg:npm/multer@1.4.5-osera-00001",
+      "id": "CVE-2025-47935",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47935"
+      },
+      "references": [
+        {
+          "id": "GHSA-44fp-w29j-9vj5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-44fp-w29j-9vj5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:44Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33891 on pkg:npm/node-forge@1.3.4-osera-00001",
+      "id": "CVE-2026-33891",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33891"
+      },
+      "references": [
+        {
+          "id": "GHSA-5m6q-g25r-mvwx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5m6q-g25r-mvwx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:55Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-5c6j-r48x-rmvq on pkg:npm/serialize-javascript@6.0.3-osera-00001",
+      "id": "GHSA-5c6j-r48x-rmvq",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-5c6j-r48x-rmvq"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:33Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/serialize-javascript@6.0.3-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-23745 on pkg:npm/tar@6.2.2-osera-00001",
+      "id": "CVE-2026-23745",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23745"
+      },
+      "references": [
+        {
+          "id": "GHSA-8qq5-rm4j-mr97",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-8qq5-rm4j-mr97"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-10T22:51:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/tar@6.2.2-osera-00001"
         }
       ]
     }
