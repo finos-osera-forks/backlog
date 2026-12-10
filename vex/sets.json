@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:46:11Z",
+  "generated_at": "2026-12-10T17:51:25Z",
   "feed_version": 366,
   "sets": [
     {
@@ -10103,7 +10103,7 @@
         "com.fasterxml.jackson:jackson-bom@2.19.4.1-osera-00030"
       ],
       "state": "held",
-      "held_since": "2026-12-10T17:46:11Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
           "member": "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.19.4.1-osera-00030",
@@ -10126,107 +10126,11 @@
           "why": "not promoted"
         },
         {
-          "member": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-all@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-annotation-support@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-objects@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-retrofit2@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.jr:jackson-jr-stree@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
           "member": "com.fasterxml.jackson.module:jackson-module-afterburner@2.19.4.1-osera-00030",
           "why": "not promoted"
         },
         {
-          "member": "com.fasterxml.jackson.module:jackson-module-android-record@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-blackbird@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-guice7@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-guice@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
           "member": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-jsonSchema@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-kotlin@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-mrbean@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-no-ctor-deser@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-osgi@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-parameter-names@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-paranamer@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-scala_2.11@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-scala_2.13@2.19.4.1-osera-00030",
-          "why": "not promoted"
-        },
-        {
-          "member": "com.fasterxml.jackson.module:jackson-module-scala_3@2.19.4.1-osera-00030",
           "why": "not promoted"
         }
       ]
@@ -10396,10 +10300,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-10T17:46:11Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10570,10 +10474,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00006"
       ],
       "state": "held",
-      "held_since": "2026-12-10T15:46:13Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10744,10 +10648,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00009"
       ],
       "state": "held",
-      "held_since": "2026-12-10T16:56:07Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10802,10 +10706,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00010"
       ],
       "state": "held",
-      "held_since": "2026-12-10T17:46:11Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00010, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00010, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10860,10 +10764,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00011"
       ],
       "state": "held",
-      "held_since": "2026-12-10T16:36:10Z",
+      "held_since": "2026-12-10T17:51:25Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
