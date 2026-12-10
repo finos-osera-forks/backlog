@@ -1,7 +1,7 @@
 {
   "line": "jetty-9.2.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-10T08:33:21Z",
+  "as_of": "2026-12-10T08:36:55Z",
   "status": "fixed",
   "chain": "complete",
   "in_scope": 8,
@@ -130,5 +130,5 @@
     "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00014 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428",
     "promoted org.eclipse.jetty:jetty-server@9.4.58.v20250814-osera-00015 is on base 9.4.58.v20250814, the line has org.eclipse.jetty:jetty-server at 9.2.30.v20200428"
   ],
-  "consume": "org.finos.osera:osera-bom-jetty-9.2.x@2026.11.05"
+  "consume": "org.finos.osera:osera-bom-jetty-9.2.x@2026.12.10"
 }
