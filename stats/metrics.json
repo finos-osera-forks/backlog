@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T22:26:04Z",
+ "as_of": "2026-12-10T22:56:05Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -7,14 +7,14 @@
  ],
  "totals": {
   "supported_lines": 41,
-  "libraries": 649,
-  "library_versions": 898,
-  "releases": 2510,
-  "forks": 107,
-  "artifacts": 19864,
-  "cves": 377,
-  "cve_statements": 8882,
-  "release_sets": 782,
+  "libraries": 656,
+  "library_versions": 905,
+  "releases": 2517,
+  "forks": 114,
+  "artifacts": 19871,
+  "cves": 384,
+  "cve_statements": 8889,
+  "release_sets": 789,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -40,7 +40,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 551
+   "count": 558
   }
  ],
  "top_cves": [
@@ -182,6 +182,13 @@
   }
  ],
  "libraries": [
+  {
+   "library": "ajv",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "6.12.7-osera-00001",
+   "fixed_entries": 1
+  },
   {
    "library": "at.yawk.lz4:lz4-java",
    "ecosystem": "Java",
@@ -904,6 +911,13 @@
    "fixed_entries": 1
   },
   {
+   "library": "dicer",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "0.2.6-osera-00001",
+   "fixed_entries": 1
+  },
+  {
    "library": "dom4j:dom4j",
    "ecosystem": "Java",
    "releases": 5,
@@ -1219,11 +1233,25 @@
    "fixed_entries": 0
   },
   {
+   "library": "lodash",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "4.17.24-osera-00001",
+   "fixed_entries": 1
+  },
+  {
    "library": "log4j:log4j",
    "ecosystem": "Java",
    "releases": 8,
    "latest": "1.2.17.1-osera-00008",
    "fixed_entries": 35
+  },
+  {
+   "library": "multer",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "1.4.5-osera-00001",
+   "fixed_entries": 1
   },
   {
    "library": "net.minidev:accessors-smart",
@@ -1245,6 +1273,13 @@
    "releases": 1,
    "latest": "2.4.11.1-osera-00001",
    "fixed_entries": 0
+  },
+  {
+   "library": "node-forge",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "1.3.4-osera-00001",
+   "fixed_entries": 1
   },
   {
    "library": "ognl:ognl",
@@ -4717,6 +4752,20 @@
    "releases": 81,
    "latest": "1.27.1-osera-00008",
    "fixed_entries": 352
+  },
+  {
+   "library": "serialize-javascript",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "6.0.3-osera-00001",
+   "fixed_entries": 1
+  },
+  {
+   "library": "tar",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "6.2.2-osera-00001",
+   "fixed_entries": 1
   },
   {
    "library": "xerces:xercesImpl",
