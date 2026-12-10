@@ -89866,6 +89866,17 @@
       "first_seen": "2026-11-18T12:24:22Z"
     },
     {
+      "coordinate": "org.eclipse.jetty:jetty-servlet@9.2.30.v20200428-osera-00013",
+      "library": "org.eclipse.jetty:jetty-servlet",
+      "base": "9.2.30.v20200428",
+      "reason": "in the dependency graph of spring-boot-2.7.x at 9.4.58.v20250814, uploaded on 9.2.30.v20200428",
+      "lines": [
+        "spring-boot-2.7.x"
+      ],
+      "words": "org.eclipse.jetty:jetty-servlet@9.2.30.v20200428-osera-00013: in the dependency graph of spring-boot-2.7.x at 9.4.58.v20250814, uploaded on 9.2.30.v20200428",
+      "first_seen": "2026-12-10T09:31:10Z"
+    },
+    {
       "coordinate": "org.eclipse.jetty:jetty-spring@9.4.58.v20250814-osera-00001",
       "library": "org.eclipse.jetty:jetty-spring",
       "base": "9.4.58.v20250814",
