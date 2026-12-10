@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:31:05Z",
-  "feed_version": 365,
+  "generated_at": "2026-12-10T17:41:05Z",
+  "feed_version": 366,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -14148,6 +14148,15 @@
       "statements": 7
     },
     {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.19.1-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.19.1-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 8
+    },
+    {
       "set": "finos-osera-forks/patch-snakeyaml@v1.23.1-osera-00001",
       "members": 1,
       "coordinates": [
@@ -14218,6 +14227,15 @@
       ],
       "state": "in the feed",
       "statements": 7
+    },
+    {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.23.1-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.23.1-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 8
     },
     {
       "set": "finos-osera-forks/patch-snakeyaml@v1.26.1-osera-00001",
