@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T08:36:04Z",
-  "feed_version": 359,
+  "generated_at": "2026-12-10T08:41:14Z",
+  "feed_version": 360,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -10102,10 +10102,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00009"
       ],
       "state": "held",
-      "held_since": "2026-12-10T07:31:10Z",
+      "held_since": "2026-12-10T08:41:14Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -10218,10 +10218,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00011"
       ],
       "state": "held",
-      "held_since": "2026-12-10T08:36:04Z",
+      "held_since": "2026-12-10T08:41:14Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11411,6 +11411,26 @@
       ],
       "state": "in the feed",
       "statements": 13
+    },
+    {
+      "set": "finos-osera-forks/patch-jetty.project@v9.2.30.v20200428-osera-00013",
+      "members": 6,
+      "coordinates": [
+        "org.eclipse.jetty:jetty-http@9.2.30.v20200428-osera-00013",
+        "org.eclipse.jetty:jetty-io@9.2.30.v20200428-osera-00013",
+        "org.eclipse.jetty:jetty-security@9.2.30.v20200428-osera-00013",
+        "org.eclipse.jetty:jetty-server@9.2.30.v20200428-osera-00013",
+        "org.eclipse.jetty:jetty-servlet@9.2.30.v20200428-osera-00013",
+        "org.eclipse.jetty:jetty-util@9.2.30.v20200428-osera-00013"
+      ],
+      "state": "held",
+      "held_since": "2026-12-10T08:41:14Z",
+      "reasons": [
+        {
+          "member": "org.eclipse.jetty:jetty-servlet@9.2.30.v20200428-osera-00013",
+          "why": "not promoted"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-jetty.project@v9.4.58.v20250814-osera-00001",
@@ -13592,6 +13612,15 @@
       "statements": 7
     },
     {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.16.1-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.16.1-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 8
+    },
+    {
       "set": "finos-osera-forks/patch-snakeyaml@v1.17.1-osera-00001",
       "members": 1,
       "coordinates": [
@@ -13662,6 +13691,15 @@
       ],
       "state": "in the feed",
       "statements": 7
+    },
+    {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.17.1-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.17.1-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 8
     },
     {
       "set": "finos-osera-forks/patch-snakeyaml@v1.19.1-osera-00001",
@@ -14175,6 +14213,15 @@
       ],
       "state": "in the feed",
       "statements": 7
+    },
+    {
+      "set": "finos-osera-forks/patch-snakeyaml@v1.9.1-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "org.yaml:snakeyaml@1.9.1-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 8
     },
     {
       "set": "finos-osera-forks/patch-spring-amqp@v2.4.17.1-osera-00001",
