@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10T16:26:09Z",
+ "as_of": "2026-12-10T16:56:07Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 649,
   "library_versions": 898,
-  "releases": 2429,
+  "releases": 2448,
   "forks": 107,
-  "artifacts": 19593,
+  "artifacts": 19662,
   "cves": 377,
-  "cve_statements": 8737,
-  "release_sets": 773,
+  "cve_statements": 8767,
+  "release_sets": 774,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -40,7 +40,7 @@
   },
   {
    "date": "2026-12-10",
-   "count": 280
+   "count": 349
   }
  ],
  "top_cves": [
@@ -220,92 +220,92 @@
   {
    "library": "com.fasterxml.jackson.core:jackson-annotations",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.core:jackson-core",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
-   "fixed_entries": 244
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
+   "fixed_entries": 249
   },
   {
    "library": "com.fasterxml.jackson.core:jackson-databind",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
-   "fixed_entries": 587
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
+   "fixed_entries": 603
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-avro",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
-   "fixed_entries": 9
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
+   "fixed_entries": 11
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-csv",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-ion",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-properties",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-smile",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
-   "fixed_entries": 9
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
+   "fixed_entries": 11
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-toml",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 11
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-xml",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
@@ -318,15 +318,15 @@
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-eclipse-collections",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-guava",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
@@ -339,344 +339,344 @@
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-hibernate4",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-hibernate5",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-hibernate5-jakarta",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-hibernate6",
    "ecosystem": "Java",
-   "releases": 48,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 49,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-hppc",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-jakarta-jsonp",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-javax-money",
    "ecosystem": "Java",
-   "releases": 26,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 27,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-jaxrs",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-joda",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-joda-money",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-json-org",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-jsr353",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-moneta",
    "ecosystem": "Java",
-   "releases": 26,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 27,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.datatype:jackson-datatype-pcollections",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-base",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-cbor-provider",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-json-provider",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-smile-provider",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-xml-provider",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jakarta.rs:jackson-jakarta-rs-yaml-provider",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-base",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-cbor-provider",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-json-provider",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-smile-provider",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-xml-provider",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jaxrs:jackson-jaxrs-yaml-provider",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-all",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
-   "fixed_entries": 80
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
+   "fixed_entries": 85
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-annotation-support",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-extension-javatime",
    "ecosystem": "Java",
-   "releases": 26,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 27,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-objects",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-retrofit2",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.jr:jackson-jr-stree",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-afterburner",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-android-record",
    "ecosystem": "Java",
-   "releases": 26,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 27,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-blackbird",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-guice",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-guice7",
    "ecosystem": "Java",
-   "releases": 26,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 27,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-jakarta-xmlbind-annotations",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-jsonSchema",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-jsonSchema-jakarta",
    "ecosystem": "Java",
-   "releases": 48,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 49,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-kotlin",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-mrbean",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-no-ctor-deser",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-osgi",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-parameter-names",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-paranamer",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
@@ -689,36 +689,36 @@
   {
    "library": "com.fasterxml.jackson.module:jackson-module-scala_2.11",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-scala_2.12",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-scala_2.13",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson.module:jackson-module-scala_3",
    "ecosystem": "Java",
-   "releases": 66,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 67,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
    "library": "com.fasterxml.jackson:jackson-bom",
    "ecosystem": "Java",
-   "releases": 79,
-   "latest": "2.19.4.1-osera-00028",
+   "releases": 80,
+   "latest": "2.19.4.1-osera-00029",
    "fixed_entries": 0
   },
   {
