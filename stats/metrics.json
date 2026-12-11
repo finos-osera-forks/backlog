@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T13:26:12Z",
+ "as_of": "2026-12-11T13:56:05Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 660,
   "library_versions": 909,
-  "releases": 2567,
+  "releases": 2568,
   "forks": 118,
-  "artifacts": 19921,
-  "cves": 433,
-  "cve_statements": 9272,
-  "release_sets": 839,
+  "artifacts": 19922,
+  "cves": 434,
+  "cve_statements": 9295,
+  "release_sets": 840,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 44
+   "count": 45
   }
  ],
  "top_cves": [
@@ -1302,9 +1302,9 @@
   {
    "library": "node-forge",
    "ecosystem": "JavaScript",
-   "releases": 22,
-   "latest": "1.3.4-osera-00022",
-   "fixed_entries": 253
+   "releases": 23,
+   "latest": "1.3.4-osera-00023",
+   "fixed_entries": 276
   },
   {
    "library": "ognl:ognl",
