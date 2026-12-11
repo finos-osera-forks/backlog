@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 398,
+  "version": 399,
   "metadata": {
-    "timestamp": "2026-12-11T18:06:19Z",
+    "timestamp": "2026-12-11T18:36:13Z",
     "tools": {
       "components": [
         {
@@ -23275,6 +23275,17 @@
       "name": "postcss",
       "version": "7.0.40-osera-00002",
       "purl": "pkg:npm/postcss@7.0.40-osera-00002"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@7.0.40-osera-00003",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "postcss",
+      "version": "7.0.40-osera-00003",
+      "purl": "pkg:npm/postcss@7.0.40-osera-00003"
     },
     {
       "type": "library",
@@ -242869,6 +242880,84 @@
       "affects": [
         {
           "ref": "pkg:npm/postcss@7.0.40-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-44270 on pkg:npm/postcss@7.0.40-osera-00003",
+      "id": "CVE-2023-44270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-44270"
+      },
+      "references": [
+        {
+          "id": "GHSA-7fh5-64p2-3v2j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7fh5-64p2-3v2j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T18:32:43Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/postcss@7.0.40-osera-00003"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41305 on pkg:npm/postcss@7.0.40-osera-00003",
+      "id": "CVE-2026-41305",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41305"
+      },
+      "references": [
+        {
+          "id": "GHSA-qx2v-qp2m-jg93",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qx2v-qp2m-jg93"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T18:32:43Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/postcss@7.0.40-osera-00003"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45623 on pkg:npm/postcss@7.0.40-osera-00003",
+      "id": "CVE-2026-45623",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45623"
+      },
+      "references": [
+        {
+          "id": "GHSA-6g55-p6wh-862q",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6g55-p6wh-862q"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T18:32:43Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/postcss@7.0.40-osera-00003"
         }
       ]
     },
