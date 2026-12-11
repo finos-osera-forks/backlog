@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 381,
+  "version": 382,
   "metadata": {
-    "timestamp": "2026-12-11T05:16:06Z",
+    "timestamp": "2026-12-11T05:56:06Z",
     "tools": {
       "components": [
         {
@@ -23011,6 +23011,17 @@
       "name": "node-forge",
       "version": "1.3.4-osera-00011",
       "purl": "pkg:npm/node-forge@1.3.4-osera-00011"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/node-forge@1.3.4-osera-00012",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "node-forge",
+      "version": "1.3.4-osera-00012",
+      "purl": "pkg:npm/node-forge@1.3.4-osera-00012"
     },
     {
       "type": "library",
@@ -235140,6 +235151,318 @@
       "affects": [
         {
           "ref": "pkg:npm/node-forge@1.3.4-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118774 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118774",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118774"
+      },
+      "references": [
+        {
+          "id": "GHSA-9wg5-mj3p-v49q",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-9wg5-mj3p-v49q"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118775 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118775",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118775"
+      },
+      "references": [
+        {
+          "id": "GHSA-4642-5mcj-2rqw",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4642-5mcj-2rqw"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118776 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118776",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118776"
+      },
+      "references": [
+        {
+          "id": "GHSA-2vgq-wchc-25w7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2vgq-wchc-25w7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118777 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118777",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118777"
+      },
+      "references": [
+        {
+          "id": "GHSA-6wvx-3r32-xmcg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6wvx-3r32-xmcg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118778 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118778",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118778"
+      },
+      "references": [
+        {
+          "id": "GHSA-525v-9gp9-w22h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-525v-9gp9-w22h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118779 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118779",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118779"
+      },
+      "references": [
+        {
+          "id": "GHSA-7wch-p9px-956x",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7wch-p9px-956x"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118780 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118780",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118780"
+      },
+      "references": [
+        {
+          "id": "GHSA-4487-j8r4-4g2f",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4487-j8r4-4g2f"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-118781 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-118781",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118781"
+      },
+      "references": [
+        {
+          "id": "GHSA-h6cr-wjv9-3cpp",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-h6cr-wjv9-3cpp"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33891 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-33891",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33891"
+      },
+      "references": [
+        {
+          "id": "GHSA-5m6q-g25r-mvwx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5m6q-g25r-mvwx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33894 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-33894",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33894"
+      },
+      "references": [
+        {
+          "id": "GHSA-ppp5-5v6c-4jwp",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-ppp5-5v6c-4jwp"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33895 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-33895",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33895"
+      },
+      "references": [
+        {
+          "id": "GHSA-q67f-28xg-22rw",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-q67f-28xg-22rw"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-33896 on pkg:npm/node-forge@1.3.4-osera-00012",
+      "id": "CVE-2026-33896",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33896"
+      },
+      "references": [
+        {
+          "id": "GHSA-2328-f5f3-gj25",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2328-f5f3-gj25"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T05:44:21Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/node-forge@1.3.4-osera-00012"
         }
       ]
     },
