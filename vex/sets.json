@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:31:06Z",
-  "feed_version": 398,
+  "generated_at": "2026-12-11T18:36:13Z",
+  "feed_version": 399,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -874,7 +874,7 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00002",
-      "members": 13,
+      "members": 14,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00002",
         "@angular/common@19.2.26-osera-00002",
@@ -888,6 +888,7 @@
         "@angular/platform-browser@19.2.26-osera-00002",
         "@angular/platform-server@19.2.26-osera-00002",
         "@angular/router@19.2.26-osera-00002",
+        "@angular/service-worker@19.2.26-osera-00002",
         "@angular/upgrade@19.2.26-osera-00002"
       ],
       "state": "held",
@@ -14523,6 +14524,15 @@
       ],
       "state": "in the feed",
       "statements": 2
+    },
+    {
+      "set": "finos-osera-forks/patch-postcss@v7.0.40-osera-00003",
+      "members": 1,
+      "coordinates": [
+        "postcss@7.0.40-osera-00003"
+      ],
+      "state": "in the feed",
+      "statements": 3
     },
     {
       "set": "finos-osera-forks/patch-protobuf@v3.19.6.1-osera-00001",

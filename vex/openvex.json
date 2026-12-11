@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-11T18:06:19Z",
-  "version": 398,
+  "last_updated": "2026-12-11T18:36:12Z",
+  "version": 399,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -141186,6 +141186,54 @@
       "products": [
         {
           "@id": "pkg:npm/postcss@7.0.40-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-44270",
+        "aliases": [
+          "GHSA-7fh5-64p2-3v2j"
+        ]
+      },
+      "timestamp": "2026-12-11T18:32:43Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41305",
+        "aliases": [
+          "GHSA-qx2v-qp2m-jg93"
+        ]
+      },
+      "timestamp": "2026-12-11T18:32:43Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45623",
+        "aliases": [
+          "GHSA-6g55-p6wh-862q"
+        ]
+      },
+      "timestamp": "2026-12-11T18:32:43Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00003"
         }
       ],
       "status": "fixed",
