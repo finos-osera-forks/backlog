@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:21:05Z",
-  "feed_version": 379,
+  "generated_at": "2026-12-11T04:36:14Z",
+  "feed_version": 380,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -845,7 +845,7 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00001",
-      "members": 8,
+      "members": 9,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00001",
         "@angular/common@19.2.26-osera-00001",
@@ -854,7 +854,8 @@
         "@angular/elements@19.2.26-osera-00001",
         "@angular/forms@19.2.26-osera-00001",
         "@angular/platform-browser-dynamic@19.2.26-osera-00001",
-        "@angular/platform-browser@19.2.26-osera-00001"
+        "@angular/platform-browser@19.2.26-osera-00001",
+        "@angular/platform-server@19.2.26-osera-00001"
       ],
       "state": "held",
       "held_since": "2026-12-11T01:26:14Z",
@@ -4538,6 +4539,15 @@
       ],
       "state": "in the feed",
       "statements": 9
+    },
+    {
+      "set": "finos-osera-forks/patch-forge@v1.3.4-osera-00010",
+      "members": 1,
+      "coordinates": [
+        "node-forge@1.3.4-osera-00010"
+      ],
+      "state": "in the feed",
+      "statements": 10
     },
     {
       "set": "finos-osera-forks/patch-glob-parent@v3.1.1-osera-00001",
@@ -10650,10 +10660,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00006"
       ],
       "state": "held",
-      "held_since": "2026-12-11T04:21:05Z",
+      "held_since": "2026-12-11T04:36:14Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14210,6 +14220,15 @@
       ],
       "state": "in the feed",
       "statements": 9
+    },
+    {
+      "set": "finos-osera-forks/patch-node-tar@v6.2.2-osera-00010",
+      "members": 1,
+      "coordinates": [
+        "tar@6.2.2-osera-00010"
+      ],
+      "state": "in the feed",
+      "statements": 10
     },
     {
       "set": "finos-osera-forks/patch-ognl@v3.1.29.1-osera-00001",
