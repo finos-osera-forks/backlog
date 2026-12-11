@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T18:26:06Z",
+ "as_of": "2026-12-11T19:26:33Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 661,
   "library_versions": 910,
-  "releases": 2575,
+  "releases": 2577,
   "forks": 119,
-  "artifacts": 19929,
-  "cves": 441,
-  "cve_statements": 9368,
-  "release_sets": 847,
+  "artifacts": 19931,
+  "cves": 444,
+  "cve_statements": 9376,
+  "release_sets": 849,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 52
+   "count": 54
   }
  ],
  "top_cves": [
@@ -4781,9 +4781,9 @@
   {
    "library": "postcss",
    "ecosystem": "JavaScript",
-   "releases": 2,
-   "latest": "7.0.40-osera-00002",
-   "fixed_entries": 3
+   "releases": 4,
+   "latest": "7.0.40-osera-00004",
+   "fixed_entries": 11
   },
   {
    "library": "serialize-javascript",
