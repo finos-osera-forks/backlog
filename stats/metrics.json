@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T16:26:08Z",
+ "as_of": "2026-12-11T16:56:06Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 660,
   "library_versions": 909,
-  "releases": 2569,
+  "releases": 2571,
   "forks": 118,
-  "artifacts": 19923,
-  "cves": 435,
-  "cve_statements": 9319,
-  "release_sets": 841,
+  "artifacts": 19925,
+  "cves": 437,
+  "cve_statements": 9334,
+  "release_sets": 843,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 46
+   "count": 48
   }
  ],
  "top_cves": [
@@ -4781,16 +4781,16 @@
   {
    "library": "serialize-javascript",
    "ecosystem": "JavaScript",
-   "releases": 2,
-   "latest": "6.0.3-osera-00002",
-   "fixed_entries": 3
+   "releases": 3,
+   "latest": "6.0.3-osera-00003",
+   "fixed_entries": 6
   },
   {
    "library": "tar",
    "ecosystem": "JavaScript",
-   "releases": 11,
-   "latest": "6.2.2-osera-00011",
-   "fixed_entries": 66
+   "releases": 12,
+   "latest": "6.2.2-osera-00012",
+   "fixed_entries": 78
   },
   {
    "library": "ws",
