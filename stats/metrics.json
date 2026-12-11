@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T07:56:05Z",
+ "as_of": "2026-12-11T08:26:06Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 660,
   "library_versions": 909,
-  "releases": 2555,
+  "releases": 2558,
   "forks": 118,
-  "artifacts": 19909,
-  "cves": 421,
-  "cve_statements": 9123,
-  "release_sets": 827,
+  "artifacts": 19912,
+  "cves": 424,
+  "cve_statements": 9143,
+  "release_sets": 830,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 32
+   "count": 35
   }
  ],
  "top_cves": [
@@ -1246,9 +1246,9 @@
   {
    "library": "ip-address",
    "ecosystem": "JavaScript",
-   "releases": 1,
-   "latest": "9.0.6-osera-00001",
-   "fixed_entries": 1
+   "releases": 2,
+   "latest": "9.0.6-osera-00002",
+   "fixed_entries": 3
   },
   {
    "library": "lodash",
@@ -1302,9 +1302,9 @@
   {
    "library": "node-forge",
    "ecosystem": "JavaScript",
-   "releases": 15,
-   "latest": "1.3.4-osera-00015",
-   "fixed_entries": 120
+   "releases": 16,
+   "latest": "1.3.4-osera-00016",
+   "fixed_entries": 136
   },
   {
    "library": "ognl:ognl",
@@ -4795,9 +4795,9 @@
   {
    "library": "ws",
    "ecosystem": "JavaScript",
-   "releases": 1,
-   "latest": "8.17.2-osera-00001",
-   "fixed_entries": 1
+   "releases": 2,
+   "latest": "8.17.2-osera-00002",
+   "fixed_entries": 3
   },
   {
    "library": "xerces:xercesImpl",
