@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T18:01:07Z",
-  "feed_version": 397,
+  "generated_at": "2026-12-11T18:06:19Z",
+  "feed_version": 398,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -874,7 +874,7 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00002",
-      "members": 12,
+      "members": 13,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00002",
         "@angular/common@19.2.26-osera-00002",
@@ -883,6 +883,7 @@
         "@angular/elements@19.2.26-osera-00002",
         "@angular/forms@19.2.26-osera-00002",
         "@angular/language-service@19.2.26-osera-00002",
+        "@angular/localize@19.2.26-osera-00002",
         "@angular/platform-browser-dynamic@19.2.26-osera-00002",
         "@angular/platform-browser@19.2.26-osera-00002",
         "@angular/platform-server@19.2.26-osera-00002",
@@ -11171,10 +11172,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00011"
       ],
       "state": "held",
-      "held_since": "2026-12-11T18:01:07Z",
+      "held_since": "2026-12-11T18:06:19Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14513,6 +14514,15 @@
       ],
       "state": "in the feed",
       "statements": 1
+    },
+    {
+      "set": "finos-osera-forks/patch-postcss@v7.0.40-osera-00002",
+      "members": 1,
+      "coordinates": [
+        "postcss@7.0.40-osera-00002"
+      ],
+      "state": "in the feed",
+      "statements": 2
     },
     {
       "set": "finos-osera-forks/patch-protobuf@v3.19.6.1-osera-00001",
