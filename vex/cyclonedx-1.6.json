@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 386,
+  "version": 387,
   "metadata": {
-    "timestamp": "2026-12-11T08:16:07Z",
+    "timestamp": "2026-12-11T08:21:06Z",
     "tools": {
       "components": [
         {
@@ -23261,6 +23261,17 @@
       "name": "ws",
       "version": "8.17.2-osera-00001",
       "purl": "pkg:npm/ws@8.17.2-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ws@8.17.2-osera-00002",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "ws",
+      "version": "8.17.2-osera-00002",
+      "purl": "pkg:npm/ws@8.17.2-osera-00002"
     }
   ],
   "vulnerabilities": [
@@ -239010,6 +239021,58 @@
       "affects": [
         {
           "ref": "pkg:npm/ws@8.17.2-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-45736 on pkg:npm/ws@8.17.2-osera-00002",
+      "id": "CVE-2026-45736",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45736"
+      },
+      "references": [
+        {
+          "id": "GHSA-58qx-3vcg-4xpx",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-58qx-3vcg-4xpx"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T08:11:35Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/ws@8.17.2-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48779 on pkg:npm/ws@8.17.2-osera-00002",
+      "id": "CVE-2026-48779",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48779"
+      },
+      "references": [
+        {
+          "id": "GHSA-96hv-2xvq-fx4p",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-96hv-2xvq-fx4p"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T08:11:35Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/ws@8.17.2-osera-00002"
         }
       ]
     }
