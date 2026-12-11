@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T08:16:07Z",
-  "feed_version": 386,
+  "generated_at": "2026-12-11T08:21:06Z",
+  "feed_version": 387,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -10680,10 +10680,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00005"
       ],
       "state": "held",
-      "held_since": "2026-12-11T07:01:09Z",
+      "held_since": "2026-12-11T08:21:06Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11144,10 +11144,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00013"
       ],
       "state": "held",
-      "held_since": "2026-12-11T08:16:07Z",
+      "held_since": "2026-12-11T08:21:06Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00013, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00013, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -28467,6 +28467,15 @@
       ],
       "state": "in the feed",
       "statements": 1
+    },
+    {
+      "set": "finos-osera-forks/patch-ws@v8.17.2-osera-00002",
+      "members": 1,
+      "coordinates": [
+        "ws@8.17.2-osera-00002"
+      ],
+      "state": "in the feed",
+      "statements": 2
     },
     {
       "set": "finos-osera-forks/patch-xercesImpl@v2.11.0.1-osera-00001",
