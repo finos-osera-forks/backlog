@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T16:46:06Z",
-  "feed_version": 395,
+  "generated_at": "2026-12-11T16:56:06Z",
+  "feed_version": 396,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -874,7 +874,7 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00002",
-      "members": 10,
+      "members": 11,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00002",
         "@angular/common@19.2.26-osera-00002",
@@ -885,6 +885,7 @@
         "@angular/platform-browser-dynamic@19.2.26-osera-00002",
         "@angular/platform-browser@19.2.26-osera-00002",
         "@angular/platform-server@19.2.26-osera-00002",
+        "@angular/router@19.2.26-osera-00002",
         "@angular/upgrade@19.2.26-osera-00002"
       ],
       "state": "held",
@@ -10803,10 +10804,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00005"
       ],
       "state": "held",
-      "held_since": "2026-12-11T16:46:06Z",
+      "held_since": "2026-12-11T16:56:06Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14459,6 +14460,15 @@
       "statements": 11
     },
     {
+      "set": "finos-osera-forks/patch-node-tar@v6.2.2-osera-00012",
+      "members": 1,
+      "coordinates": [
+        "tar@6.2.2-osera-00012"
+      ],
+      "state": "in the feed",
+      "statements": 12
+    },
+    {
       "set": "finos-osera-forks/patch-ognl@v3.1.29.1-osera-00001",
       "members": 1,
       "coordinates": [
@@ -14690,6 +14700,15 @@
       ],
       "state": "in the feed",
       "statements": 2
+    },
+    {
+      "set": "finos-osera-forks/patch-serialize-javascript@v6.0.3-osera-00003",
+      "members": 1,
+      "coordinates": [
+        "serialize-javascript@6.0.3-osera-00003"
+      ],
+      "state": "in the feed",
+      "statements": 3
     },
     {
       "set": "finos-osera-forks/patch-snakeyaml@v1.16.1-osera-00001",
