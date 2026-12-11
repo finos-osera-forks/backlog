@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T00:56:07Z",
+ "as_of": "2026-12-11T01:26:14Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 656,
   "library_versions": 905,
-  "releases": 2529,
+  "releases": 2532,
   "forks": 114,
-  "artifacts": 19883,
-  "cves": 395,
-  "cve_statements": 8927,
-  "release_sets": 801,
+  "artifacts": 19886,
+  "cves": 398,
+  "cve_statements": 8942,
+  "release_sets": 804,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 6
+   "count": 9
   }
  ],
  "top_cves": [
@@ -1253,9 +1253,9 @@
   {
    "library": "multer",
    "ecosystem": "JavaScript",
-   "releases": 4,
-   "latest": "1.4.5-osera-00004",
-   "fixed_entries": 10
+   "releases": 5,
+   "latest": "1.4.5-osera-00005",
+   "fixed_entries": 15
   },
   {
    "library": "net.minidev:accessors-smart",
@@ -1281,9 +1281,9 @@
   {
    "library": "node-forge",
    "ecosystem": "JavaScript",
-   "releases": 4,
-   "latest": "1.3.4-osera-00004",
-   "fixed_entries": 10
+   "releases": 5,
+   "latest": "1.3.4-osera-00005",
+   "fixed_entries": 15
   },
   {
    "library": "ognl:ognl",
@@ -4767,9 +4767,9 @@
   {
    "library": "tar",
    "ecosystem": "JavaScript",
-   "releases": 4,
-   "latest": "6.2.2-osera-00004",
-   "fixed_entries": 10
+   "releases": 5,
+   "latest": "6.2.2-osera-00005",
+   "fixed_entries": 15
   },
   {
    "library": "xerces:xercesImpl",
