@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T04:21:05Z",
+ "as_of": "2026-12-11T04:56:05Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 656,
   "library_versions": 905,
-  "releases": 2543,
+  "releases": 2545,
   "forks": 114,
-  "artifacts": 19897,
-  "cves": 409,
-  "cve_statements": 9023,
-  "release_sets": 815,
+  "artifacts": 19899,
+  "cves": 411,
+  "cve_statements": 9043,
+  "release_sets": 817,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -44,7 +44,7 @@
   },
   {
    "date": "2026-12-11",
-   "count": 20
+   "count": 22
   }
  ],
  "top_cves": [
@@ -1281,9 +1281,9 @@
   {
    "library": "node-forge",
    "ecosystem": "JavaScript",
-   "releases": 9,
-   "latest": "1.3.4-osera-00009",
-   "fixed_entries": 45
+   "releases": 10,
+   "latest": "1.3.4-osera-00010",
+   "fixed_entries": 55
   },
   {
    "library": "ognl:ognl",
@@ -4767,9 +4767,9 @@
   {
    "library": "tar",
    "ecosystem": "JavaScript",
-   "releases": 9,
-   "latest": "6.2.2-osera-00009",
-   "fixed_entries": 45
+   "releases": 10,
+   "latest": "6.2.2-osera-00010",
+   "fixed_entries": 55
   },
   {
    "library": "xerces:xercesImpl",
