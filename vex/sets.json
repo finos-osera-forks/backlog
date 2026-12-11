@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:06:08Z",
-  "feed_version": 399,
+  "generated_at": "2026-12-11T19:11:21Z",
+  "feed_version": 400,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -874,12 +874,13 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00002",
-      "members": 14,
+      "members": 15,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00002",
         "@angular/common@19.2.26-osera-00002",
         "@angular/compiler-cli@19.2.26-osera-00002",
         "@angular/compiler@19.2.26-osera-00002",
+        "@angular/core@19.2.26-osera-00002",
         "@angular/elements@19.2.26-osera-00002",
         "@angular/forms@19.2.26-osera-00002",
         "@angular/language-service@19.2.26-osera-00002",
@@ -10825,10 +10826,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00005"
       ],
       "state": "held",
-      "held_since": "2026-12-11T18:51:09Z",
+      "held_since": "2026-12-11T19:11:21Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00005, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11115,10 +11116,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00010"
       ],
       "state": "held",
-      "held_since": "2026-12-11T18:21:52Z",
+      "held_since": "2026-12-11T19:11:21Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00010, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00010, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14533,6 +14534,15 @@
       ],
       "state": "in the feed",
       "statements": 3
+    },
+    {
+      "set": "finos-osera-forks/patch-postcss@v7.0.40-osera-00004",
+      "members": 1,
+      "coordinates": [
+        "postcss@7.0.40-osera-00004"
+      ],
+      "state": "in the feed",
+      "statements": 5
     },
     {
       "set": "finos-osera-forks/patch-protobuf@v3.19.6.1-osera-00001",

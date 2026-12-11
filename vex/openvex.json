@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-11T18:36:12Z",
-  "version": 399,
+  "last_updated": "2026-12-11T19:11:21Z",
+  "version": 400,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -141234,6 +141234,86 @@
       "products": [
         {
           "@id": "pkg:npm/postcss@7.0.40-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-44270",
+        "aliases": [
+          "GHSA-7fh5-64p2-3v2j"
+        ]
+      },
+      "timestamp": "2026-12-11T19:04:48Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41305",
+        "aliases": [
+          "GHSA-qx2v-qp2m-jg93"
+        ]
+      },
+      "timestamp": "2026-12-11T19:04:48Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45623",
+        "aliases": [
+          "GHSA-6g55-p6wh-862q"
+        ]
+      },
+      "timestamp": "2026-12-11T19:04:48Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-69153",
+        "aliases": [
+          "GHSA-fxqj-rqcc-2cmp"
+        ]
+      },
+      "timestamp": "2026-12-11T19:04:48Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-73646",
+        "aliases": [
+          "GHSA-r28c-9q8g-f849"
+        ]
+      },
+      "timestamp": "2026-12-11T19:04:48Z",
+      "products": [
+        {
+          "@id": "pkg:npm/postcss@7.0.40-osera-00004"
         }
       ],
       "status": "fixed",
