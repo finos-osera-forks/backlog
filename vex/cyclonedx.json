@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 397,
+  "version": 398,
   "metadata": {
-    "timestamp": "2026-12-11T17:21:27Z",
+    "timestamp": "2026-12-11T18:06:19Z",
     "tools": {
       "components": [
         {
@@ -23264,6 +23264,17 @@
       "name": "postcss",
       "version": "7.0.40-osera-00001",
       "purl": "pkg:npm/postcss@7.0.40-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@7.0.40-osera-00002",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "postcss",
+      "version": "7.0.40-osera-00002",
+      "purl": "pkg:npm/postcss@7.0.40-osera-00002"
     },
     {
       "type": "library",
@@ -242806,6 +242817,58 @@
       "affects": [
         {
           "ref": "pkg:npm/postcss@7.0.40-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2023-44270 on pkg:npm/postcss@7.0.40-osera-00002",
+      "id": "CVE-2023-44270",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-44270"
+      },
+      "references": [
+        {
+          "id": "GHSA-7fh5-64p2-3v2j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-7fh5-64p2-3v2j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T18:00:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/postcss@7.0.40-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41305 on pkg:npm/postcss@7.0.40-osera-00002",
+      "id": "CVE-2026-41305",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41305"
+      },
+      "references": [
+        {
+          "id": "GHSA-qx2v-qp2m-jg93",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qx2v-qp2m-jg93"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-11T18:00:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/postcss@7.0.40-osera-00002"
         }
       ]
     },
