@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:31:07Z",
+  "generated_at": "2026-12-13T12:36:13Z",
   "feed_version": 400,
   "sets": [
     {
@@ -1019,18 +1019,19 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00007",
-      "members": 3,
+      "members": 4,
       "coordinates": [
+        "@angular/animations@19.2.26-osera-00007",
         "@angular/common@19.2.26-osera-00007",
         "@angular/compiler-cli@19.2.26-osera-00007",
         "@angular/compiler@19.2.26-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-12-13T10:26:08Z",
+      "held_since": "2026-12-13T12:36:13Z",
       "reasons": [
         {
-          "member": "@angular/common@19.2.26-osera-00007",
-          "why": "release record not read: the verdict of @angular/common@19.2.26-osera-00007 speaks for npm/@angular:common@19.2.26-osera-00007"
+          "member": "@angular/animations@19.2.26-osera-00007",
+          "why": "release record not read: the verdict of @angular/animations@19.2.26-osera-00007 speaks for npm/@angular:animations@19.2.26-osera-00007"
         }
       ]
     },
