@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:21:27Z",
+  "generated_at": "2026-12-13T23:26:07Z",
   "feed_version": 400,
   "sets": [
     {
@@ -1048,13 +1048,14 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00008",
-      "members": 6,
+      "members": 7,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00008",
         "@angular/common@19.2.26-osera-00008",
         "@angular/compiler-cli@19.2.26-osera-00008",
         "@angular/compiler@19.2.26-osera-00008",
         "@angular/elements@19.2.26-osera-00008",
+        "@angular/platform-browser-dynamic@19.2.26-osera-00008",
         "@angular/platform-browser@19.2.26-osera-00008"
       ],
       "state": "held",
