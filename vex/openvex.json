@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-11T19:11:21Z",
-  "version": 400,
+  "last_updated": "2026-12-14T10:31:11Z",
+  "version": 401,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -141402,6 +141402,38 @@
       "products": [
         {
           "@id": "pkg:npm/serialize-javascript@6.0.3-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102422",
+        "aliases": [
+          "GHSA-pqg4-j6r4-53mv"
+        ]
+      },
+      "timestamp": "2026-12-14T10:24:32Z",
+      "products": [
+        {
+          "@id": "pkg:npm/shell-quote@1.8.5-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13311",
+        "aliases": [
+          "GHSA-395f-4hp3-45gv"
+        ]
+      },
+      "timestamp": "2026-12-14T10:24:32Z",
+      "products": [
+        {
+          "@id": "pkg:npm/shell-quote@1.8.5-osera-00002"
         }
       ],
       "status": "fixed",
