@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T16:56:13Z",
+ "as_of": "2026-12-14T17:26:10Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -9,12 +9,12 @@
   "supported_lines": 41,
   "libraries": 663,
   "library_versions": 912,
-  "releases": 2580,
+  "releases": 2581,
   "forks": 121,
-  "artifacts": 19934,
-  "cves": 448,
-  "cve_statements": 9388,
-  "release_sets": 852,
+  "artifacts": 19935,
+  "cves": 449,
+  "cve_statements": 9398,
+  "release_sets": 853,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -48,7 +48,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 3
+   "count": 4
   }
  ],
  "top_cves": [
@@ -1278,9 +1278,9 @@
   {
    "library": "multer",
    "ecosystem": "JavaScript",
-   "releases": 9,
-   "latest": "1.4.5-osera-00009",
-   "fixed_entries": 45
+   "releases": 10,
+   "latest": "1.4.5-osera-00010",
+   "fixed_entries": 55
   },
   {
    "library": "net.minidev:accessors-smart",
