@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14T16:26:15Z",
+ "as_of": "2026-12-14T16:56:13Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -7,14 +7,14 @@
  ],
  "totals": {
   "supported_lines": 41,
-  "libraries": 662,
-  "library_versions": 911,
-  "releases": 2578,
-  "forks": 120,
-  "artifacts": 19932,
-  "cves": 446,
-  "cve_statements": 9378,
-  "release_sets": 850,
+  "libraries": 663,
+  "library_versions": 912,
+  "releases": 2580,
+  "forks": 121,
+  "artifacts": 19934,
+  "cves": 448,
+  "cve_statements": 9388,
+  "release_sets": 852,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -48,7 +48,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 1
+   "count": 3
   }
  ],
  "top_cves": [
@@ -1278,9 +1278,9 @@
   {
    "library": "multer",
    "ecosystem": "JavaScript",
-   "releases": 8,
-   "latest": "1.4.5-osera-00008",
-   "fixed_entries": 36
+   "releases": 9,
+   "latest": "1.4.5-osera-00009",
+   "fixed_entries": 45
   },
   {
    "library": "net.minidev:accessors-smart",
@@ -4781,6 +4781,13 @@
    "releases": 82,
    "latest": "1.28.1-osera-00008",
    "fixed_entries": 359
+  },
+  {
+   "library": "piscina",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "4.8.1-osera-00001",
+   "fixed_entries": 1
   },
   {
    "library": "postcss",
