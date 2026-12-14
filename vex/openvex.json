@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-14T16:46:13Z",
-  "version": 402,
+  "last_updated": "2026-12-14T17:26:10Z",
+  "version": 403,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -136082,6 +136082,166 @@
       "products": [
         {
           "@id": "pkg:npm/multer@1.4.5-osera-00009"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-47935",
+        "aliases": [
+          "GHSA-44fp-w29j-9vj5"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-47944",
+        "aliases": [
+          "GHSA-4pg4-qvpc-4q3h"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48997",
+        "aliases": [
+          "GHSA-g5hg-p3ph-g8qg"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-2359",
+        "aliases": [
+          "GHSA-v52c-386h-88mc"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-3304",
+        "aliases": [
+          "GHSA-xf7r-hgr6-v32p"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-3520",
+        "aliases": [
+          "GHSA-5528-5vmv-3xc2"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5079",
+        "aliases": [
+          "GHSA-72gw-mp4g-v24j"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77063",
+        "aliases": [
+          "GHSA-qvfw-j98x-7q72"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77078",
+        "aliases": [
+          "GHSA-wc9g-mqfw-jrwm"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-82333",
+        "aliases": [
+          "GHSA-535w-7cp7-47q4"
+        ]
+      },
+      "timestamp": "2026-12-14T17:20:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00010"
         }
       ],
       "status": "fixed",
