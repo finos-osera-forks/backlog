@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:36:11Z",
-  "feed_version": 401,
+  "generated_at": "2026-12-14T16:46:13Z",
+  "feed_version": 402,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -1077,12 +1077,13 @@
     },
     {
       "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00009",
-      "members": 14,
+      "members": 15,
       "coordinates": [
         "@angular/animations@19.2.26-osera-00009",
         "@angular/common@19.2.26-osera-00009",
         "@angular/compiler-cli@19.2.26-osera-00009",
         "@angular/compiler@19.2.26-osera-00009",
+        "@angular/core@19.2.26-osera-00009",
         "@angular/elements@19.2.26-osera-00009",
         "@angular/forms@19.2.26-osera-00009",
         "@angular/language-service@19.2.26-osera-00009",
@@ -11086,10 +11087,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00006"
       ],
       "state": "held",
-      "held_since": "2026-12-14T16:01:13Z",
+      "held_since": "2026-12-14T16:46:13Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00006, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11144,10 +11145,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-12-14T16:36:11Z",
+      "held_since": "2026-12-14T16:46:13Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00007, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11376,10 +11377,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00011"
       ],
       "state": "held",
-      "held_since": "2026-12-14T15:56:14Z",
+      "held_since": "2026-12-14T16:46:13Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00011, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14549,6 +14550,15 @@
       "statements": 8
     },
     {
+      "set": "finos-osera-forks/patch-multer@v1.4.5-osera-00009",
+      "members": 1,
+      "coordinates": [
+        "multer@1.4.5-osera-00009"
+      ],
+      "state": "in the feed",
+      "statements": 9
+    },
+    {
       "set": "finos-osera-forks/patch-mysql-connector-j@v8.0.33.1-osera-00002",
       "members": 1,
       "coordinates": [
@@ -14706,6 +14716,15 @@
       "members": 1,
       "coordinates": [
         "org.postgresql:postgresql@42.3.10.1-osera-00001"
+      ],
+      "state": "in the feed",
+      "statements": 1
+    },
+    {
+      "set": "finos-osera-forks/patch-piscina@v4.8.1-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "piscina@4.8.1-osera-00001"
       ],
       "state": "in the feed",
       "statements": 1
