@@ -20,6 +20,12 @@
    "first_seen": "2026-10-18T21:05:14Z"
   },
   {
+   "cve": "CVE-2017-16116",
+   "library": "string",
+   "version": "3.0.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2017-18640",
    "library": "org.yaml:snakeyaml",
    "version": "1.16",
@@ -152,10 +158,28 @@
    "first_seen": "2026-11-24T23:47:14Z"
   },
   {
+   "cve": "CVE-2020-26311",
+   "library": "useragent",
+   "version": "2.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2020-26939",
    "library": "org.bouncycastle:bcprov-jdk15",
    "version": "1.46",
    "first_seen": "2026-10-28T00:53:00Z"
+  },
+  {
+   "cve": "CVE-2020-36604",
+   "library": "hoek",
+   "version": "2.16.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2020-8203",
+   "library": "lodash.pick",
+   "version": "4.4.0",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2020-8908",
@@ -164,10 +188,22 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2021-21366",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2021-28165",
    "library": "org.eclipse.jetty:jetty-server",
    "version": "9.2.30.v20200428",
    "first_seen": "2026-10-18T21:05:14Z"
+  },
+  {
+   "cve": "CVE-2021-32796",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2021-34428",
@@ -578,6 +614,12 @@
    "first_seen": "2026-10-18T21:05:14Z"
   },
   {
+   "cve": "CVE-2022-39353",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2022-40152",
    "library": "com.fasterxml.woodstox:woodstox-core",
    "version": "5.0.3",
@@ -698,6 +740,12 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2023-30533",
+   "library": "xlsx",
+   "version": "0.18.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2023-30608",
    "library": "sqlparse",
    "version": "0.3.1",
@@ -782,6 +830,12 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2023-45133",
+   "library": "babel-traverse",
+   "version": "6.26.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2023-45803",
    "library": "urllib3",
    "version": "1.24.3",
@@ -836,6 +890,12 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2024-22363",
+   "library": "xlsx",
+   "version": "0.18.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2024-23342",
    "library": "ecdsa",
    "version": "0.19.2",
@@ -852,6 +912,12 @@
    "library": "org.apache.commons:commons-compress",
    "version": "1.21",
    "first_seen": "2026-10-27T23:35:00Z"
+  },
+  {
+   "cve": "CVE-2024-29415",
+   "library": "ip",
+   "version": "1.1.9",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2024-29415",
@@ -980,6 +1046,12 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2024-4068",
+   "library": "braces",
+   "version": "1.8.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2024-4340",
    "library": "sqlparse",
    "version": "0.3.1",
@@ -1062,6 +1134,12 @@
    "library": "org.springframework:spring-websocket",
    "version": "5.3.39",
    "first_seen": "2026-10-27T23:35:00Z"
+  },
+  {
+   "cve": "CVE-2025-43859",
+   "library": "h11",
+   "version": "0.14.0",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2025-46392",
@@ -1172,10 +1250,22 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2025-54121",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2025-54798",
    "library": "tmp",
    "version": "0.0.33",
    "first_seen": "2026-11-25T06:23:06Z"
+  },
+  {
+   "cve": "CVE-2025-62727",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2025-66418",
@@ -1302,6 +1392,60 @@
    "library": "ip-address",
    "version": "9.0.5",
    "first_seen": "2026-11-24T21:15:10Z"
+  },
+  {
+   "cve": "CVE-2026-101917",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-101918",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102267",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102268",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102269",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102270",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102271",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102274",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-102275",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-102422",
@@ -1490,6 +1634,180 @@
    "first_seen": "2026-11-24T21:15:10Z"
   },
   {
+   "cve": "CVE-2026-112390",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112391",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112392",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112393",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112394",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112395",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112396",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112397",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112398",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112399",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112400",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112401",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112402",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112403",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112404",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112405",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112406",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112891",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112892",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112893",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112894",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112895",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112896",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112897",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112898",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112899",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112900",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112901",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-112902",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-112942",
    "library": "launch-editor",
    "version": "2.13.2",
@@ -1560,6 +1878,18 @@
    "library": "pypdf",
    "version": "6.14.2",
    "first_seen": "2026-11-25T14:25:00Z"
+  },
+  {
+   "cve": "CVE-2026-114145",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-114501",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-114605",
@@ -1820,6 +2150,18 @@
    "first_seen": "2026-11-24T23:47:14Z"
   },
   {
+   "cve": "CVE-2026-128066",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-128067",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-128089",
    "library": "dnspython",
    "version": "2.8.0",
@@ -1854,6 +2196,12 @@
    "library": "cross-spawn",
    "version": "7.0.6",
    "first_seen": "2026-12-02T13:00:07Z"
+  },
+  {
+   "cve": "CVE-2026-140000",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140001",
@@ -1904,10 +2252,34 @@
    "first_seen": "2026-12-02T21:00:08Z"
   },
   {
+   "cve": "CVE-2026-140118",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-140119",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-140229",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140230",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140230",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140231",
@@ -1916,10 +2288,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140231",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140234",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140234",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140235",
@@ -1928,10 +2312,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140235",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140236",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140236",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140237",
@@ -1940,10 +2336,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140237",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140238",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140238",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140239",
@@ -1952,7 +2360,25 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140239",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140240",
+   "library": "tar",
+   "version": "7.5.23",
+   "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140240",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-140241",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
@@ -1960,8 +2386,8 @@
   {
    "cve": "CVE-2026-140241",
    "library": "tar",
-   "version": "7.5.23",
-   "first_seen": "2026-12-03T08:00:03Z"
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140242",
@@ -1976,10 +2402,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140244",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140245",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140245",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140246",
@@ -1988,10 +2426,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140246",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140247",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140247",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140248",
@@ -2000,10 +2450,22 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140248",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140249",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-140249",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-140250",
@@ -2012,16 +2474,58 @@
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140250",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140251",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-03T08:00:03Z"
   },
   {
+   "cve": "CVE-2026-140251",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-140252",
    "library": "tar",
    "version": "7.5.23",
    "first_seen": "2026-12-02T13:00:07Z"
+  },
+  {
+   "cve": "CVE-2026-140252",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-144291",
+   "library": "glob",
+   "version": "10.5.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-144302",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-144303",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-144304",
+   "library": "certifi",
+   "version": "2026.7.22",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-1703",
@@ -2064,6 +2568,12 @@
    "library": "org.eclipse.jetty:jetty-http",
    "version": "9.4.58.v20250814",
    "first_seen": "2026-10-21T21:40:49Z"
+  },
+  {
+   "cve": "CVE-2026-19693",
+   "library": "extract-zip",
+   "version": "2.0.1",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-21441",
@@ -2228,6 +2738,12 @@
    "first_seen": "2026-11-25T05:38:51Z"
   },
   {
+   "cve": "CVE-2026-32597",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-3260",
    "library": "io.undertow:undertow-core",
    "version": "2.2.41.Final",
@@ -2346,6 +2862,12 @@
    "library": "org.apache.logging.log4j:log4j-layout-template-json",
    "version": "2.17.2",
    "first_seen": "2026-10-18T21:05:14Z"
+  },
+  {
+   "cve": "CVE-2026-34601",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-3520",
@@ -2480,10 +3002,40 @@
    "first_seen": "2026-10-27T23:35:00Z"
   },
   {
+   "cve": "CVE-2026-41066",
+   "library": "lxml",
+   "version": "6.0.4",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-41305",
    "library": "postcss",
    "version": "7.0.39",
    "first_seen": "2026-11-24T22:34:53Z"
+  },
+  {
+   "cve": "CVE-2026-41672",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-41673",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-41674",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-41675",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-41694",
@@ -2888,6 +3440,42 @@
    "first_seen": "2026-11-25T05:23:34Z"
   },
   {
+   "cve": "CVE-2026-48522",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48523",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48524",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48525",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48526",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48710",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-48758",
    "library": "@sigstore/core",
    "version": "2.0.0",
@@ -2904,6 +3492,18 @@
    "library": "sigstore",
    "version": "3.1.0",
    "first_seen": "2026-11-24T22:22:15Z"
+  },
+  {
+   "cve": "CVE-2026-48817",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-48818",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-48988",
@@ -3020,10 +3620,28 @@
    "first_seen": "2026-11-25T10:42:01Z"
   },
   {
+   "cve": "CVE-2026-54282",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-54283",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-54284",
    "library": "sqlparse",
    "version": "0.3.1",
    "first_seen": "2026-11-25T06:23:06Z"
+  },
+  {
+   "cve": "CVE-2026-54284",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-54285",
@@ -3164,6 +3782,12 @@
    "first_seen": "2026-11-05T14:00:09Z"
   },
   {
+   "cve": "CVE-2026-56876",
+   "library": "extract-zip",
+   "version": "2.0.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-5795",
    "library": "org.eclipse.jetty:jetty-jaspi",
    "version": "9.4.58.v20250814",
@@ -3260,10 +3884,22 @@
    "first_seen": "2026-11-25T06:23:06Z"
   },
   {
+   "cve": "CVE-2026-59893",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-59894",
    "library": "sqlparse",
    "version": "0.3.1",
    "first_seen": "2026-11-25T06:23:06Z"
+  },
+  {
+   "cve": "CVE-2026-59894",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-59922",
@@ -3464,6 +4100,12 @@
    "first_seen": "2026-11-25T06:23:06Z"
   },
   {
+   "cve": "CVE-2026-71491",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-71852",
    "library": "pypdf",
    "version": "6.14.2",
@@ -3554,10 +4196,64 @@
    "first_seen": "2026-10-28T00:47:00Z"
   },
   {
+   "cve": "CVE-2026-83605",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83607",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83608",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83610",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83611",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83613",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83615",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-83616",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-84305",
    "library": "sqlparse",
    "version": "0.3.1",
    "first_seen": "2026-11-25T06:23:06Z"
+  },
+  {
+   "cve": "CVE-2026-84305",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-84309",
@@ -3680,10 +4376,88 @@
    "first_seen": "2026-11-24T22:22:15Z"
   },
   {
+   "cve": "CVE-2026-96636",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96637",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96638",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96639",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96640",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96641",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96642",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96643",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96644",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-96778",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-97687",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-97688",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
    "cve": "CVE-2026-97689",
    "library": "urllib3",
    "version": "1.24.3",
    "first_seen": "2026-11-24T23:47:14Z"
+  },
+  {
+   "cve": "CVE-2026-97689",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "CVE-2026-97698",
@@ -3702,6 +4476,12 @@
    "library": "ch.qos.logback:logback-core",
    "version": "1.2.13",
    "first_seen": "2026-10-27T23:35:00Z"
+  },
+  {
+   "cve": "GHSA-23mf-xhv8-69c2",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "GHSA-253c-mchw-3w2r",
@@ -3726,6 +4506,42 @@
    "library": "msgpack",
    "version": "1.1.2",
    "first_seen": "2026-11-25T05:23:34Z"
+  },
+  {
+   "cve": "GHSA-78g4-xqwv-q3g8",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "GHSA-f9j4-qggq-h239",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "GHSA-fx3j-rwgx-fr94",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "GHSA-m64x-33q8-m5h7",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "GHSA-pxh4-856f-4h89",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z"
+  },
+  {
+   "cve": "GHSA-w8jc-g24h-crhw",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z"
   },
   {
    "cve": "GHSA-xmj3-9gf7-h52w",

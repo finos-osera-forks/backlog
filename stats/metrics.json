@@ -1,20 +1,21 @@
 {
- "as_of": "2026-12-15T19:26:13Z",
+ "as_of": "2026-12-15T20:57:53Z",
  "environment": "production",
  "ecosystems": [
   "Java",
-  "JavaScript"
+  "JavaScript",
+  "Python"
  ],
  "totals": {
-  "supported_lines": 41,
-  "libraries": 664,
-  "library_versions": 913,
-  "releases": 2584,
-  "forks": 122,
-  "artifacts": 19938,
-  "cves": 452,
-  "cve_statements": 9412,
-  "release_sets": 856,
+  "supported_lines": 71,
+  "libraries": 679,
+  "library_versions": 928,
+  "releases": 2600,
+  "forks": 123,
+  "artifacts": 20178,
+  "cves": 469,
+  "cve_statements": 9624,
+  "release_sets": 872,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -160,15 +161,23 @@
   },
   {
    "date": "2026-12-10",
-   "count": 564
+   "count": 565
   },
   {
    "date": "2026-12-11",
-   "count": 54
+   "count": 90
+  },
+  {
+   "date": "2026-12-12",
+   "count": 38
+  },
+  {
+   "date": "2026-12-13",
+   "count": 38
   },
   {
    "date": "2026-12-14",
-   "count": 4
+   "count": 131
   },
   {
    "date": "2026-12-15",
@@ -314,6 +323,111 @@
   }
  ],
  "libraries": [
+  {
+   "library": "@angular/animations",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/common",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 49
+  },
+  {
+   "library": "@angular/compiler",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 35
+  },
+  {
+   "library": "@angular/compiler-cli",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/core",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 49
+  },
+  {
+   "library": "@angular/elements",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/forms",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/language-service",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 35
+  },
+  {
+   "library": "@angular/localize",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-browser",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-browser-dynamic",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-server",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 37
+  },
+  {
+   "library": "@angular/router",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 7
+  },
+  {
+   "library": "@angular/service-worker",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/upgrade",
+   "ecosystem": "JavaScript",
+   "releases": 16,
+   "latest": "19.2.26-osera-00016",
+   "fixed_entries": 0
+  },
   {
    "library": "ajv",
    "ecosystem": "JavaScript",
@@ -4965,6 +5079,1366 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2017-16116",
+   "summary": "Regular Expression Denial of Service in string package",
+   "library": "string",
+   "version": "3.0.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2020-26311",
+   "summary": "useragent Regular Expression Denial of Service vulnerability",
+   "library": "useragent",
+   "version": "2.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2020-36604",
+   "summary": "hoek subject to prototype pollution via the clone function.",
+   "library": "hoek",
+   "version": "2.16.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2020-8203",
+   "summary": "Prototype Pollution in lodash",
+   "library": "lodash.pick",
+   "version": "4.4.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2021-21366",
+   "summary": "Misinterpretation of malicious XML input",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 4.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2021-32796",
+   "summary": "Misinterpretation of malicious XML input",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2022-39353",
+   "summary": "xmldom allows multiple root nodes in a DOM",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2023-30533",
+   "summary": "Prototype Pollution in sheetJS",
+   "library": "xlsx",
+   "version": "0.18.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2023-45133",
+   "summary": "Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code",
+   "library": "babel-traverse",
+   "version": "6.26.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2024-22363",
+   "summary": "SheetJS Regular Expression Denial of Service (ReDoS)",
+   "library": "xlsx",
+   "version": "0.18.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2024-29415",
+   "summary": "ip SSRF improper categorization in isPublic",
+   "library": "ip",
+   "version": "1.1.9",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2024-4068",
+   "summary": "Uncontrolled resource consumption in braces",
+   "library": "braces",
+   "version": "1.8.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2025-43859",
+   "summary": "h11 accepts some malformed Chunked-Encoding bodies",
+   "library": "h11",
+   "version": "0.14.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2025-54121",
+   "summary": "Starlette has possible denial-of-service vector when parsing large files in multipart forms",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2025-62727",
+   "summary": "Starlette vulnerable to O(n^2) DoS via Range header merging in ``starlette.responses.FileResponse``",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-101917",
+   "summary": "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-101918",
+   "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102267",
+   "summary": "PyJWT: PyJWKClient follows redirects when fetching JWKS",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102268",
+   "summary": "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102269",
+   "summary": "PyJWT: Non-canonical signature segments enable raw-token revocation bypass",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102270",
+   "summary": "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 4.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102271",
+   "summary": "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102274",
+   "summary": "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102275",
+   "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112390",
+   "summary": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112391",
+   "summary": "Pillow is a Python imaging library. From 5.1.0 until 13.0.0, Pillow's PdfParser.get_value() can recurse without a limit while reading nested PDF objects. The parser follows attacker-controlled arrays ",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112392",
+   "summary": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112393",
+   "summary": "Pillow is a Python imaging library. From 2.0.0 until 13.0.0, Pillow has a heap buffer overflow and stale-heap disclosure in _tiffWriteProc when saving compressed TIFF data through libtiff to a target ",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112394",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's P;2L and P;4L raw decoders can read past the end of an input buffer. ImagingRawDecode calculates a packed-pixel row size, while the unpack",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112395",
+   "summary": "Pillow is a Python imaging library. From 8.2.0 until 13.0.0, Pillow's tiled-TIFF decoder can read past the tile buffer while copying four-byte pixels. In _decodeTile, libtiff can return a tile allocat",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112396",
+   "summary": "Pillow is a Python imaging library. From 11.3.0 until 13.0.0, Pillow has a heap use-after-free when libtiff rejects a tag while encoding TIFF data to an in-memory buffer. When an application saves att",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112397",
+   "summary": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112398",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's FlashPix JPEG-tile decoder can write decoded scanlines beyond the allocated tile buffer. FlashPix (FPX) JPEG decoding selects raw mode LA ",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112399",
+   "summary": "Pillow: APNG background disposal allocates full canvas before decompression bomb check",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112400",
+   "summary": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112401",
+   "summary": "Pillow is a Python imaging library. From 5.4.0 until 13.0.0, Pillow performs quadratic copying while parsing GIF comments. GifImageFile._seek() repeatedly appends immutable bytes for comment sub-block",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112402",
+   "summary": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112403",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's JPEG decoder can write a full-width scanline into a buffer sized for a requested draft scale. ImagingJpegDecode does not verify libjpeg's ",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112404",
+   "summary": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112405",
+   "summary": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112406",
+   "summary": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112891",
+   "summary": "Pillow is a Python imaging library. From 9.2.0 until 13.0.0, Pillow performs quadratic copying when saving a GIF with a long comment. _get_global_header() repeatedly copies portions of comment data wh",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112892",
+   "summary": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112893",
+   "summary": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112894",
+   "summary": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112895",
+   "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112896",
+   "summary": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112897",
+   "summary": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112898",
+   "summary": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112899",
+   "summary": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112900",
+   "summary": "Pillow is a Python imaging library. From 2.6.0 until 13.0.0, Pillow is vulnerable to argument injection when invoking Ghostscript for EPS input. EpsImagePlugin.Ghostscript passes a caller-controlled i",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112901",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's XBM header parser is vulnerable to regular-expression denial of service. In XbmImageFile._open, when an application calls Image.open() on ",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-112902",
+   "summary": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to  TIFFSetField()  that do not match libtiff’s definition of the corresponding tag. Whe",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-114145",
+   "summary": "GitPython validates a submodule's \".git\" path only after cloning into it (RCE)",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-114501",
+   "summary": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT \u003e 1",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-128066",
+   "summary": "Pillow is a Python imaging library. From 1.0 through 12.3.0, ImageFileDirectory_v2.load() in src/PIL/TiffImagePlugin.py retains a separate bytes object for each out-of-line IFD tag value without limit",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-128067",
+   "summary": "Pillow is a Python imaging library. From 2.3.0 through 12.3.0, Pillow applications that save compressed TIFF images through libtiff can pass attacker-controlled image geometry tags to the encoder whil",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.4,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140000",
+   "summary": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140118",
+   "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140119",
+   "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140229",
+   "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140230",
+   "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140231",
+   "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140234",
+   "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140235",
+   "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140236",
+   "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140237",
+   "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.9,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140238",
+   "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140239",
+   "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140240",
+   "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140241",
+   "summary": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140244",
+   "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140245",
+   "summary": "node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140246",
+   "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140247",
+   "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140248",
+   "summary": "node-tar: Nested symlink target can escape node-tar extraction root",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140249",
+   "summary": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140250",
+   "summary": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140251",
+   "summary": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-140252",
+   "summary": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-144291",
+   "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+   "library": "glob",
+   "version": "10.5.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.3,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-144302",
+   "summary": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-144303",
+   "summary": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-144304",
+   "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
+   "library": "certifi",
+   "version": "2026.7.22",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-19693",
+   "summary": "extract-zip allows arbitrary file writes through symlink archive entries",
+   "library": "extract-zip",
+   "version": "2.0.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-32597",
+   "summary": "PyJWT accepts unknown `crit` header extensions",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-34601",
+   "summary": "xmldom: XML injection via unsafe CDATA serialization allows attacker-controlled markup insertion",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41066",
+   "summary": "lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE to local files",
+   "library": "lxml",
+   "version": "6.0.4",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41672",
+   "summary": "xmldom has XML node injection through unvalidated comment serialization",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41673",
+   "summary": "xmldom: Uncontrolled recursion in XML serialization leads to DoS",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41674",
+   "summary": "xmldom has XML injection through unvalidated DocumentType serialization",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41675",
+   "summary": "xmldom has XML node injection through unvalidated processing instruction serialization",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48522",
+   "summary": "PyJWKClient: missing scheme allowlist enables CVE-2024-21643-class SSRF + token forgery via file://, ftp://, data: schemes",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 4.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48523",
+   "summary": "PyJWT: Algorithm allow-list bypass when decoding with `PyJWK` / `PyJWKClient` keys",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48524",
+   "summary": "PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS)",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 3.7,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48525",
+   "summary": "PyJWT: Unauthenticated DoS via unbounded Base64URL decoding of unused payload segment in b64=false detached JWS",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48526",
+   "summary": "PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when mixed families are allowed",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48710",
+   "summary": "Starlette has missing Host header validation that poisons request.url.path, bypassing path-based security checks",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48817",
+   "summary": "Starlette: Arbitrary HTTP method dispatched to `HTTPEndpoint` attributes via `getattr`",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48818",
+   "summary": "Starlette: SSRF and NTLM credential theft via UNC paths in StaticFiles on Windows",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-54282",
+   "summary": "Starlette: Unvalidated request path concatenated into authority poisons request.url.hostname",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-54283",
+   "summary": "Starlette: request.form() limits silently ignored for application/x-www-form-urlencoded enable DoS",
+   "library": "starlette",
+   "version": "0.41.3",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-54284",
+   "summary": "sqlparse: TokenList.__init__ materializes O(subtree) value per group, causing CPU DoS before depth/token caps trigger",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-56876",
+   "summary": "extract-zip unvalidated symlink path traversal",
+   "library": "extract-zip",
+   "version": "2.0.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59893",
+   "summary": "sqlparse: Inefficient Regex Handling of Dollar-Quoted SQL Literals Leads to ReDoS (Denial of Service)",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59894",
+   "summary": "sqlparse: Generated Python and PHP snippets allow SQL string breakout through unescaped backslashes",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-71491",
+   "summary": "sqlparse: Quadratic O(n²) DoS in group_comments",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83605",
+   "summary": "xmldom: Attribute name injection via setAttribute() bypasses requireWellFormed",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83607",
+   "summary": "xmldom: Element name injection via createElement() bypasses requireWellFormed",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83608",
+   "summary": "xmldom: DocType `name` Injection Bypasses requireWellFormed",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83610",
+   "summary": "xmldom: XML fragment injection via invalid EntityReference.nodeName during requireWellFormed serialization",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.3,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83611",
+   "summary": "xmldom: Parser silently accepts a not-well-formed end tag whose name is followed by a line break and trailing content",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.9,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83613",
+   "summary": "xmldom: Quadratic-time attribute deduplication",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83615",
+   "summary": "xmldom: Quadratic-memory consumption",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-83616",
+   "summary": "xmldom: Processing Instruction Target Injection Bypasses requireWellFormed",
+   "library": "xmldom",
+   "version": "0.1.31",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-84305",
+   "summary": "sqlparse: Reindentation of tuple lists causes near-cap quadratic CPU consumption",
+   "library": "sqlparse",
+   "version": "0.5.5",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-96636",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_chec",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96637",
+   "summary": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96638",
+   "summary": "Pillow is a Python imaging library. From 9.1.0 until 13.0.0, BmpRleDecoder.decode() in src/PIL/BmpImagePlugin.py permits crafted RLE BMP delta escapes and absolute-mode runs to append beyond the remai",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96639",
+   "summary": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, multi-frame loaders can retain an ImagingCore allocation created for a narrow frame mode while a later frame of the same dimensions change",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96640",
+   "summary": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96641",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0, PILfont text-width accumulation in src/_imaging.c checks positive glyph advances against INT_MAX but does not check negative advances against INT_M",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96642",
+   "summary": "Pillow: TarIO negative size field causes infinite CPU-spin loop",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96643",
+   "summary": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96644",
+   "summary": "Pillow is a Python imaging library. Prior to 13.0.0 on Windows, src/PIL/WmfImagePlugin.py passes unchecked 32-bit WMF or EMF dimensions to the native drawwmf handler in src/display.c. The handler size",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-96778",
+   "summary": "Pillow is a Python imaging library. From 9.4.0 until 13.0.0, ImagingJpegEncode() in src/libImaging/JpegEncode.c can call jpeg_write_marker() for a JPEG COM comment when an ICC profile has exactly fill",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-97687",
+   "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-97688",
+   "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-97689",
+   "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
+   "library": "urllib3",
+   "version": "2.7.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-23mf-xhv8-69c2",
+   "summary": "GitPython: arbitrary file read via attacker-controlled branch name in `Head.checkout()` (incomplete fix of CVE-2026-78679)",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "GHSA-78g4-xqwv-q3g8",
+   "summary": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()",
+   "library": "pillow",
+   "version": "12.3.0",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-f9j4-qggq-h239",
+   "summary": "GitPython Remote.pull() refspec bypasses the --upload-pack unsafe-option guard, enabling arbitrary command execution",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-fx3j-rwgx-fr94",
+   "summary": "GitPython: separate_git_dir leaks env vars via crafted .gitmodules submodule name",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-m64x-33q8-m5h7",
+   "summary": "GitPython parse_actor_and_date() is vulnerable to quadratic backtracking on malformed identity lines",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 8.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "GHSA-pxh4-856f-4h89",
+   "summary": "PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery",
+   "library": "pyjwt",
+   "version": "2.10.1",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-w8jc-g24h-crhw",
+   "summary": "GitPython command wrappers omit unsafe protocol and option checks",
+   "library": "gitpython",
+   "version": "3.1.62",
+   "first_seen": "2026-12-15T21:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-59281",
    "summary": "Spring Framework Cross-site Scripting via EscapedErrors",
    "library": "org.springframework:spring-web",
@@ -4975,8 +6449,342 @@
    "fixed_by": "org.springframework:spring-web@5.3.39.1-osera-00041",
    "cvss": 6.1,
    "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140001",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140002",
+   "summary": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140003",
+   "summary": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140004",
+   "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140005",
+   "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+   "library": "websocket-driver",
+   "version": "0.7.5",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-140006",
+   "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+   "library": "minimatch",
+   "version": "9.0.9",
+   "first_seen": "2026-12-02T12:00:08Z",
+   "status": "open",
+   "cvss": 5.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2022-40897",
+   "summary": "pypa/setuptools vulnerable to Regular Expression Denial of Service (ReDoS)",
+   "library": "setuptools",
+   "version": "39.2.0",
+   "first_seen": "2026-11-25T14:25:00Z",
+   "status": "open",
+   "cvss": 5.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2024-6345",
+   "summary": "setuptools vulnerable to Command Injection via package URL",
+   "library": "setuptools",
+   "version": "39.2.0",
+   "first_seen": "2026-11-25T14:25:00Z",
+   "status": "open",
+   "cvss": 8.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2025-47273",
+   "summary": "setuptools has a path traversal vulnerability in PackageIndex.download that leads to Arbitrary File Write",
+   "library": "setuptools",
+   "version": "39.2.0",
+   "first_seen": "2026-11-25T14:25:00Z",
+   "status": "open",
+   "cvss": 8.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59890",
+   "summary": "setuptools: MANIFEST.in exclusion bypass in sdist via Unicode normalization collision (NFC/NFD) on macOS APFS/HFS+",
+   "library": "setuptools",
+   "version": "39.2.0",
+   "first_seen": "2026-11-25T14:25:00Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "GHSA-xmj3-9gf7-h52w",
+   "summary": "setuptools: Windows path escape via namespace_packages.txt during legacy wheel installation  Description",
+   "library": "setuptools",
+   "version": "39.2.0",
+   "first_seen": "2026-11-25T14:25:00Z",
+   "status": "open",
+   "cvss": 1,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2025-54798",
+   "summary": "tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter",
+   "library": "tmp",
+   "version": "0.0.33",
+   "first_seen": "2026-11-25T06:23:06Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-44705",
+   "summary": "tmp has Path Traversal via unsanitized prefix/postfix that enables directory escape",
+   "library": "tmp",
+   "version": "0.0.33",
+   "first_seen": "2026-11-25T06:23:06Z",
+   "status": "open",
+   "cvss": 8.2,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-102992",
+   "summary": "piscina: Prototype-pollution gadget in ThreadPool.options allows RCE via execArgv / loadBalancer / env",
+   "library": "piscina",
+   "version": "4.8.0",
+   "first_seen": "2026-11-25T05:38:51Z",
+   "status": "open",
+   "cvss": 9.2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-55388",
+   "summary": "piscina: Prototype Pollution Gadget → RCE via inherited options.filename",
+   "library": "piscina",
+   "version": "4.8.0",
+   "first_seen": "2026-11-25T05:38:51Z",
+   "status": "fixed",
+   "fixed_at": "2026-12-14T16:38:08Z",
+   "fixed_by": "piscina@4.8.1-osera-00001",
+   "cvss": 8.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-41907",
+   "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+   "library": "uuid",
+   "version": "8.3.2",
+   "first_seen": "2026-11-25T00:40:25Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-126190",
+   "summary": "Soup Sieve: Polynomial-time denial of service in the descendant combinator",
+   "library": "soupsieve",
+   "version": "2.9.2",
+   "first_seen": "2026-11-24T23:47:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-126191",
+   "summary": "Soup Sieve: Exponential ReDoS in selector compilation via \\9-run in CSS_ESCAPES/IDENTIFIER",
+   "library": "soupsieve",
+   "version": "2.9.2",
+   "first_seen": "2026-11-24T23:47:14Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-126192",
+   "summary": "Soup Sieve: General sibling combinator inside :has() matches untrusted HTML in quadratic time",
+   "library": "soupsieve",
+   "version": "2.9.2",
+   "first_seen": "2026-11-24T23:47:14Z",
+   "status": "open",
+   "cvss": 6.3,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-126193",
+   "summary": "Soup Sieve: Uncontrolled recursion in CSS parser lets nested pseudo-class selectors exhaust the Python call stack",
+   "library": "soupsieve",
+   "version": "2.9.2",
+   "first_seen": "2026-11-24T23:47:14Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-85394",
+   "summary": "python-jose algorithm confusion guard bypassed by DER-encoded public keys",
+   "library": "python-jose",
+   "version": "3.5.0",
+   "first_seen": "2026-11-24T23:47:14Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-118669",
+   "summary": "OAuthLib: Token grants can use attacker-supplied client_id for authorization after authenticating a different client",
+   "library": "oauthlib",
+   "version": "3.3.1",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 8.4,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-118764",
+   "summary": "minimatch has potential denial of service via globparts amplification",
+   "library": "minimatch",
+   "version": "9.0.9",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "fixed",
+   "fixed_at": "2026-12-15T11:34:59Z",
+   "fixed_by": "minimatch@9.0.10-osera-00001",
+   "cvss": 6.9,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-118773",
+   "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+   "library": "glob",
+   "version": "10.5.0",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 6.3,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-48758",
+   "summary": "@sigstore/core has DSSE payloadType type-binding failure",
+   "library": "@sigstore/core",
+   "version": "2.0.0",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 5.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-48815",
+   "summary": "sigstore's `certificateOIDs` verification constraints are silently dropped and never enforced",
+   "library": "sigstore",
+   "version": "3.1.0",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-49264",
+   "summary": "Oauthlib : Unsafe JSONP callback injection in RevocationEndpoint allows arbitrary JavaScript response generation",
+   "library": "oauthlib",
+   "version": "3.3.1",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 6.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-49265",
+   "summary": "Oauthlib: Timing Attack Vulnerability in PKCE code_verifier Comparison (CWE-208)",
+   "library": "oauthlib",
+   "version": "3.3.1",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 6.8,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-49272",
+   "summary": "OAuthLib: Bearer token can be retrieved as long as client knows a valid client ID for device workflow",
+   "library": "oauthlib",
+   "version": "3.3.1",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 8.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-9496",
+   "summary": "pacote is vulnerable to Denial of Service (DoS) via the addGitSha function",
+   "library": "pacote",
+   "version": "20.0.1",
+   "first_seen": "2026-11-24T22:22:15Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2024-23342",
+   "summary": "Minerva timing attack on P-256 in python-ecdsa",
+   "library": "ecdsa",
+   "version": "0.19.2",
+   "first_seen": "2026-11-24T20:19:28Z",
+   "status": "open",
+   "cvss": 7.4,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-114605",
+   "summary": "dnspython dns.name.from_wire_parser() excessive CPU use",
+   "library": "dnspython",
+   "version": "2.8.0",
+   "first_seen": "2026-11-24T20:19:28Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-128089",
+   "summary": "dnspython has excessive memory and CPU use",
+   "library": "dnspython",
+   "version": "2.8.0",
+   "first_seen": "2026-11-24T20:19:28Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-07T23:00:08Z",
+ "new_cves_as_of": "2026-12-15T21:00:08Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
