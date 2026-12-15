@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T10:27:13Z",
+ "as_of": "2026-12-15T10:56:51Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -7,14 +7,14 @@
  ],
  "totals": {
   "supported_lines": 41,
-  "libraries": 663,
-  "library_versions": 912,
-  "releases": 2582,
-  "forks": 121,
-  "artifacts": 19936,
-  "cves": 450,
-  "cve_statements": 9409,
-  "release_sets": 854,
+  "libraries": 664,
+  "library_versions": 913,
+  "releases": 2584,
+  "forks": 122,
+  "artifacts": 19938,
+  "cves": 452,
+  "cve_statements": 9412,
+  "release_sets": 856,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -52,7 +52,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 1
+   "count": 3
   }
  ],
  "top_cves": [
@@ -921,6 +921,13 @@
    "releases": 1,
    "latest": "4.1.2-osera-00001",
    "fixed_entries": 1
+  },
+  {
+   "library": "decode-uri-component",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "0.2.3-osera-00002",
+   "fixed_entries": 3
   },
   {
    "library": "dicer",
