@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-15T10:46:53Z",
-  "version": 405,
+  "last_updated": "2026-12-15T10:51:57Z",
+  "version": 406,
   "tooling": "osera-feed d94b03d154f21720e2cac9aa2f1722d3951290ab",
   "statements": [
     {
@@ -134933,6 +134933,38 @@
       "products": [
         {
           "@id": "pkg:npm/decode-uri-component@0.2.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118664",
+        "aliases": [
+          "GHSA-qr28-fpjm-wq7f"
+        ]
+      },
+      "timestamp": "2026-12-15T10:44:38Z",
+      "products": [
+        {
+          "@id": "pkg:npm/decode-uri-component@0.2.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45822",
+        "aliases": [
+          "GHSA-vcc3-ghjq-m6fr"
+        ]
+      },
+      "timestamp": "2026-12-15T10:44:38Z",
+      "products": [
+        {
+          "@id": "pkg:npm/decode-uri-component@0.2.3-osera-00002"
         }
       ],
       "status": "fixed",
