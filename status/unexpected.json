@@ -2164,9 +2164,11 @@
       "coordinate": "ajv@6.12.7-osera-00001",
       "library": "ajv",
       "base": "6.12.6",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ajv@6.12.7-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of webpack-dev-server-5.2.x at 8.20.0, uploaded on 6.12.6",
+      "lines": [
+        "webpack-dev-server-5.2.x"
+      ],
+      "words": "ajv@6.12.7-osera-00001: in the dependency graph of webpack-dev-server-5.2.x at 8.20.0, uploaded on 6.12.6",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
@@ -71508,9 +71510,11 @@
       "coordinate": "glob-parent@3.1.1-osera-00001",
       "library": "glob-parent",
       "base": "3.1.0",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "glob-parent@3.1.1-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of webpack-dev-server-5.2.x at 5.1.2, uploaded on 3.1.0",
+      "lines": [
+        "webpack-dev-server-5.2.x"
+      ],
+      "words": "glob-parent@3.1.1-osera-00001: in the dependency graph of webpack-dev-server-5.2.x at 5.1.2, uploaded on 3.1.0",
       "first_seen": "2026-11-09T15:19:45Z"
     },
     {
@@ -72408,54 +72412,72 @@
       "coordinate": "ip-address@9.0.6-osera-00001",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00001: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ip-address@9.0.6-osera-00002",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00002: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00002: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ip-address@9.0.6-osera-00003",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00003: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00003: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ip-address@9.0.6-osera-00004",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00004: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00004: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ip-address@9.0.6-osera-00005",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00005: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00005: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ip-address@9.0.6-osera-00006",
       "library": "ip-address",
       "base": "9.0.5",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip-address@9.0.6-osera-00006: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "ip-address@9.0.6-osera-00006: in the dependency graph of pacote-20.0.x at 10.7.7 and sigstore-3.1.x at 10.7.7, uploaded on 9.0.5",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
@@ -72471,27 +72493,22 @@
       "coordinate": "lodash@4.17.24-osera-00001",
       "library": "lodash",
       "base": "4.17.23",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "lodash@4.17.24-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of babel-traverse-6.26.x at 4.18.1, uploaded on 4.17.23",
+      "lines": [
+        "babel-traverse-6.26.x"
+      ],
+      "words": "lodash@4.17.24-osera-00001: in the dependency graph of babel-traverse-6.26.x at 4.18.1, uploaded on 4.17.23",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "lodash@4.17.24-osera-00002",
       "library": "lodash",
       "base": "4.17.23",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "lodash@4.17.24-osera-00002: not listed by any line",
-      "first_seen": "2026-12-15T17:15:48Z"
-    },
-    {
-      "coordinate": "minimatch@9.0.10-osera-00001",
-      "library": "minimatch",
-      "base": "9.0.9",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "minimatch@9.0.10-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of babel-traverse-6.26.x at 4.18.1, uploaded on 4.17.23",
+      "lines": [
+        "babel-traverse-6.26.x"
+      ],
+      "words": "lodash@4.17.24-osera-00002: in the dependency graph of babel-traverse-6.26.x at 4.18.1, uploaded on 4.17.23",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
@@ -105072,15 +105089,6 @@
       "first_seen": "2026-12-10T08:33:21Z"
     },
     {
-      "coordinate": "piscina@4.8.1-osera-00001",
-      "library": "piscina",
-      "base": "4.8.0",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "piscina@4.8.1-osera-00001: not listed by any line",
-      "first_seen": "2026-12-15T17:15:48Z"
-    },
-    {
       "coordinate": "postcss@7.0.40-osera-00001",
       "library": "postcss",
       "base": "7.0.39",
@@ -105147,135 +105155,177 @@
       "coordinate": "shell-quote@1.8.5-osera-00002",
       "library": "shell-quote",
       "base": "1.8.4",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "shell-quote@1.8.5-osera-00002: not listed by any line",
+      "reason": "in the dependency graph of webpack-dev-server-5.2.x at 1.12.0, uploaded on 1.8.4",
+      "lines": [
+        "webpack-dev-server-5.2.x"
+      ],
+      "words": "shell-quote@1.8.5-osera-00002: in the dependency graph of webpack-dev-server-5.2.x at 1.12.0, uploaded on 1.8.4",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00001",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00001: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00002",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00002: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00002: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00003",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00003: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00003: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00004",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00004: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00004: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00005",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00005: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00005: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00006",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00006: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00006: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00007",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00007: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00007: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00008",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00008: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00008: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00009",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00009: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00009: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00010",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00010: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00010: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00011",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00011: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00011: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "tar@6.2.2-osera-00012",
       "library": "tar",
       "base": "6.2.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "tar@6.2.2-osera-00012: not listed by any line",
+      "reason": "in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
+      "lines": [
+        "pacote-20.0.x",
+        "sigstore-3.1.x"
+      ],
+      "words": "tar@6.2.2-osera-00012: in the dependency graph of pacote-20.0.x at 7.5.24 and sigstore-3.1.x at 7.5.24, uploaded on 6.2.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ws@8.17.2-osera-00001",
       "library": "ws",
       "base": "8.17.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ws@8.17.2-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of webpack-dev-server-5.2.x at 8.23.1, uploaded on 8.17.1",
+      "lines": [
+        "webpack-dev-server-5.2.x"
+      ],
+      "words": "ws@8.17.2-osera-00001: in the dependency graph of webpack-dev-server-5.2.x at 8.23.1, uploaded on 8.17.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
       "coordinate": "ws@8.17.2-osera-00002",
       "library": "ws",
       "base": "8.17.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ws@8.17.2-osera-00002: not listed by any line",
+      "reason": "in the dependency graph of webpack-dev-server-5.2.x at 8.23.1, uploaded on 8.17.1",
+      "lines": [
+        "webpack-dev-server-5.2.x"
+      ],
+      "words": "ws@8.17.2-osera-00002: in the dependency graph of webpack-dev-server-5.2.x at 8.23.1, uploaded on 8.17.1",
       "first_seen": "2026-12-15T17:15:48Z"
     }
   ]
