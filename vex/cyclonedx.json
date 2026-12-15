@@ -2,15 +2,15 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 403,
+  "version": 404,
   "metadata": {
-    "timestamp": "2026-12-14T17:26:10Z",
+    "timestamp": "2026-12-15T09:51:55Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "osera-feed",
-          "version": "2d8149fa2375194afbc8f6f6b696c7417a3ff783"
+          "version": "d94b03d154f21720e2cac9aa2f1722d3951290ab"
         }
       ]
     },
@@ -23000,6 +23000,17 @@
       "name": "multer",
       "version": "1.4.5-osera-00010",
       "purl": "pkg:npm/multer@1.4.5-osera-00010"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/multer@1.4.5-osera-00011",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "multer",
+      "version": "1.4.5-osera-00011",
+      "purl": "pkg:npm/multer@1.4.5-osera-00011"
     },
     {
       "type": "library",
@@ -234901,6 +234912,292 @@
       "affects": [
         {
           "ref": "pkg:npm/multer@1.4.5-osera-00010"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-47935 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2025-47935",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47935"
+      },
+      "references": [
+        {
+          "id": "GHSA-44fp-w29j-9vj5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-44fp-w29j-9vj5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-47944 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2025-47944",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-47944"
+      },
+      "references": [
+        {
+          "id": "GHSA-4pg4-qvpc-4q3h",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-4pg4-qvpc-4q3h"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-48997 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2025-48997",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-48997"
+      },
+      "references": [
+        {
+          "id": "GHSA-g5hg-p3ph-g8qg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-g5hg-p3ph-g8qg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2025-7338 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2025-7338",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-7338"
+      },
+      "references": [
+        {
+          "id": "GHSA-fjgf-rc76-4x9p",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-fjgf-rc76-4x9p"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-2359 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-2359",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2359"
+      },
+      "references": [
+        {
+          "id": "GHSA-v52c-386h-88mc",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v52c-386h-88mc"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-3304 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-3304",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3304"
+      },
+      "references": [
+        {
+          "id": "GHSA-xf7r-hgr6-v32p",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xf7r-hgr6-v32p"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-3520 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-3520",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3520"
+      },
+      "references": [
+        {
+          "id": "GHSA-5528-5vmv-3xc2",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-5528-5vmv-3xc2"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-5079 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-5079",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5079"
+      },
+      "references": [
+        {
+          "id": "GHSA-72gw-mp4g-v24j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-72gw-mp4g-v24j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-77063 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-77063",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77063"
+      },
+      "references": [
+        {
+          "id": "GHSA-qvfw-j98x-7q72",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qvfw-j98x-7q72"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-77078 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-77078",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77078"
+      },
+      "references": [
+        {
+          "id": "GHSA-wc9g-mqfw-jrwm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-wc9g-mqfw-jrwm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-82333 on pkg:npm/multer@1.4.5-osera-00011",
+      "id": "CVE-2026-82333",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82333"
+      },
+      "references": [
+        {
+          "id": "GHSA-535w-7cp7-47q4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-535w-7cp7-47q4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-15T09:46:42Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/multer@1.4.5-osera-00011"
         }
       ]
     },
