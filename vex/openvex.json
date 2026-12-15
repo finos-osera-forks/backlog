@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-15T09:51:55Z",
-  "version": 404,
+  "last_updated": "2026-12-15T10:46:53Z",
+  "version": 405,
   "tooling": "osera-feed d94b03d154f21720e2cac9aa2f1722d3951290ab",
   "statements": [
     {
@@ -134917,6 +134917,22 @@
       "products": [
         {
           "@id": "pkg:npm/crypto-js@4.1.2-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45822",
+        "aliases": [
+          "GHSA-vcc3-ghjq-m6fr"
+        ]
+      },
+      "timestamp": "2026-12-15T10:39:39Z",
+      "products": [
+        {
+          "@id": "pkg:npm/decode-uri-component@0.2.3-osera-00001"
         }
       ],
       "status": "fixed",

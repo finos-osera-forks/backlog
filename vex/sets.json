@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:36:53Z",
-  "feed_version": 404,
+  "generated_at": "2026-12-15T10:46:53Z",
+  "feed_version": 405,
   "sets": [
     {
       "set": "finos-osera-forks/@",
@@ -4845,6 +4845,15 @@
       ],
       "state": "in the feed",
       "statements": 16
+    },
+    {
+      "set": "finos-osera-forks/patch-decode-uri-component@v0.2.3-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "decode-uri-component@0.2.3-osera-00001"
+      ],
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "finos-osera-forks/patch-dicer@v0.2.6-osera-00001",
