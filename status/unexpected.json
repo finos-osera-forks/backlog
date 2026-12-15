@@ -72484,9 +72484,11 @@
       "coordinate": "ip@2.0.2-osera-00001",
       "library": "ip",
       "base": "2.0.1",
-      "reason": "not listed by any line",
-      "lines": [],
-      "words": "ip@2.0.2-osera-00001: not listed by any line",
+      "reason": "in the dependency graph of ip-1.1.x at 1.1.9, uploaded on 2.0.1",
+      "lines": [
+        "ip-1.1.x"
+      ],
+      "words": "ip@2.0.2-osera-00001: in the dependency graph of ip-1.1.x at 1.1.9, uploaded on 2.0.1",
       "first_seen": "2026-12-15T17:15:48Z"
     },
     {
