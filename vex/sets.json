@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-15T17:08:09Z",
+  "generated_at": "2026-12-15T17:16:43Z",
   "feed_version": 406,
   "sets": [
-    {
-      "set": "finos-osera-forks/@",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00010"
-      ],
-      "state": "held",
-      "held_since": "2026-12-07T22:33:06Z",
-      "reasons": [
-        {
-          "member": "com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00010",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5)"
-        }
-      ]
-    },
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
       "members": 2,
@@ -6100,11 +6085,11 @@
         "com.fasterxml.jackson:jackson-bom@2.13.5.1-osera-00010"
       ],
       "state": "held",
-      "held_since": "2026-12-07T22:33:06Z",
+      "held_since": "2026-12-15T17:16:43Z",
       "reasons": [
         {
           "member": "com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00010",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00010 is not greater than already-released 2.13.5.1-osera-00011 on line 2.13.5)"
+          "why": "not promoted"
         }
       ]
     },
@@ -11018,10 +11003,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00001"
       ],
       "state": "held",
-      "held_since": "2026-12-15T17:08:09Z",
+      "held_since": "2026-12-15T17:16:43Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00001, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00001, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11134,10 +11119,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-15T16:03:04Z",
+      "held_since": "2026-12-15T17:16:43Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
