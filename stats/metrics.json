@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T12:27:58Z",
+ "as_of": "2026-12-16T12:57:57Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -8,14 +8,14 @@
  ],
  "totals": {
   "supported_lines": 71,
-  "libraries": 683,
-  "library_versions": 932,
-  "releases": 2615,
-  "forks": 127,
-  "artifacts": 20221,
-  "cves": 485,
-  "cve_statements": 9711,
-  "release_sets": 887,
+  "libraries": 684,
+  "library_versions": 933,
+  "releases": 2616,
+  "forks": 128,
+  "artifacts": 20222,
+  "cves": 486,
+  "cve_statements": 9712,
+  "release_sets": 888,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -185,7 +185,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 43
+   "count": 44
   }
  ],
  "top_cves": [
@@ -431,6 +431,13 @@
    "releases": 18,
    "latest": "19.2.26-osera-00018",
    "fixed_entries": 2
+  },
+  {
+   "library": "@sigstore/core",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "2.0.1-osera-00001",
+   "fixed_entries": 1
   },
   {
    "library": "ajv",
@@ -6742,7 +6749,9 @@
    "library": "@sigstore/core",
    "version": "2.0.0",
    "first_seen": "2026-11-24T22:22:15Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T12:49:39Z",
+   "fixed_by": "@sigstore/core@2.0.1-osera-00001",
    "cvss": 5.4,
    "cvss_version": "3.1"
   },
