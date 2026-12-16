@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-16T13:07:56Z",
-  "version": 418,
+  "last_updated": "2026-12-16T13:27:58Z",
+  "version": 419,
   "tooling": "osera-feed a6a05297f3ada5ca9d46d74e6b55a2526ddddaef",
   "statements": [
     {
@@ -139071,6 +139071,22 @@
       "products": [
         {
           "@id": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54285",
+        "aliases": [
+          "GHSA-8988-4f7v-96qf"
+        ]
+      },
+      "timestamp": "2026-12-16T13:10:43Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40opentelemetry/core@2.2.1-osera-00001"
         }
       ],
       "status": "fixed",
