@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T08:57:54Z",
+ "as_of": "2026-12-16T09:27:53Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -10,12 +10,12 @@
   "supported_lines": 71,
   "libraries": 679,
   "library_versions": 928,
-  "releases": 2600,
+  "releases": 2601,
   "forks": 123,
-  "artifacts": 20178,
-  "cves": 469,
-  "cve_statements": 9624,
-  "release_sets": 872,
+  "artifacts": 20179,
+  "cves": 470,
+  "cve_statements": 9626,
+  "release_sets": 873,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -182,6 +182,10 @@
   {
    "date": "2026-12-15",
    "count": 3
+  },
+  {
+   "date": "2026-12-16",
+   "count": 1
   }
  ],
  "top_cves": [
@@ -5030,9 +5034,9 @@
   {
    "library": "piscina",
    "ecosystem": "JavaScript",
-   "releases": 1,
-   "latest": "4.8.1-osera-00001",
-   "fixed_entries": 1
+   "releases": 2,
+   "latest": "4.8.1-osera-00002",
+   "fixed_entries": 3
   },
   {
    "library": "postcss",
@@ -6586,7 +6590,9 @@
    "library": "piscina",
    "version": "4.8.0",
    "first_seen": "2026-11-25T05:38:51Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T09:13:19Z",
+   "fixed_by": "piscina@4.8.1-osera-00002",
    "cvss": 9.2,
    "cvss_version": "4.0"
   },
@@ -6597,8 +6603,8 @@
    "version": "4.8.0",
    "first_seen": "2026-11-25T05:38:51Z",
    "status": "fixed",
-   "fixed_at": "2026-12-14T16:38:08Z",
-   "fixed_by": "piscina@4.8.1-osera-00001",
+   "fixed_at": "2026-12-16T09:13:19Z",
+   "fixed_by": "piscina@4.8.1-osera-00002",
    "cvss": 8.1,
    "cvss_version": "3.1"
   },
@@ -6690,7 +6696,9 @@
    "library": "glob",
    "version": "10.5.0",
    "first_seen": "2026-11-24T22:22:15Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T09:26:03Z",
+   "fixed_by": "glob@10.5.1-osera-00001",
    "cvss": 6.3,
    "cvss_version": "4.0"
   },
