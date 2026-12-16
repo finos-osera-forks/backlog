@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:18:03Z",
+  "generated_at": "2026-12-16T09:27:53Z",
   "feed_version": 408,
   "sets": [
     {
@@ -11023,10 +11023,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-16T09:03:00Z",
+      "held_since": "2026-12-16T09:27:53Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14712,6 +14712,21 @@
       ],
       "state": "in the feed",
       "statements": 4
+    },
+    {
+      "set": "finos-osera-forks/patch-node-glob@v10.5.1-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "glob@10.5.1-osera-00001"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:27:53Z",
+      "reasons": [
+        {
+          "member": "glob@10.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-node-ip@v2.0.2-osera-00001",
