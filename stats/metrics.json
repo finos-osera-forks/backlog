@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T09:27:53Z",
+ "as_of": "2026-12-16T09:57:58Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -8,14 +8,14 @@
  ],
  "totals": {
   "supported_lines": 71,
-  "libraries": 679,
-  "library_versions": 928,
-  "releases": 2601,
-  "forks": 123,
-  "artifacts": 20179,
-  "cves": 470,
-  "cve_statements": 9626,
-  "release_sets": 873,
+  "libraries": 683,
+  "library_versions": 932,
+  "releases": 2612,
+  "forks": 127,
+  "artifacts": 20218,
+  "cves": 482,
+  "cve_statements": 9693,
+  "release_sets": 884,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -185,7 +185,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 1
+   "count": 40
   }
  ],
  "top_cves": [
@@ -330,107 +330,107 @@
   {
    "library": "@angular/animations",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/common",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 49
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 59
   },
   {
    "library": "@angular/compiler",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 35
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 41
   },
   {
    "library": "@angular/compiler-cli",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/core",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 49
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 57
   },
   {
    "library": "@angular/elements",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/forms",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/language-service",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 35
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 41
   },
   {
    "library": "@angular/localize",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/platform-browser",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/platform-browser-dynamic",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
    "fixed_entries": 0
   },
   {
    "library": "@angular/platform-server",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 37
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 49
   },
   {
    "library": "@angular/router",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 7
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 11
   },
   {
    "library": "@angular/service-worker",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 0
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 2
   },
   {
    "library": "@angular/upgrade",
    "ecosystem": "JavaScript",
-   "releases": 16,
-   "latest": "19.2.26-osera-00016",
-   "fixed_entries": 0
+   "releases": 18,
+   "latest": "19.2.26-osera-00018",
+   "fixed_entries": 2
   },
   {
    "library": "ajv",
@@ -1182,6 +1182,13 @@
    "fixed_entries": 8
   },
   {
+   "library": "glob",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "10.5.1-osera-00002",
+   "fixed_entries": 3
+  },
+  {
    "library": "glob-parent",
    "ecosystem": "JavaScript",
    "releases": 1,
@@ -1516,6 +1523,13 @@
    "releases": 8,
    "latest": "1.2.17.1-osera-00008",
    "fixed_entries": 35
+  },
+  {
+   "library": "markdown-it",
+   "ecosystem": "JavaScript",
+   "releases": 4,
+   "latest": "14.1.2-osera-00004",
+   "fixed_entries": 10
   },
   {
    "library": "minimatch",
@@ -5067,6 +5081,20 @@
    "fixed_entries": 78
   },
   {
+   "library": "tmp",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "0.0.34-osera-00002",
+   "fixed_entries": 3
+  },
+  {
+   "library": "uuid",
+   "ecosystem": "JavaScript",
+   "releases": 1,
+   "latest": "8.3.3-osera-00001",
+   "fixed_entries": 1
+  },
+  {
    "library": "ws",
    "ecosystem": "JavaScript",
    "releases": 2,
@@ -6570,7 +6598,9 @@
    "library": "tmp",
    "version": "0.0.33",
    "first_seen": "2026-11-25T06:23:06Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T09:37:27Z",
+   "fixed_by": "tmp@0.0.34-osera-00002",
    "cvss": 5.3,
    "cvss_version": "3.1"
   },
@@ -6580,7 +6610,9 @@
    "library": "tmp",
    "version": "0.0.33",
    "first_seen": "2026-11-25T06:23:06Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T09:37:27Z",
+   "fixed_by": "tmp@0.0.34-osera-00002",
    "cvss": 8.2,
    "cvss_version": "3.1"
   },
@@ -6614,7 +6646,9 @@
    "library": "uuid",
    "version": "8.3.2",
    "first_seen": "2026-11-25T00:40:25Z",
-   "status": "open",
+   "status": "fixed",
+   "fixed_at": "2026-12-16T09:37:27Z",
+   "fixed_by": "uuid@8.3.3-osera-00001",
    "cvss": 7.5,
    "cvss_version": "3.1"
   },
@@ -6697,8 +6731,8 @@
    "version": "10.5.0",
    "first_seen": "2026-11-24T22:22:15Z",
    "status": "fixed",
-   "fixed_at": "2026-12-16T09:26:03Z",
-   "fixed_by": "glob@10.5.1-osera-00001",
+   "fixed_at": "2026-12-16T09:37:27Z",
+   "fixed_by": "glob@10.5.1-osera-00002",
    "cvss": 6.3,
    "cvss_version": "4.0"
   },
