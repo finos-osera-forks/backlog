@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T20:27:03Z",
+ "as_of": "2026-12-16T21:27:02Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -5702,7 +5702,7 @@
   },
   {
    "id": "CVE-2026-112902",
-   "summary": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to  TIFFSetField()  that do not match libtiff’s definition of the corresponding tag. Whe",
+   "summary": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to  TIFFSetField()  that do not match libtiff’s definition of the corresponding tag. When an",
    "library": "pillow",
    "version": "12.3.0",
    "first_seen": "2026-12-15T21:00:08Z",
