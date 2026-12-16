@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 414,
+  "version": 415,
   "metadata": {
-    "timestamp": "2026-12-16T10:02:57Z",
+    "timestamp": "2026-12-16T10:07:56Z",
     "tools": {
       "components": [
         {
@@ -24001,6 +24001,17 @@
       "name": "markdown-it",
       "version": "14.1.2-osera-00005",
       "purl": "pkg:npm/markdown-it@14.1.2-osera-00005"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/markdown-it@14.1.2-osera-00006",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "markdown-it",
+      "version": "14.1.2-osera-00006",
+      "purl": "pkg:npm/markdown-it@14.1.2-osera-00006"
     },
     {
       "type": "library",
@@ -241917,6 +241928,144 @@
       "affects": [
         {
           "ref": "pkg:npm/markdown-it@14.1.2-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-111758 on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "CVE-2026-111758",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111758"
+      },
+      "references": [
+        {
+          "id": "GHSA-gfr2-rv44-r23c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-gfr2-rv44-r23c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-111759 on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "CVE-2026-111759",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111759"
+      },
+      "references": [
+        {
+          "id": "GHSA-r7fv-28h4-cvq7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-r7fv-28h4-cvq7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-111766 on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "CVE-2026-111766",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111766"
+      },
+      "references": [
+        {
+          "id": "GHSA-vfgh-jcmw-g37q",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-vfgh-jcmw-g37q"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48988 on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "CVE-2026-48988",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48988"
+      },
+      "references": [
+        {
+          "id": "GHSA-6v5v-wf23-fmfq",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6v5v-wf23-fmfq"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-253c-mchw-3w2r on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "GHSA-253c-mchw-3w2r",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-253c-mchw-3w2r"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-jhpg-x5vq-g93g on pkg:npm/markdown-it@14.1.2-osera-00006",
+      "id": "GHSA-jhpg-x5vq-g93g",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-jhpg-x5vq-g93g"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T10:00:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00006"
         }
       ]
     },
