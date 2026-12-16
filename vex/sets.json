@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:32:56Z",
+  "generated_at": "2026-12-16T09:37:55Z",
   "feed_version": 409,
   "sets": [
     {
@@ -14598,6 +14598,21 @@
       "statements": 7
     },
     {
+      "set": "finos-osera-forks/patch-markdown-it@v14.1.2-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "markdown-it@14.1.2-osera-00001"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:37:55Z",
+      "reasons": [
+        {
+          "member": "markdown-it@14.1.2-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
+    },
+    {
       "set": "finos-osera-forks/patch-mchange-commons-java@v0.2.20.1-osera-00001",
       "members": 1,
       "coordinates": [
@@ -14945,6 +14960,21 @@
       "reasons": [
         {
           "member": "tmp@0.0.34-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
+    },
+    {
+      "set": "finos-osera-forks/patch-node-tmp@v0.0.34-osera-00002",
+      "members": 1,
+      "coordinates": [
+        "tmp@0.0.34-osera-00002"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:37:55Z",
+      "reasons": [
+        {
+          "member": "tmp@0.0.34-osera-00002",
           "why": "evidence chain not complete: awaiting Inventory verification"
         }
       ]
