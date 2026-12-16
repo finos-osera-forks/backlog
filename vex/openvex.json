@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-15T20:55:16Z",
-  "version": 407,
+  "last_updated": "2026-12-16T09:18:03Z",
+  "version": 408,
   "tooling": "osera-feed a6a05297f3ada5ca9d46d74e6b55a2526ddddaef",
   "statements": [
     {
@@ -145074,6 +145074,38 @@
       "products": [
         {
           "@id": "pkg:npm/piscina@4.8.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102992",
+        "aliases": [
+          "GHSA-67c8-pqhq-4rmx"
+        ]
+      },
+      "timestamp": "2026-12-16T09:10:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/piscina@4.8.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-55388",
+        "aliases": [
+          "GHSA-x9g3-xrwr-cwfg"
+        ]
+      },
+      "timestamp": "2026-12-16T09:10:35Z",
+      "products": [
+        {
+          "@id": "pkg:npm/piscina@4.8.1-osera-00002"
         }
       ],
       "status": "fixed",
