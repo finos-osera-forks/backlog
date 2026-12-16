@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 410,
+  "version": 411,
   "metadata": {
-    "timestamp": "2026-12-16T09:43:37Z",
+    "timestamp": "2026-12-16T09:47:58Z",
     "tools": {
       "components": [
         {
@@ -22901,6 +22901,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/common",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -23074,6 +23085,17 @@
       "name": "@angular/compiler",
       "version": "19.2.26-osera-00016",
       "purl": "pkg:npm/%40angular/compiler@19.2.26-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/compiler",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/compiler@19.2.26-osera-00017"
     },
     {
       "type": "library",
@@ -23253,6 +23275,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40angular/core@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/core",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/core@19.2.26-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -23429,6 +23462,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/language-service",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/language-service@19.2.26-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00006",
       "supplier": {
         "name": "moderne"
@@ -23550,6 +23594,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/platform-server",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/%40angular/router@19.2.26-osera-00013",
       "supplier": {
         "name": "moderne"
@@ -23591,6 +23646,28 @@
       "name": "@angular/router",
       "version": "19.2.26-osera-00016",
       "purl": "pkg:npm/%40angular/router@19.2.26-osera-00016"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40angular/router@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/router",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/router@19.2.26-osera-00017"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40angular/service-worker@19.2.26-osera-00017",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@angular/service-worker",
+      "version": "19.2.26-osera-00017",
+      "purl": "pkg:npm/%40angular/service-worker@19.2.26-osera-00017"
     },
     {
       "type": "library",
@@ -23789,6 +23866,17 @@
       "name": "markdown-it",
       "version": "14.1.2-osera-00001",
       "purl": "pkg:npm/markdown-it@14.1.2-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/markdown-it@14.1.2-osera-00002",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "markdown-it",
+      "version": "14.1.2-osera-00002",
+      "purl": "pkg:npm/markdown-it@14.1.2-osera-00002"
     },
     {
       "type": "library",
@@ -234943,6 +235031,136 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-111753 on pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "id": "CVE-2026-111753",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111753"
+      },
+      "references": [
+        {
+          "id": "GHSA-jfgx-762w-99vr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jfgx-762w-99vr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54266 on pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "id": "CVE-2026-54266",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54266"
+      },
+      "references": [
+        {
+          "id": "GHSA-39pv-4j6c-2g6v",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-39pv-4j6c-2g6v"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54268 on pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "id": "CVE-2026-54268",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54268"
+      },
+      "references": [
+        {
+          "id": "GHSA-48r7-hpm6-gfxm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-48r7-hpm6-gfxm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-68945 on pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "id": "CVE-2026-68945",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68945"
+      },
+      "references": [
+        {
+          "id": "GHSA-jhpw-976m-542j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jhpw-976m-542j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88059 on pkg:npm/%40angular/common@19.2.26-osera-00017",
+      "id": "CVE-2026-88059",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88059"
+      },
+      "references": [
+        {
+          "id": "GHSA-p297-fm68-3q8c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-p297-fm68-3q8c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/common@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-54265 on pkg:npm/%40angular/compiler@19.2.26-osera-00001",
       "id": "CVE-2026-54265",
       "source": {
@@ -235849,6 +236067,84 @@
       "affects": [
         {
           "ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54265 on pkg:npm/%40angular/compiler@19.2.26-osera-00017",
+      "id": "CVE-2026-54265",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54265"
+      },
+      "references": [
+        {
+          "id": "GHSA-58w9-8g37-x9v5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-58w9-8g37-x9v5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-69151 on pkg:npm/%40angular/compiler@19.2.26-osera-00017",
+      "id": "CVE-2026-69151",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69151"
+      },
+      "references": [
+        {
+          "id": "GHSA-jj27-h5hq-8x99",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jj27-h5hq-8x99"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88057 on pkg:npm/%40angular/compiler@19.2.26-osera-00017",
+      "id": "CVE-2026-88057",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88057"
+      },
+      "references": [
+        {
+          "id": "GHSA-hh8m-fm6v-7cvg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hh8m-fm6v-7cvg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:30:49Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/compiler@19.2.26-osera-00017"
         }
       ]
     },
@@ -237127,6 +237423,110 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-54265 on pkg:npm/%40angular/core@19.2.26-osera-00017",
+      "id": "CVE-2026-54265",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54265"
+      },
+      "references": [
+        {
+          "id": "GHSA-58w9-8g37-x9v5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-58w9-8g37-x9v5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/core@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54267 on pkg:npm/%40angular/core@19.2.26-osera-00017",
+      "id": "CVE-2026-54267",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54267"
+      },
+      "references": [
+        {
+          "id": "GHSA-rgjc-h3x7-9mwg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-rgjc-h3x7-9mwg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/core@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-69151 on pkg:npm/%40angular/core@19.2.26-osera-00017",
+      "id": "CVE-2026-69151",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69151"
+      },
+      "references": [
+        {
+          "id": "GHSA-jj27-h5hq-8x99",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jj27-h5hq-8x99"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/core@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88057 on pkg:npm/%40angular/core@19.2.26-osera-00017",
+      "id": "CVE-2026-88057",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88057"
+      },
+      "references": [
+        {
+          "id": "GHSA-hh8m-fm6v-7cvg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hh8m-fm6v-7cvg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/core@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-54265 on pkg:npm/%40angular/language-service@19.2.26-osera-00001",
       "id": "CVE-2026-54265",
       "source": {
@@ -238033,6 +238433,84 @@
       "affects": [
         {
           "ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54265 on pkg:npm/%40angular/language-service@19.2.26-osera-00017",
+      "id": "CVE-2026-54265",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54265"
+      },
+      "references": [
+        {
+          "id": "GHSA-58w9-8g37-x9v5",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-58w9-8g37-x9v5"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-69151 on pkg:npm/%40angular/language-service@19.2.26-osera-00017",
+      "id": "CVE-2026-69151",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69151"
+      },
+      "references": [
+        {
+          "id": "GHSA-jj27-h5hq-8x99",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jj27-h5hq-8x99"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88057 on pkg:npm/%40angular/language-service@19.2.26-osera-00017",
+      "id": "CVE-2026-88057",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88057"
+      },
+      "references": [
+        {
+          "id": "GHSA-hh8m-fm6v-7cvg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-hh8m-fm6v-7cvg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:03Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/language-service@19.2.26-osera-00017"
         }
       ]
     },
@@ -238999,6 +239477,162 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-101895 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-101895",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101895"
+      },
+      "references": [
+        {
+          "id": "GHSA-f67j-2jqw-jpq7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f67j-2jqw-jpq7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-111754 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-111754",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111754"
+      },
+      "references": [
+        {
+          "id": "GHSA-w739-gvwx-grc3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-w739-gvwx-grc3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-69149 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-69149",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69149"
+      },
+      "references": [
+        {
+          "id": "GHSA-vpx6-8pjr-4g3v",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-vpx6-8pjr-4g3v"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88056 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-88056",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88056"
+      },
+      "references": [
+        {
+          "id": "GHSA-f6mr-pjwc-34m4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f6mr-pjwc-34m4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88058 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-88058",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88058"
+      },
+      "references": [
+        {
+          "id": "GHSA-j3r3-mxqp-r2p4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-j3r3-mxqp-r2p4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-88060 on pkg:npm/%40angular/platform-server@19.2.26-osera-00017",
+      "id": "CVE-2026-88060",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88060"
+      },
+      "references": [
+        {
+          "id": "GHSA-v3p8-whq6-r5jg",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-v3p8-whq6-r5jg"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:22Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/platform-server@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-101896 on pkg:npm/%40angular/router@19.2.26-osera-00013",
       "id": "CVE-2026-101896",
       "source": {
@@ -239177,6 +239811,84 @@
       "affects": [
         {
           "ref": "pkg:npm/%40angular/router@19.2.26-osera-00016"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-101896 on pkg:npm/%40angular/router@19.2.26-osera-00017",
+      "id": "CVE-2026-101896",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101896"
+      },
+      "references": [
+        {
+          "id": "GHSA-ff3f-86qr-9cv3",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-ff3f-86qr-9cv3"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:27Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/router@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-111752 on pkg:npm/%40angular/router@19.2.26-osera-00017",
+      "id": "CVE-2026-111752",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111752"
+      },
+      "references": [
+        {
+          "id": "GHSA-62vg-58rm-qff7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-62vg-58rm-qff7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:27Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/router@19.2.26-osera-00017"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54264 on pkg:npm/%40angular/service-worker@19.2.26-osera-00017",
+      "id": "CVE-2026-54264",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54264"
+      },
+      "references": [
+        {
+          "id": "GHSA-qxh6-94w6-9r5p",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-qxh6-94w6-9r5p"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:31:32Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40angular/service-worker@19.2.26-osera-00017"
         }
       ]
     },
@@ -240095,6 +240807,49 @@
       "affects": [
         {
           "ref": "pkg:npm/markdown-it@14.1.2-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48988 on pkg:npm/markdown-it@14.1.2-osera-00002",
+      "id": "CVE-2026-48988",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48988"
+      },
+      "references": [
+        {
+          "id": "GHSA-6v5v-wf23-fmfq",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-6v5v-wf23-fmfq"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:40Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-253c-mchw-3w2r on pkg:npm/markdown-it@14.1.2-osera-00002",
+      "id": "GHSA-253c-mchw-3w2r",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-253c-mchw-3w2r"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T09:40:40Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/markdown-it@14.1.2-osera-00002"
         }
       ]
     },
