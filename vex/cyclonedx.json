@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 418,
+  "version": 419,
   "metadata": {
-    "timestamp": "2026-12-16T13:07:56Z",
+    "timestamp": "2026-12-16T13:27:59Z",
     "tools": {
       "components": [
         {
@@ -23759,6 +23759,17 @@
       "name": "@angular/upgrade",
       "version": "19.2.26-osera-00018",
       "purl": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40opentelemetry/core@2.2.1-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@opentelemetry/core",
+      "version": "2.2.1-osera-00001",
+      "purl": "pkg:npm/%40opentelemetry/core@2.2.1-osera-00001"
     },
     {
       "type": "library",
@@ -240715,6 +240726,32 @@
       "affects": [
         {
           "ref": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-54285 on pkg:npm/%40opentelemetry/core@2.2.1-osera-00001",
+      "id": "CVE-2026-54285",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54285"
+      },
+      "references": [
+        {
+          "id": "GHSA-8988-4f7v-96qf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-8988-4f7v-96qf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T13:10:43Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40opentelemetry/core@2.2.1-osera-00001"
         }
       ]
     },
