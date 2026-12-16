@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T09:57:58Z",
+ "as_of": "2026-12-16T10:57:54Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -10,12 +10,12 @@
   "supported_lines": 71,
   "libraries": 683,
   "library_versions": 932,
-  "releases": 2612,
+  "releases": 2615,
   "forks": 127,
-  "artifacts": 20218,
-  "cves": 482,
-  "cve_statements": 9693,
-  "release_sets": 884,
+  "artifacts": 20221,
+  "cves": 485,
+  "cve_statements": 9711,
+  "release_sets": 887,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -185,7 +185,7 @@
   },
   {
    "date": "2026-12-16",
-   "count": 40
+   "count": 43
   }
  ],
  "top_cves": [
@@ -1527,9 +1527,9 @@
   {
    "library": "markdown-it",
    "ecosystem": "JavaScript",
-   "releases": 4,
-   "latest": "14.1.2-osera-00004",
-   "fixed_entries": 10
+   "releases": 7,
+   "latest": "14.1.2-osera-00007",
+   "fixed_entries": 28
   },
   {
    "library": "minimatch",
