@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 416,
+  "version": 417,
   "metadata": {
-    "timestamp": "2026-12-16T10:12:56Z",
+    "timestamp": "2026-12-16T12:57:57Z",
     "tools": {
       "components": [
         {
@@ -23759,6 +23759,17 @@
       "name": "@angular/upgrade",
       "version": "19.2.26-osera-00018",
       "purl": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40sigstore/core@2.0.1-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@sigstore/core",
+      "version": "2.0.1-osera-00001",
+      "purl": "pkg:npm/%40sigstore/core@2.0.1-osera-00001"
     },
     {
       "type": "library",
@@ -240693,6 +240704,32 @@
       "affects": [
         {
           "ref": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48758 on pkg:npm/%40sigstore/core@2.0.1-osera-00001",
+      "id": "CVE-2026-48758",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48758"
+      },
+      "references": [
+        {
+          "id": "GHSA-jfc7-64v2-mr8c",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-jfc7-64v2-mr8c"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-16T12:50:34Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/core@2.0.1-osera-00001"
         }
       ]
     },

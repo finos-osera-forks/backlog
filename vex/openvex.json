@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-16T10:12:56Z",
-  "version": 416,
+  "last_updated": "2026-12-16T12:57:57Z",
+  "version": 417,
   "tooling": "osera-feed a6a05297f3ada5ca9d46d74e6b55a2526ddddaef",
   "statements": [
     {
@@ -139071,6 +139071,22 @@
       "products": [
         {
           "@id": "pkg:npm/%40angular/upgrade@19.2.26-osera-00018"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-48758",
+        "aliases": [
+          "GHSA-jfc7-64v2-mr8c"
+        ]
+      },
+      "timestamp": "2026-12-16T12:50:34Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/core@2.0.1-osera-00001"
         }
       ],
       "status": "fixed",
