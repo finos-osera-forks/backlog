@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-16T09:18:03Z",
-  "version": 408,
+  "last_updated": "2026-12-16T09:32:56Z",
+  "version": 409,
   "tooling": "osera-feed a6a05297f3ada5ca9d46d74e6b55a2526ddddaef",
   "statements": [
     {
@@ -138386,6 +138386,22 @@
       "products": [
         {
           "@id": "pkg:npm/glob-parent@3.1.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118773",
+        "aliases": [
+          "GHSA-3g3m-2fjr-6pw4"
+        ]
+      },
+      "timestamp": "2026-12-16T09:25:34Z",
+      "products": [
+        {
+          "@id": "pkg:npm/glob@10.5.1-osera-00001"
         }
       ],
       "status": "fixed",
