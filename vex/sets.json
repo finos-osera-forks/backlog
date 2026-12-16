@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:27:53Z",
-  "feed_version": 408,
+  "generated_at": "2026-12-16T09:32:56Z",
+  "feed_version": 409,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -1195,6 +1195,86 @@
       ],
       "state": "in the feed",
       "statements": 23
+    },
+    {
+      "set": "finos-osera-forks/patch-angular@v19.2.26-osera-00017",
+      "members": 14,
+      "coordinates": [
+        "@angular/animations@19.2.26-osera-00017",
+        "@angular/common@19.2.26-osera-00017",
+        "@angular/compiler-cli@19.2.26-osera-00017",
+        "@angular/compiler@19.2.26-osera-00017",
+        "@angular/elements@19.2.26-osera-00017",
+        "@angular/forms@19.2.26-osera-00017",
+        "@angular/language-service@19.2.26-osera-00017",
+        "@angular/localize@19.2.26-osera-00017",
+        "@angular/platform-browser-dynamic@19.2.26-osera-00017",
+        "@angular/platform-browser@19.2.26-osera-00017",
+        "@angular/platform-server@19.2.26-osera-00017",
+        "@angular/router@19.2.26-osera-00017",
+        "@angular/service-worker@19.2.26-osera-00017",
+        "@angular/upgrade@19.2.26-osera-00017"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:32:56Z",
+      "reasons": [
+        {
+          "member": "@angular/animations@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/common@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/compiler-cli@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/compiler@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/elements@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/forms@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/language-service@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/localize@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/platform-browser-dynamic@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/platform-browser@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/platform-server@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/router@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/service-worker@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "@angular/upgrade@19.2.26-osera-00017",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-assertj-core@v3.22.0.1-osera-00001",
@@ -11023,10 +11103,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-16T09:27:53Z",
+      "held_since": "2026-12-16T09:32:56Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -14719,11 +14799,20 @@
       "coordinates": [
         "glob@10.5.1-osera-00001"
       ],
+      "state": "in the feed",
+      "statements": 1
+    },
+    {
+      "set": "finos-osera-forks/patch-node-glob@v10.5.1-osera-00002",
+      "members": 1,
+      "coordinates": [
+        "glob@10.5.1-osera-00002"
+      ],
       "state": "held",
-      "held_since": "2026-12-16T09:27:53Z",
+      "held_since": "2026-12-16T09:32:56Z",
       "reasons": [
         {
-          "member": "glob@10.5.1-osera-00001",
+          "member": "glob@10.5.1-osera-00002",
           "why": "evidence chain not complete: awaiting Inventory verification"
         }
       ]
@@ -14844,6 +14933,21 @@
       ],
       "state": "in the feed",
       "statements": 12
+    },
+    {
+      "set": "finos-osera-forks/patch-node-tmp@v0.0.34-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "tmp@0.0.34-osera-00001"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:32:56Z",
+      "reasons": [
+        {
+          "member": "tmp@0.0.34-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-ognl@v3.1.29.1-osera-00001",
@@ -28986,6 +29090,21 @@
       ],
       "state": "in the feed",
       "statements": 13
+    },
+    {
+      "set": "finos-osera-forks/patch-uuid@v8.3.3-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "uuid@8.3.3-osera-00001"
+      ],
+      "state": "held",
+      "held_since": "2026-12-16T09:32:56Z",
+      "reasons": [
+        {
+          "member": "uuid@8.3.3-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-velocity@v1.6.4.1-osera-00001",
