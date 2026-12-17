@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T12:57:02Z",
+ "as_of": "2026-12-17T13:27:02Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -5181,6 +5181,18 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-90436",
+   "summary": "Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution",
+   "library": "org.apache.axis:axis",
+   "version": "1.4",
+   "first_seen": "2026-12-17T13:30:03Z",
+   "status": "fixed",
+   "fixed_at": "2026-12-17T13:09:00Z",
+   "fixed_by": "org.apache.axis:axis@1.4.1-osera-00005",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2017-16116",
    "summary": "Regular Expression Denial of Service in string package",
    "library": "string",
@@ -6899,6 +6911,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-15T21:00:08Z",
+ "new_cves_as_of": "2026-12-17T13:30:03Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
