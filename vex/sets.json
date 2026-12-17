@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:44:52Z",
-  "feed_version": 420,
+  "generated_at": "2026-12-17T18:49:18Z",
+  "feed_version": 421,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -5333,51 +5333,6 @@
       ],
       "state": "in the feed",
       "statements": 6
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-annotations@v2.13.5.1-osera-00010",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-annotations@2.13.5.1-osera-00010"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-annotations@v2.15.4.1-osera-00022",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-annotations@2.15.4.1-osera-00022"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-annotations@v2.15.4.1-osera-00023",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-annotations@2.15.4.1-osera-00023"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-annotations@v2.19.4.1-osera-00024",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-annotations@2.19.4.1-osera-00024"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-annotations@v2.19.4.1-osera-00025",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-annotations@2.19.4.1-osera-00025"
-      ],
-      "state": "in the feed",
-      "statements": 0
     },
     {
       "set": "finos-osera-forks/patch-jackson-bom@v2.13.5.1-osera-00001",
@@ -11114,10 +11069,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-17T18:44:52Z",
+      "held_since": "2026-12-17T18:49:18Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -12597,136 +12552,6 @@
           "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.8.1-osera-00013, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-core@v2.13.5.1-osera-00010",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-core@2.13.5.1-osera-00010"
-      ],
-      "state": "in the feed",
-      "statements": 4
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-core@v2.15.4.1-osera-00022",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-core@2.15.4.1-osera-00022"
-      ],
-      "state": "in the feed",
-      "statements": 3
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-core@v2.15.4.1-osera-00023",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-core@2.15.4.1-osera-00023"
-      ],
-      "state": "in the feed",
-      "statements": 3
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-core@v2.19.4.1-osera-00024",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00024"
-      ],
-      "state": "in the feed",
-      "statements": 5
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-core@v2.19.4.1-osera-00025",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-core@2.19.4.1-osera-00025"
-      ],
-      "state": "in the feed",
-      "statements": 5
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-databind@v2.15.4.1-osera-00022",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-databind@2.15.4.1-osera-00022"
-      ],
-      "state": "in the feed",
-      "statements": 15
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-databind@v2.15.4.1-osera-00023",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-databind@2.15.4.1-osera-00023"
-      ],
-      "state": "in the feed",
-      "statements": 15
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-databind@v2.19.4.1-osera-00024",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00024"
-      ],
-      "state": "in the feed",
-      "statements": 15
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-databind@v2.19.4.1-osera-00025",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.core:jackson-databind@2.19.4.1-osera-00025"
-      ],
-      "state": "in the feed",
-      "statements": 15
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-dataformats-binary@v2.13.5.1-osera-00010",
-      "members": 2,
-      "coordinates": [
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.13.5.1-osera-00010",
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor@2.13.5.1-osera-00010"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-dataformats-binary@v2.15.4.1-osera-00022",
-      "members": 2,
-      "coordinates": [
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.15.4.1-osera-00022",
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor@2.15.4.1-osera-00022"
-      ],
-      "state": "in the feed",
-      "statements": 0
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-dataformats-binary@v2.15.4.1-osera-00023",
-      "members": 2,
-      "coordinates": [
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.15.4.1-osera-00023",
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor@2.15.4.1-osera-00023"
-      ],
-      "state": "in the feed",
-      "statements": 1
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-dataformats-binary@v2.19.4.1-osera-00024",
-      "members": 2,
-      "coordinates": [
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.19.4.1-osera-00024",
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-cbor@2.19.4.1-osera-00024"
-      ],
-      "state": "in the feed",
-      "statements": 1
-    },
-    {
-      "set": "finos-osera-forks/patch-jackson-dataformats-binary@v2.19.4.1-osera-00025",
-      "members": 1,
-      "coordinates": [
-        "com.fasterxml.jackson.dataformat:jackson-dataformat-avro@2.19.4.1-osera-00025"
-      ],
-      "state": "in the feed",
-      "statements": 0
     },
     {
       "set": "finos-osera-forks/patch-jackson-datatype-hibernate@v2.9.10.1-osera-00001",
