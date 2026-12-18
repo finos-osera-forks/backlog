@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 440,
+  "version": 441,
   "metadata": {
-    "timestamp": "2026-12-18T17:04:29Z",
+    "timestamp": "2026-12-18T17:14:19Z",
     "tools": {
       "components": [
         {
@@ -5059,6 +5059,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf.services.xkms",
+      "name": "cxf-services-xkms-x509-repo-ldap",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00007"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -5147,6 +5158,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-core",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -5213,6 +5235,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-databinding-aegis",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00007"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -5265,6 +5298,17 @@
       "name": "cxf-rt-rs-security-oauth2",
       "version": "3.5.11.1-osera-00006",
       "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00006"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-rs-security-oauth2",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007"
     },
     {
       "type": "library",
@@ -5378,6 +5422,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-transports-jms",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -5441,6 +5496,17 @@
       "name": "cxf-rt-ws-rm",
       "version": "3.5.11.1-osera-00006",
       "purl": "pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00006"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-ws-rm",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00007"
     },
     {
       "type": "library",
@@ -5510,6 +5576,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-tools-common",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00007"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00008",
       "supplier": {
         "name": "moderne"
@@ -5573,6 +5650,17 @@
       "name": "cxf-tools-wsdlto-databinding-jaxb",
       "version": "3.5.11.1-osera-00006",
       "purl": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00006"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00007",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "org.apache.cxf",
+      "name": "cxf-tools-wsdlto-databinding-jaxb",
+      "version": "3.5.11.1-osera-00007",
+      "purl": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00007"
     },
     {
       "type": "library",
@@ -97414,6 +97502,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-44930 on pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00007",
+      "id": "CVE-2026-44930",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44930"
+      },
+      "references": [
+        {
+          "id": "GHSA-pg32-686q-qh6x",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-pg32-686q-qh6x"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:52:17Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-44930 on pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00008",
       "id": "CVE-2026-44930",
       "source": {
@@ -97670,6 +97784,58 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007",
+      "id": "CVE-2026-49875",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49875"
+      },
+      "references": [
+        {
+          "id": "GHSA-xw5h-cmh3-8j6j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xw5h-cmh3-8j6j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T10:43:29Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50645 on pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007",
+      "id": "CVE-2026-50645",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50645"
+      },
+      "references": [
+        {
+          "id": "GHSA-ghvc-7hp8-2g2v",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-ghvc-7hp8-2g2v"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T10:43:29Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00007"
         }
       ]
     },
@@ -97960,6 +98126,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00007",
+      "id": "CVE-2026-49875",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49875"
+      },
+      "references": [
+        {
+          "id": "GHSA-xw5h-cmh3-8j6j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xw5h-cmh3-8j6j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:51:16Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00008",
       "id": "CVE-2026-49875",
       "source": {
@@ -98086,6 +98278,84 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50627 on pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007",
+      "id": "CVE-2026-50627",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50627"
+      },
+      "references": [
+        {
+          "id": "GHSA-9mrv-8pvf-hf4m",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-9mrv-8pvf-hf4m"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:51:37Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50629 on pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007",
+      "id": "CVE-2026-50629",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50629"
+      },
+      "references": [
+        {
+          "id": "GHSA-f8p7-h97q-7vx7",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-f8p7-h97q-7vx7"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:51:37Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-50630 on pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007",
+      "id": "CVE-2026-50630",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-50630"
+      },
+      "references": [
+        {
+          "id": "GHSA-xf62-wr5p-5p95",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xf62-wr5p-5p95"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:51:37Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007"
         }
       ]
     },
@@ -98922,6 +99192,58 @@
       ]
     },
     {
+      "bom-ref": "CVE-2025-48913 on pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007",
+      "id": "CVE-2025-48913",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-48913"
+      },
+      "references": [
+        {
+          "id": "GHSA-g4px-6qhm-hqjm",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-g4px-6qhm-hqjm"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T10:45:41Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-44417 on pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007",
+      "id": "CVE-2026-44417",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44417"
+      },
+      "references": [
+        {
+          "id": "GHSA-2hvc-5c6v-f533",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-2hvc-5c6v-f533"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T10:45:41Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2025-48913 on pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00008",
       "id": "CVE-2025-48913",
       "source": {
@@ -99182,6 +99504,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00007",
+      "id": "CVE-2026-49875",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49875"
+      },
+      "references": [
+        {
+          "id": "GHSA-xw5h-cmh3-8j6j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xw5h-cmh3-8j6j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:51:53Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00008",
       "id": "CVE-2026-49875",
       "source": {
@@ -99338,6 +99686,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00007",
+      "id": "CVE-2026-49875",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49875"
+      },
+      "references": [
+        {
+          "id": "GHSA-xw5h-cmh3-8j6j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xw5h-cmh3-8j6j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T10:46:23Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00007"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00008",
       "id": "CVE-2026-49875",
       "source": {
@@ -99490,6 +99864,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00006"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-49875 on pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00007",
+      "id": "CVE-2026-49875",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49875"
+      },
+      "references": [
+        {
+          "id": "GHSA-xw5h-cmh3-8j6j",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xw5h-cmh3-8j6j"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-01T09:52:05Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00007"
         }
       ]
     },
