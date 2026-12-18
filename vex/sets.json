@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T07:19:18Z",
-  "feed_version": 421,
+  "generated_at": "2026-12-18T07:34:19Z",
+  "feed_version": 422,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -11359,10 +11359,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00008"
       ],
       "state": "held",
-      "held_since": "2026-12-18T06:44:19Z",
+      "held_since": "2026-12-18T07:34:19Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00008, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -29018,16 +29018,43 @@
     },
     {
       "set": "finos-osera-forks/patch-tika@v1.28.5.1-osera-00001",
-      "members": 5,
+      "members": 10,
       "coordinates": [
         "org.apache.tika:tika-app@1.28.5.1-osera-00001",
+        "org.apache.tika:tika-batch@1.28.5.1-osera-00001",
         "org.apache.tika:tika-core@1.28.5.1-osera-00001",
         "org.apache.tika:tika-eval@1.28.5.1-osera-00001",
+        "org.apache.tika:tika-langdetect@1.28.5.1-osera-00001",
         "org.apache.tika:tika-parent@1.28.5.1-osera-00001",
-        "org.apache.tika:tika-translate@1.28.5.1-osera-00001"
+        "org.apache.tika:tika-parsers@1.28.5.1-osera-00001",
+        "org.apache.tika:tika-serialization@1.28.5.1-osera-00001",
+        "org.apache.tika:tika-translate@1.28.5.1-osera-00001",
+        "org.apache.tika:tika-xmp@1.28.5.1-osera-00001"
       ],
-      "state": "in the feed",
-      "statements": 3
+      "state": "held",
+      "held_since": "2026-12-18T07:34:19Z",
+      "reasons": [
+        {
+          "member": "org.apache.tika:tika-batch@1.28.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "org.apache.tika:tika-langdetect@1.28.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "org.apache.tika:tika-parsers@1.28.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "org.apache.tika:tika-serialization@1.28.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        },
+        {
+          "member": "org.apache.tika:tika-xmp@1.28.5.1-osera-00001",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-tika@v1.28.5.1-osera-00002",
