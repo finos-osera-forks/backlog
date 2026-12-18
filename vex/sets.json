@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:59:17Z",
-  "feed_version": 439,
+  "generated_at": "2026-12-18T17:04:29Z",
+  "feed_version": 440,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -4249,7 +4249,7 @@
     },
     {
       "set": "finos-osera-forks/patch-cxf@v3.5.11.1-osera-00007",
-      "members": 106,
+      "members": 107,
       "coordinates": [
         "org.apache.cxf.archetype:cxf-jaxrs-service@3.5.11.1-osera-00007",
         "org.apache.cxf.archetype:cxf-jaxws-javafirst@3.5.11.1-osera-00007",
@@ -4314,6 +4314,7 @@
         "org.apache.cxf:cxf-rt-rs-security-oauth2-saml@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf-rt-rs-security-oauth2@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf-rt-rs-security-xml@3.5.11.1-osera-00007",
+        "org.apache.cxf:cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf-rt-rs-service-description-microprofile-openapi@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf-rt-rs-service-description-openapi-v3@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf-rt-rs-service-description-swagger-ui@3.5.11.1-osera-00007",
@@ -4358,8 +4359,14 @@
         "org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws@3.5.11.1-osera-00007",
         "org.apache.cxf:cxf@3.5.11.1-osera-00007"
       ],
-      "state": "in the feed",
-      "statements": 12
+      "state": "held",
+      "held_since": "2026-12-18T17:04:29Z",
+      "reasons": [
+        {
+          "member": "org.apache.cxf:cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00007",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-cxf@v3.5.11.1-osera-00008",
@@ -11105,10 +11112,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00003"
       ],
       "state": "held",
-      "held_since": "2026-12-18T16:59:17Z",
+      "held_since": "2026-12-18T17:04:29Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00003, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11453,10 +11460,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00009"
       ],
       "state": "held",
-      "held_since": "2026-12-18T16:59:17Z",
+      "held_since": "2026-12-18T17:04:29Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00009, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
@@ -11685,10 +11692,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00013"
       ],
       "state": "held",
-      "held_since": "2026-12-18T16:59:17Z",
+      "held_since": "2026-12-18T17:04:29Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00013, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00013, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
         }
       ]
     },
