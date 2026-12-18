@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T07:19:18Z",
+ "as_of": "2026-12-18T07:54:28Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -8,14 +8,14 @@
  ],
  "totals": {
   "supported_lines": 71,
-  "libraries": 693,
-  "library_versions": 942,
-  "releases": 2618,
+  "libraries": 699,
+  "library_versions": 957,
+  "releases": 2619,
   "forks": 129,
-  "artifacts": 20232,
+  "artifacts": 20260,
   "cves": 488,
-  "cve_statements": 9715,
-  "release_sets": 890,
+  "cve_statements": 9925,
+  "release_sets": 891,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -186,6 +186,10 @@
   {
    "date": "2026-12-16",
    "count": 54
+  },
+  {
+   "date": "2026-12-18",
+   "count": 28
   }
  ],
  "top_cves": [
@@ -294,6 +298,14 @@
    "cvss": null
   },
   {
+   "id": "CVE-2026-39304",
+   "summary": "Apache ActiveMQ: Denial of Service via Out of Memory vulnerability",
+   "fixed_entries": 99,
+   "libraries": 12,
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-58062",
    "fixed_entries": 99,
    "libraries": 2,
@@ -306,24 +318,18 @@
    "cvss": null
   },
   {
-   "id": "CVE-2026-39304",
-   "summary": "Apache ActiveMQ: Denial of Service via Out of Memory vulnerability",
+   "id": "CVE-2023-46604",
+   "fixed_entries": 89,
+   "libraries": 12,
+   "cvss": null
+  },
+  {
+   "id": "CVE-2026-34197",
+   "summary": "Authenticated Apache ActiveMQ Broker and Apache ActiveMQ users could perform RCE via Jolokia MBeans",
    "fixed_entries": 88,
    "libraries": 12,
-   "cvss": 7.5,
+   "cvss": 8.8,
    "cvss_version": "3.1"
-  },
-  {
-   "id": "CVE-2026-59642",
-   "fixed_entries": 84,
-   "libraries": 3,
-   "cvss": null
-  },
-  {
-   "id": "CVE-2026-58060",
-   "fixed_entries": 83,
-   "libraries": 2,
-   "cvss": null
   }
  ],
  "libraries": [
@@ -1653,16 +1659,16 @@
   {
    "library": "org.apache.activemq:activemq-all",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-amqp",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-blueprint",
@@ -1674,9 +1680,9 @@
   {
    "library": "org.apache.activemq:activemq-broker",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-camel",
@@ -1688,50 +1694,50 @@
   {
    "library": "org.apache.activemq:activemq-client",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-console",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-http",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-jaas",
    "ecosystem": "Java",
-   "releases": 4,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 1
+   "releases": 5,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 2
   },
   {
    "library": "org.apache.activemq:activemq-jdbc-store",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-jms-pool",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-kahadb-store",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
@@ -1744,8 +1750,8 @@
   {
    "library": "org.apache.activemq:activemq-leveldb-store",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
@@ -1758,9 +1764,9 @@
   {
    "library": "org.apache.activemq:activemq-mqtt",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-openwire-generator",
@@ -1772,43 +1778,43 @@
   {
    "library": "org.apache.activemq:activemq-openwire-legacy",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 91
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 110
   },
   {
    "library": "org.apache.activemq:activemq-osgi",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-parent",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-partition",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-pool",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.activemq:activemq-ra",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
@@ -1821,8 +1827,8 @@
   {
    "library": "org.apache.activemq:activemq-runtime-config",
    "ecosystem": "Java",
-   "releases": 3,
-   "latest": "5.16.8.1-osera-00014",
+   "releases": 4,
+   "latest": "5.14.5.1-osera-00020",
    "fixed_entries": 0
   },
   {
@@ -1835,23 +1841,23 @@
   {
    "library": "org.apache.activemq:activemq-spring",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-stomp",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:activemq-web",
    "ecosystem": "Java",
-   "releases": 10,
-   "latest": "5.14.5.1-osera-00019",
-   "fixed_entries": 108
+   "releases": 11,
+   "latest": "5.14.5.1-osera-00020",
+   "fixed_entries": 127
   },
   {
    "library": "org.apache.activemq:apache-activemq",
@@ -1892,742 +1898,749 @@
    "library": "org.apache.cxf.archetype:cxf-jaxrs-service",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.archetype:cxf-jaxws-javafirst",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.archetype:cxf-jaxws-wsdlfirst",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.karaf:apache-cxf",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.karaf:cxf-karaf-commands",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.sts:cxf-services-sts-core",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.ws-discovery:cxf-services-ws-discovery-api",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.ws-discovery:cxf-services-ws-discovery-service",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.wsn:cxf-services-wsn-api",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.wsn:cxf-services-wsn-core",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.wsn:cxf-services-wsn-osgi",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-client",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-common",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-features",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-osgi",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-service",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-x509-handlers",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf.services.xkms:cxf-services-xkms-x509-repo-ldap",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 8
   },
   {
    "library": "org.apache.cxf:cxf",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-bom",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-bundle-compatible",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-core",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 17
   },
   {
    "library": "org.apache.cxf:cxf-distribution-javadoc",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-distribution-manifest",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-integration-cdi",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-integration-jca",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-integration-tracing-brave",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-integration-tracing-opentelemetry",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-integration-tracing-opentracing",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-parent",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-bindings-coloc",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-bindings-corba",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-bindings-soap",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-bindings-xml",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-databinding-aegis",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 7
   },
   {
    "library": "org.apache.cxf:cxf-rt-databinding-jaxb",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-features-clustering",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-features-logging",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-features-metrics",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-features-throttling",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-frontend-jaxrs",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-frontend-jaxws",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-frontend-js",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-frontend-simple",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-javascript",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-management",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-client",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-providers",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-reactivestreams",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-reactor",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-rx",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-rx2",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-rx3",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-extension-search",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-http-sci",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-json-basic",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-mp-client",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-cors",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-http-signature",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-jose",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-jose-jaxrs",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-oauth2",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 25
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-oauth2-saml",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-security-xml",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-service-description",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
+   "fixed_entries": 0
+  },
+  {
+   "library": "org.apache.cxf:cxf-rt-rs-service-description-common-openapi",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-service-description-microprofile-openapi",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-service-description-openapi-v3",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-service-description-swagger",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-service-description-swagger-ui",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-rs-sse",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-security",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-security-saml",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-hc",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-hc5",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-jetty",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-netty-client",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-netty-server",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-http-undertow",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-jms",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 21
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-local",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-udp",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-transports-websocket",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-addr",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-eventing",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-mex",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-policy",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-rm",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 7
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-security",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-ws-transfer",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-rt-wsdl",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-servlet-compatible",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-spring-boot-autoconfigure",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-spring-boot-starter-jaxrs",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-spring-boot-starter-jaxws",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-testutils",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-common",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 7
   },
   {
    "library": "org.apache.cxf:cxf-tools-corba",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-java2ws",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-misctools",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-validator",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-wadlto-jaxrs",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-wsdlto-core",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-wsdlto-databinding-jaxb",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 7
   },
   {
    "library": "org.apache.cxf:cxf-tools-wsdlto-frontend-javascript",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws",
    "ecosystem": "Java",
    "releases": 11,
-   "latest": "3.5.11.1-osera-00011",
+   "latest": "3.5.11.1-osera-00001",
    "fixed_entries": 0
   },
   {
@@ -2970,35 +2983,70 @@
    "library": "org.apache.tika:tika-app",
    "ecosystem": "Java",
    "releases": 2,
-   "latest": "1.28.5.1-osera-00002",
+   "latest": "1.28.5.1-osera-00001",
    "fixed_entries": 3
+  },
+  {
+   "library": "org.apache.tika:tika-batch",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "1.28.5.1-osera-00001",
+   "fixed_entries": 0
   },
   {
    "library": "org.apache.tika:tika-core",
    "ecosystem": "Java",
    "releases": 2,
-   "latest": "1.28.5.1-osera-00002",
+   "latest": "1.28.5.1-osera-00001",
    "fixed_entries": 3
   },
   {
    "library": "org.apache.tika:tika-eval",
    "ecosystem": "Java",
    "releases": 2,
-   "latest": "1.28.5.1-osera-00002",
+   "latest": "1.28.5.1-osera-00001",
    "fixed_entries": 3
+  },
+  {
+   "library": "org.apache.tika:tika-langdetect",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "1.28.5.1-osera-00001",
+   "fixed_entries": 0
   },
   {
    "library": "org.apache.tika:tika-parent",
    "ecosystem": "Java",
    "releases": 2,
-   "latest": "1.28.5.1-osera-00002",
+   "latest": "1.28.5.1-osera-00001",
+   "fixed_entries": 0
+  },
+  {
+   "library": "org.apache.tika:tika-parsers",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "1.28.5.1-osera-00001",
+   "fixed_entries": 0
+  },
+  {
+   "library": "org.apache.tika:tika-serialization",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "1.28.5.1-osera-00001",
    "fixed_entries": 0
   },
   {
    "library": "org.apache.tika:tika-translate",
    "ecosystem": "Java",
    "releases": 2,
-   "latest": "1.28.5.1-osera-00002",
+   "latest": "1.28.5.1-osera-00001",
+   "fixed_entries": 0
+  },
+  {
+   "library": "org.apache.tika:tika-xmp",
+   "ecosystem": "Java",
+   "releases": 1,
+   "latest": "1.28.5.1-osera-00001",
    "fixed_entries": 0
   },
   {
