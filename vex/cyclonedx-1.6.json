@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 436,
+  "version": 437,
   "metadata": {
-    "timestamp": "2026-12-18T13:29:18Z",
+    "timestamp": "2026-12-18T13:39:17Z",
     "tools": {
       "components": [
         {
@@ -24012,6 +24012,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@sigstore/verify",
+      "version": "2.1.2-osera-00005",
+      "purl": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/ajv@6.12.7-osera-00001",
       "supplier": {
         "name": "moderne"
@@ -24790,6 +24801,17 @@
       "name": "shell-quote",
       "version": "1.8.5-osera-00002",
       "purl": "pkg:npm/shell-quote@1.8.5-osera-00002"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/sigstore@3.1.1-osera-00001",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "sigstore",
+      "version": "3.1.1-osera-00001",
+      "purl": "pkg:npm/sigstore@3.1.1-osera-00001"
     },
     {
       "type": "library",
@@ -246854,6 +246876,109 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-48815 on pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "id": "CVE-2026-48815",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48815"
+      },
+      "references": [
+        {
+          "id": "GHSA-52v5-jr5w-gjxr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-52v5-jr5w-gjxr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:33:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48816 on pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "id": "CVE-2026-48816",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48816"
+      },
+      "references": [
+        {
+          "id": "GHSA-xgjw-pm74-86q4",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-xgjw-pm74-86q4"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:33:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-84mg-gmjf-gv2j on pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "id": "GHSA-84mg-gmjf-gv2j",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-84mg-gmjf-gv2j"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:33:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-8fj9-f6hx-pqxx on pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "id": "GHSA-8fj9-f6hx-pqxx",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-8fj9-f6hx-pqxx"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:33:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-c8p7-c9p3-8m99 on pkg:npm/%40sigstore/verify@2.1.2-osera-00005",
+      "id": "GHSA-c8p7-c9p3-8m99",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-c8p7-c9p3-8m99"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:33:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00005"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2025-69873 on pkg:npm/ajv@6.12.7-osera-00001",
       "id": "CVE-2025-69873",
       "source": {
@@ -259133,6 +259258,32 @@
       "affects": [
         {
           "ref": "pkg:npm/shell-quote@1.8.5-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48815 on pkg:npm/sigstore@3.1.1-osera-00001",
+      "id": "CVE-2026-48815",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48815"
+      },
+      "references": [
+        {
+          "id": "GHSA-52v5-jr5w-gjxr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-52v5-jr5w-gjxr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T13:28:57Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/sigstore@3.1.1-osera-00001"
         }
       ]
     },
