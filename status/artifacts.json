@@ -289213,6 +289213,20 @@
       }
     },
     {
+      "purl": "pkg:npm/%40sigstore/verify@2.1.2-osera-00002",
+      "producer": "moderne",
+      "fork": "patch-sigstore-js",
+      "tag": "v2.1.2-osera-00002",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:npm/ajv@6.12.7-osera-00001",
       "producer": "moderne",
       "fork": "patch-ajv",
