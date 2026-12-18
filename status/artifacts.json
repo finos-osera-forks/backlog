@@ -103475,6 +103475,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.2.1-osera-00001",
+      "producer": "moderne",
+      "fork": "patch-logging-log4j2",
+      "tag": "v2.17.2.1-osera-00001",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.2.1-osera-00002",
       "producer": "moderne",
       "fork": "patch-logging-log4j2",
