@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18T12:24:17Z",
+ "as_of": "2026-12-18T12:54:17Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -8,14 +8,14 @@
  ],
  "totals": {
   "supported_lines": 71,
-  "libraries": 699,
-  "library_versions": 957,
-  "releases": 2620,
+  "libraries": 700,
+  "library_versions": 958,
+  "releases": 2622,
   "forks": 129,
-  "artifacts": 20278,
-  "cves": 488,
-  "cve_statements": 9932,
-  "release_sets": 892,
+  "artifacts": 20280,
+  "cves": 490,
+  "cve_statements": 9935,
+  "release_sets": 894,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -189,7 +189,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 46
+   "count": 48
   }
  ],
  "top_cves": [
@@ -506,6 +506,13 @@
    "ecosystem": "JavaScript",
    "releases": 2,
    "latest": "2.0.1-osera-00002",
+   "fixed_entries": 3
+  },
+  {
+   "library": "@sigstore/verify",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "2.1.2-osera-00002",
    "fixed_entries": 3
   },
   {
