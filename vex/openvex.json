@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-18T09:14:24Z",
-  "version": 432,
+  "last_updated": "2026-12-18T12:34:22Z",
+  "version": 433,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -142592,6 +142592,22 @@
       "products": [
         {
           "@id": "pkg:npm/%40sigstore/core@2.0.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-48815",
+        "aliases": [
+          "GHSA-52v5-jr5w-gjxr"
+        ]
+      },
+      "timestamp": "2026-12-18T12:28:42Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00001"
         }
       ],
       "status": "fixed",
