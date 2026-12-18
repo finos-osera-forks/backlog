@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T07:44:18Z",
-  "feed_version": 424,
+  "generated_at": "2026-12-18T07:54:28Z",
+  "feed_version": 425,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -527,98 +527,8 @@
         "org.apache.activemq:activemq-stomp@5.14.5.1-osera-00020",
         "org.apache.activemq:activemq-web@5.14.5.1-osera-00020"
       ],
-      "state": "held",
-      "held_since": "2026-12-18T07:44:18Z",
-      "reasons": [
-        {
-          "member": "org.apache.activemq:activemq-all@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-amqp@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-broker@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-client@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-console@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-http@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-jaas@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-jdbc-store@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-jms-pool@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-kahadb-store@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-leveldb-store@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-mqtt@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-openwire-legacy@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-osgi@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-parent@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-partition@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-pool@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-ra@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-runtime-config@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-spring@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-stomp@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        },
-        {
-          "member": "org.apache.activemq:activemq-web@5.14.5.1-osera-00020",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 210
     },
     {
       "set": "finos-osera-forks/patch-activemq@v5.16.8.1-osera-00001",
@@ -11712,10 +11622,10 @@
         "com.fasterxml.jackson.module:jackson-module-scala_2.12@2.9.10.1-osera-00012"
       ],
       "state": "held",
-      "held_since": "2026-12-18T07:44:18Z",
+      "held_since": "2026-12-18T07:54:28Z",
       "reasons": [
         {
-          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00012, the release tag of the artifacts the gate placed with its declaration at patch/2.19.x, so the release of the line they belong to is not known"
+          "why": "line declaration not read: finos-osera-forks/patch-jackson-bom carries no .osera/line.yaml at v2.9.10.1-osera-00012, the release tag of the artifacts the gate placed with its declaration at patch/2.9.x, so the release of the line they belong to is not known"
         }
       ]
     },
