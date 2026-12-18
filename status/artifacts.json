@@ -80683,6 +80683,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-all@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-all@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -80981,6 +80995,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.14.5.1-osera-00019",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-amqp@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -81355,6 +81383,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-broker@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-broker@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -81705,6 +81747,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-client@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-client@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -81747,6 +81803,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-console@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-console@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -81779,6 +81849,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-http@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -81835,6 +81919,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.14.5.1-osera-00019",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-jaas@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -82153,6 +82251,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-jdbc-store@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -82195,6 +82307,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-jms-pool@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-jms-pool@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -82227,6 +82353,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-kahadb-store@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -82311,6 +82451,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-leveldb-store@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -82671,6 +82825,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-mqtt@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-mqtt@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -83021,6 +83189,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-openwire-legacy@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -83319,6 +83501,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.14.5.1-osera-00019",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-osgi@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -83637,6 +83833,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-parent@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-parent@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -83669,6 +83879,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-partition@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -83721,6 +83945,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-pool@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-pool@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -83753,6 +83991,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-ra@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -83837,6 +84089,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.16.8.1-osera-00014",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-runtime-config@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
@@ -84197,6 +84463,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-spring@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-spring@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -84505,6 +84785,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.activemq/activemq-stomp@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.activemq/activemq-stomp@5.16.8.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-activemq",
@@ -84803,6 +85097,20 @@
       "producer": "moderne",
       "fork": "patch-activemq",
       "tag": "v5.14.5.1-osera-00019",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
+      "purl": "pkg:maven/org.apache.activemq/activemq-web@5.14.5.1-osera-00020",
+      "producer": "moderne",
+      "fork": "patch-activemq",
+      "tag": "v5.14.5.1-osera-00020",
       "links": {
         "fork": {
           "state": "present"
