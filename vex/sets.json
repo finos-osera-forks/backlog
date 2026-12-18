@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T17:34:18Z",
-  "feed_version": 442,
+  "generated_at": "2026-12-18T17:39:17Z",
+  "feed_version": 443,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -4474,14 +4474,8 @@
         "org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf@3.5.11.1-osera-00008"
       ],
-      "state": "held",
-      "held_since": "2026-12-18T17:34:18Z",
-      "reasons": [
-        {
-          "member": "org.apache.cxf:cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00008",
-          "why": "evidence chain not complete: awaiting Inventory verification"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 13
     },
     {
       "set": "finos-osera-forks/patch-cxf@v3.5.11.1-osera-00009",
