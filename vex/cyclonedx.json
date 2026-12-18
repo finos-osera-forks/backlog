@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:3afeff62-58fd-543c-a8e3-d3e69bd90f48",
-  "version": 433,
+  "version": 434,
   "metadata": {
-    "timestamp": "2026-12-18T12:34:22Z",
+    "timestamp": "2026-12-18T12:44:20Z",
     "tools": {
       "components": [
         {
@@ -23979,6 +23979,17 @@
       "name": "@sigstore/verify",
       "version": "2.1.2-osera-00001",
       "purl": "pkg:npm/%40sigstore/verify@2.1.2-osera-00001"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00002",
+      "supplier": {
+        "name": "moderne"
+      },
+      "group": "",
+      "name": "@sigstore/verify",
+      "version": "2.1.2-osera-00002",
+      "purl": "pkg:npm/%40sigstore/verify@2.1.2-osera-00002"
     },
     {
       "type": "library",
@@ -246640,6 +246651,49 @@
       "affects": [
         {
           "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00001"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-48815 on pkg:npm/%40sigstore/verify@2.1.2-osera-00002",
+      "id": "CVE-2026-48815",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48815"
+      },
+      "references": [
+        {
+          "id": "GHSA-52v5-jr5w-gjxr",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-52v5-jr5w-gjxr"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T12:33:41Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "GHSA-84mg-gmjf-gv2j on pkg:npm/%40sigstore/verify@2.1.2-osera-00002",
+      "id": "GHSA-84mg-gmjf-gv2j",
+      "source": {
+        "name": "GitHub Advisories",
+        "url": "https://github.com/advisories/GHSA-84mg-gmjf-gv2j"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-12-18T12:33:41Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:npm/%40sigstore/verify@2.1.2-osera-00002"
         }
       ]
     },
