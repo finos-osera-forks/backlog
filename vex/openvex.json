@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-18T18:39:19Z",
-  "version": 446,
+  "last_updated": "2026-12-18T18:44:16Z",
+  "version": 447,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -44764,6 +44764,22 @@
           "GHSA-pg32-686q-qh6x"
         ]
       },
+      "timestamp": "2026-12-01T13:31:56Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf.services.xkms/cxf-services-xkms-x509-repo-ldap@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44930",
+        "aliases": [
+          "GHSA-pg32-686q-qh6x"
+        ]
+      },
       "timestamp": "2026-12-01T14:34:19Z",
       "products": [
         {
@@ -44967,6 +44983,38 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2026-49875",
+        "aliases": [
+          "GHSA-xw5h-cmh3-8j6j"
+        ]
+      },
+      "timestamp": "2026-12-01T13:30:42Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50645",
+        "aliases": [
+          "GHSA-ghvc-7hp8-2g2v"
+        ]
+      },
+      "timestamp": "2026-12-01T13:30:42Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-core@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2017-12624",
         "aliases": [
           "GHSA-7vgj-8mw4-hg8r"
@@ -45088,6 +45136,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00009"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49875",
+        "aliases": [
+          "GHSA-xw5h-cmh3-8j6j"
+        ]
+      },
+      "timestamp": "2026-12-01T13:30:49Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-databinding-aegis@3.5.11.1-osera-00010"
         }
       ],
       "status": "fixed",
@@ -45312,6 +45376,102 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00009"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50623",
+        "aliases": [
+          "GHSA-542g-m3fx-q86f"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50627",
+        "aliases": [
+          "GHSA-9mrv-8pvf-hf4m"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50628",
+        "aliases": [
+          "GHSA-g5v7-jchf-7jrr"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50629",
+        "aliases": [
+          "GHSA-f8p7-h97q-7vx7"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50630",
+        "aliases": [
+          "GHSA-xf62-wr5p-5p95"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50631",
+        "aliases": [
+          "GHSA-83r6-96m8-r52p"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00010"
         }
       ],
       "status": "fixed",
@@ -45692,6 +45852,38 @@
           "GHSA-g4px-6qhm-hqjm"
         ]
       },
+      "timestamp": "2026-12-01T13:31:25Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44417",
+        "aliases": [
+          "GHSA-2hvc-5c6v-f533"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:25Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48913",
+        "aliases": [
+          "GHSA-g4px-6qhm-hqjm"
+        ]
+      },
       "timestamp": "2026-12-01T14:33:46Z",
       "products": [
         {
@@ -45804,6 +45996,22 @@
           "GHSA-xw5h-cmh3-8j6j"
         ]
       },
+      "timestamp": "2026-12-01T13:31:31Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-ws-rm@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49875",
+        "aliases": [
+          "GHSA-xw5h-cmh3-8j6j"
+        ]
+      },
       "timestamp": "2026-12-01T14:33:51Z",
       "products": [
         {
@@ -45900,6 +46108,22 @@
           "GHSA-xw5h-cmh3-8j6j"
         ]
       },
+      "timestamp": "2026-12-01T14:21:06Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-tools-common@3.5.11.1-osera-00010"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49875",
+        "aliases": [
+          "GHSA-xw5h-cmh3-8j6j"
+        ]
+      },
       "timestamp": "2026-12-01T15:34:00Z",
       "products": [
         {
@@ -45984,6 +46208,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00009"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49875",
+        "aliases": [
+          "GHSA-xw5h-cmh3-8j6j"
+        ]
+      },
+      "timestamp": "2026-12-01T13:31:44Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-tools-wsdlto-databinding-jaxb@3.5.11.1-osera-00010"
         }
       ],
       "status": "fixed",
