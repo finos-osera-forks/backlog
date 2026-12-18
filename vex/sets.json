@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T13:24:19Z",
-  "feed_version": 435,
+  "generated_at": "2026-12-18T13:29:18Z",
+  "feed_version": 436,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -15375,6 +15375,15 @@
       ],
       "state": "in the feed",
       "statements": 3
+    },
+    {
+      "set": "finos-osera-forks/patch-sigstore-js@v2.1.2-osera-00004",
+      "members": 1,
+      "coordinates": [
+        "@sigstore/verify@2.1.2-osera-00004"
+      ],
+      "state": "in the feed",
+      "statements": 4
     },
     {
       "set": "finos-osera-forks/patch-snakeyaml@v1.16.1-osera-00001",

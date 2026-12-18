@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-18T13:24:18Z",
-  "version": 435,
+  "last_updated": "2026-12-18T13:29:18Z",
+  "version": 436,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -142679,6 +142679,61 @@
       "products": [
         {
           "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-48815",
+        "aliases": [
+          "GHSA-52v5-jr5w-gjxr"
+        ]
+      },
+      "timestamp": "2026-12-18T13:23:40Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-84mg-gmjf-gv2j"
+      },
+      "timestamp": "2026-12-18T13:23:40Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-8fj9-f6hx-pqxx"
+      },
+      "timestamp": "2026-12-18T13:23:40Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-c8p7-c9p3-8m99"
+      },
+      "timestamp": "2026-12-18T13:23:40Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40sigstore/verify@2.1.2-osera-00004"
         }
       ],
       "status": "fixed",
