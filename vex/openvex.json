@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-18T07:39:24Z",
-  "version": 423,
+  "last_updated": "2026-12-18T07:44:18Z",
+  "version": 424,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -42208,6 +42208,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.apache.cxf/cxf-rt-rs-security-oauth2@3.5.11.1-osera-00011"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48913",
+        "aliases": [
+          "GHSA-g4px-6qhm-hqjm"
+        ]
+      },
+      "timestamp": "2026-11-19T08:47:58Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.apache.cxf/cxf-rt-transports-jms@3.5.11.1-osera-00001"
         }
       ],
       "status": "fixed",
