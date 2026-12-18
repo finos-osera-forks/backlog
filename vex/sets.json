@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T17:29:26Z",
-  "feed_version": 441,
+  "generated_at": "2026-12-18T17:34:18Z",
+  "feed_version": 442,
   "sets": [
     {
       "set": "finos-osera-forks/patch-JsonPath@v2.7.0.1-osera-00001",
@@ -4364,7 +4364,7 @@
     },
     {
       "set": "finos-osera-forks/patch-cxf@v3.5.11.1-osera-00008",
-      "members": 106,
+      "members": 107,
       "coordinates": [
         "org.apache.cxf.archetype:cxf-jaxrs-service@3.5.11.1-osera-00008",
         "org.apache.cxf.archetype:cxf-jaxws-javafirst@3.5.11.1-osera-00008",
@@ -4429,6 +4429,7 @@
         "org.apache.cxf:cxf-rt-rs-security-oauth2-saml@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf-rt-rs-security-oauth2@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf-rt-rs-security-xml@3.5.11.1-osera-00008",
+        "org.apache.cxf:cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf-rt-rs-service-description-microprofile-openapi@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf-rt-rs-service-description-openapi-v3@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf-rt-rs-service-description-swagger-ui@3.5.11.1-osera-00008",
@@ -4473,8 +4474,14 @@
         "org.apache.cxf:cxf-tools-wsdlto-frontend-jaxws@3.5.11.1-osera-00008",
         "org.apache.cxf:cxf@3.5.11.1-osera-00008"
       ],
-      "state": "in the feed",
-      "statements": 13
+      "state": "held",
+      "held_since": "2026-12-18T17:34:18Z",
+      "reasons": [
+        {
+          "member": "org.apache.cxf:cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00008",
+          "why": "evidence chain not complete: awaiting Inventory verification"
+        }
+      ]
     },
     {
       "set": "finos-osera-forks/patch-cxf@v3.5.11.1-osera-00009",
