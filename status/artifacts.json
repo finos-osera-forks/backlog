@@ -95341,6 +95341,20 @@
       }
     },
     {
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-service-description-common-openapi@3.5.11.1-osera-00008",
+      "producer": "moderne",
+      "fork": "patch-cxf",
+      "tag": "v3.5.11.1-osera-00008",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/org.apache.cxf/cxf-rt-rs-service-description-microprofile-openapi@3.5.11.1-osera-00001",
       "producer": "moderne",
       "fork": "patch-cxf",
