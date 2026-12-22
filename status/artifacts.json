@@ -63519,6 +63519,20 @@
       }
     },
     {
+      "purl": "pkg:maven/com.fasterxml.jackson.module/jackson-module-jsonSchema@2.13.5.1-osera-00002",
+      "producer": "moderne",
+      "fork": "patch-jackson-module-jsonSchema",
+      "tag": "v2.13.5.1-osera-00002",
+      "links": {
+        "fork": {
+          "state": "present"
+        },
+        "tag": {
+          "state": "present"
+        }
+      }
+    },
+    {
       "purl": "pkg:maven/com.fasterxml.jackson.module/jackson-module-jsonSchema@2.13.5.1-osera-00003",
       "producer": "moderne",
       "fork": "patch-jackson-module-jsonSchema",
