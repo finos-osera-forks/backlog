@@ -1,10 +1,10 @@
 {
   "line": "httpclient5-5.4.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-04T13:50:09Z",
+  "as_of": "2026-12-22T13:49:22Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 3,
+  "in_scope": 4,
   "fixed": [
     {
       "cve": "CVE-2026-64607",
@@ -13,6 +13,14 @@
       "patch": "00002",
       "named_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
       "at": "2026-11-26T17:20:49Z"
+    },
+    {
+      "cve": "CVE-2026-71290",
+      "library": "org.apache.httpcomponents.client5:httpclient5",
+      "coordinate": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
+      "patch": "00002",
+      "named_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
+      "at": "2026-12-22T13:49:22Z"
     }
   ],
   "in_progress": [],
@@ -28,7 +36,6 @@
   ],
   "not_remediable": [],
   "discrepancies": [
-    "fixed, not in the backlog: CVE-2026-71290 on org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
     "promoted org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00001 is on base 5.5.2, the line has org.apache.httpcomponents.client5:httpclient5 at 5.4.4",
     "promoted org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002 is on base 5.5.2, the line has org.apache.httpcomponents.client5:httpclient5 at 5.4.4",
     "promoted org.apache.httpcomponents.core5:httpcore5-h2@5.3.6.1-osera-00001 is on base 5.3.6, the line has org.apache.httpcomponents.core5:httpcore5-h2 at 5.3.4",
