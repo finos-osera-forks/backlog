@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23T13:54:18Z",
+ "as_of": "2026-12-23T14:24:44Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -245,9 +245,11 @@
   },
   {
    "id": "CVE-2026-12860",
+   "summary": "Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo",
    "fixed_entries": 121,
    "libraries": 3,
-   "cvss": null
+   "cvss": 5.3,
+   "cvss_version": "3.1"
   },
   {
    "id": "CVE-2026-13586",
@@ -5243,6 +5245,18 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-12860",
+   "summary": "Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo",
+   "library": "org.bouncycastle:bcprov-jdk18on",
+   "version": "1.78.1",
+   "first_seen": "2026-12-23T14:30:08Z",
+   "status": "fixed",
+   "fixed_at": "2026-12-23T13:57:18Z",
+   "fixed_by": "org.bouncycastle:bcprov-jdk18on@1.78.1.1-osera-00035",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-59414",
    "summary": "Spring Boot request matchers may allow authorization bypass through trailing-slash path normalization",
    "library": "org.springframework.boot:spring-boot-actuator-autoconfigure",
@@ -5286,11 +5300,11 @@
    "id": "CVE-2026-71290",
    "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
    "library": "org.apache.httpcomponents.client5:httpclient5",
-   "version": "5.4.4",
+   "version": "5.5.2",
    "first_seen": "2026-12-22T14:00:05Z",
    "status": "fixed",
    "fixed_at": "2026-12-22T13:49:22Z",
-   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
+   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002",
    "cvss": 9.1,
    "cvss_version": "3.1"
   },
@@ -5298,11 +5312,11 @@
    "id": "CVE-2026-71290",
    "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
    "library": "org.apache.httpcomponents.client5:httpclient5",
-   "version": "5.5.2",
+   "version": "5.4.4",
    "first_seen": "2026-12-22T14:00:05Z",
    "status": "fixed",
    "fixed_at": "2026-12-22T13:49:22Z",
-   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002",
+   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
    "cvss": 9.1,
    "cvss_version": "3.1"
   },
@@ -7029,6 +7043,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-23T13:00:08Z",
+ "new_cves_as_of": "2026-12-23T14:30:08Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
