@@ -1,10 +1,10 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-16T15:16:50Z",
+  "as_of": "2026-12-24T14:07:45Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 74,
+  "in_scope": 79,
   "fixed": [
     {
       "cve": "CVE-2018-10237",
@@ -330,6 +330,10 @@
       "library": "org.springframework.security:spring-security-web"
     },
     {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
       "cve": "CVE-2026-50193",
       "library": "com.fasterxml.jackson.core:jackson-databind"
     },
@@ -350,8 +354,24 @@
       "library": "com.fasterxml.jackson.core:jackson-databind"
     },
     {
+      "cve": "CVE-2026-59273",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-core"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
       "cve": "CVE-2026-59281",
       "library": "org.springframework:spring-web"
+    },
+    {
+      "cve": "CVE-2026-59282",
+      "library": "org.springframework:spring-beans"
     },
     {
       "cve": "CVE-2026-59889",
@@ -1301,6 +1321,9 @@
     "promoted commons-collections:commons-collections@3.0.1-osera-00001 is on base 3.0, the line has commons-collections:commons-collections at 3.2.1",
     "promoted commons-collections:commons-collections@3.0.1-osera-00002 is on base 3.0, the line has commons-collections:commons-collections at 3.2.1",
     "promoted commons-lang:commons-lang@2.6.1-osera-00001 is on base 2.6, the line has commons-lang:commons-lang at 2.4",
+    "promoted io.projectreactor:reactor-core@3.4.41.1-osera-00001 is on base 3.4.41, the line has io.projectreactor:reactor-core at 3.4.29",
+    "promoted io.projectreactor:reactor-core@3.4.41.1-osera-00002 is on base 3.4.41, the line has io.projectreactor:reactor-core at 3.4.29",
+    "promoted io.projectreactor:reactor-core@3.4.41.1-osera-00003 is on base 3.4.41, the line has io.projectreactor:reactor-core at 3.4.29",
     "promoted net.minidev:json-smart@2.4.11.1-osera-00001 is on base 2.4.11, the line has net.minidev:json-smart at 2.4.8",
     "promoted net.minidev:json-smart@2.6.0.1-osera-00001 is on base 2.6.0, the line has net.minidev:json-smart at 2.4.8",
     "promoted org.apache.velocity:velocity@1.6.4.1-osera-00001 is on base 1.6.4, the line has org.apache.velocity:velocity at 1.7",
@@ -1482,6 +1505,47 @@
     "promoted org.springframework.security:spring-security-web@5.7.14.1-osera-00009 is on base 5.7.14, the line has org.springframework.security:spring-security-web at 5.7.11",
     "promoted org.springframework.security:spring-security-web@5.7.14.1-osera-00010 is on base 5.7.14, the line has org.springframework.security:spring-security-web at 5.7.11",
     "promoted org.springframework.security:spring-security-web@5.7.14.1-osera-00011 is on base 5.7.14, the line has org.springframework.security:spring-security-web at 5.7.11",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00001 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00002 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00003 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00004 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00005 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00006 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00007 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00008 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00009 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00010 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00011 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00012 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00013 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00014 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00015 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00016 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00017 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00018 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00019 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00020 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00021 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00022 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00023 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00024 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00025 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00026 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00027 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00028 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00029 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00030 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00031 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00032 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00033 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00034 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00035 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00036 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00037 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00038 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00039 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00040 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
+    "promoted org.springframework:spring-beans@5.3.39.1-osera-00041 is on base 5.3.39, the line has org.springframework:spring-beans at 5.3.29",
     "promoted org.springframework:spring-context@5.3.39.1-osera-00001 is on base 5.3.39, the line has org.springframework:spring-context at 5.3.29",
     "promoted org.springframework:spring-context@5.3.39.1-osera-00002 is on base 5.3.39, the line has org.springframework:spring-context at 5.3.29",
     "promoted org.springframework:spring-context@5.3.39.1-osera-00003 is on base 5.3.39, the line has org.springframework:spring-context at 5.3.29",
