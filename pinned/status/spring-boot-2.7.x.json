@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-23T13:57:18Z",
+  "as_of": "2026-12-24T14:07:45Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 384,
+  "in_scope": 393,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -1039,6 +1039,14 @@
       "at": "2026-12-09T17:17:23Z"
     },
     {
+      "cve": "CVE-2026-59282",
+      "library": "org.springframework:spring-beans",
+      "coordinate": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "patch": "00041",
+      "named_by": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "at": "2026-12-24T14:07:45Z"
+    },
+    {
       "cve": "CVE-2026-59286",
       "library": "org.springframework.graphql:spring-graphql",
       "coordinate": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00005",
@@ -1582,6 +1590,14 @@
       "library": "org.apache.tomcat.embed:tomcat-embed-core"
     },
     {
+      "cve": "CVE-2026-15554",
+      "library": "io.undertow:undertow-core"
+    },
+    {
+      "cve": "CVE-2026-15561",
+      "library": "io.undertow:undertow-core"
+    },
+    {
       "cve": "CVE-2026-19032",
       "library": "com.fasterxml.jackson.core:jackson-databind"
     },
@@ -1842,6 +1858,14 @@
       "library": "org.springframework.security:spring-security-web"
     },
     {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
       "cve": "CVE-2026-48043",
       "library": "io.netty:netty-codec-http2"
     },
@@ -1950,8 +1974,24 @@
       "library": "io.netty:netty-codec-http"
     },
     {
+      "cve": "CVE-2026-5680",
+      "library": "io.undertow:undertow-core"
+    },
+    {
       "cve": "CVE-2026-56819",
       "library": "io.netty:netty-codec-http2"
+    },
+    {
+      "cve": "CVE-2026-59273",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-core"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-web"
     },
     {
       "cve": "CVE-2026-59414",

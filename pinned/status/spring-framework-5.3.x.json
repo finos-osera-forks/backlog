@@ -1,10 +1,10 @@
 {
   "line": "spring-framework-5.3.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-09T17:20:39Z",
-  "status": "fixed",
+  "as_of": "2026-12-24T14:07:45Z",
+  "status": "in progress",
   "chain": "complete",
-  "in_scope": 48,
+  "in_scope": 50,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -383,6 +383,14 @@
       "at": "2026-12-09T17:17:23Z"
     },
     {
+      "cve": "CVE-2026-59282",
+      "library": "org.springframework:spring-beans",
+      "coordinate": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "patch": "00041",
+      "named_by": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "at": "2026-12-24T14:07:45Z"
+    },
+    {
       "cve": "CVE-2026-59313",
       "library": "org.springframework:spring-webmvc",
       "coordinate": "org.springframework:spring-webmvc@5.3.39.1-osera-00041",
@@ -392,7 +400,12 @@
     }
   ],
   "in_progress": [],
-  "open": [],
+  "open": [
+    {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    }
+  ],
   "not_remediable": [],
   "discrepancies": [
     "fixed, not in the backlog: CVE-2024-38820 on org.springframework:spring-core@5.3.39.1-osera-00032",
