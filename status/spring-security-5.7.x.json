@@ -1,10 +1,10 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-16T15:16:50Z",
+  "as_of": "2026-12-24T13:27:15Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 57,
+  "in_scope": 62,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -399,6 +399,14 @@
       "at": "2026-12-09T17:17:23Z"
     },
     {
+      "cve": "CVE-2026-59282",
+      "library": "org.springframework:spring-beans",
+      "coordinate": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "patch": "00041",
+      "named_by": "org.springframework:spring-beans@5.3.39.1-osera-00041",
+      "at": "2026-12-24T13:27:15Z"
+    },
+    {
       "cve": "CVE-2026-59889",
       "library": "com.fasterxml.jackson.core:jackson-databind",
       "coordinate": "com.fasterxml.jackson.core:jackson-databind@2.13.5.1-osera-00019",
@@ -460,6 +468,22 @@
     {
       "cve": "CVE-2025-48924",
       "library": "commons-lang:commons-lang"
+    },
+    {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
+      "cve": "CVE-2026-59273",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-core"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-web"
     }
   ],
   "not_remediable": [],
