@@ -3434,6 +3434,12 @@
    "first_seen": "2026-10-18T21:05:14Z"
   },
   {
+   "cve": "CVE-2026-47857",
+   "library": "io.projectreactor:reactor-core",
+   "version": "3.4.41",
+   "first_seen": "2026-12-24T13:00:05Z"
+  },
+  {
    "cve": "CVE-2026-47884",
    "library": "org.springframework:spring-webmvc",
    "version": "5.3.39",
@@ -3812,10 +3818,34 @@
    "first_seen": "2026-10-18T21:05:14Z"
   },
   {
+   "cve": "CVE-2026-59273",
+   "library": "org.springframework.security:spring-security-web",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T13:00:05Z"
+  },
+  {
+   "cve": "CVE-2026-59276",
+   "library": "org.springframework.security:spring-security-core",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T13:00:05Z"
+  },
+  {
+   "cve": "CVE-2026-59276",
+   "library": "org.springframework.security:spring-security-web",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T13:00:05Z"
+  },
+  {
    "cve": "CVE-2026-59281",
    "library": "org.springframework:spring-web",
    "version": "5.3.39",
    "first_seen": "2026-12-07T23:00:08Z"
+  },
+  {
+   "cve": "CVE-2026-59282",
+   "library": "org.springframework:spring-beans",
+   "version": "5.3.39",
+   "first_seen": "2026-12-24T13:00:05Z"
   },
   {
    "cve": "CVE-2026-59286",
