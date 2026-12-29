@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-24T14:07:45Z",
+  "as_of": "2026-12-29T14:40:40Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 393,
+  "in_scope": 395,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -1870,6 +1870,10 @@
       "library": "io.netty:netty-codec-http2"
     },
     {
+      "cve": "CVE-2026-49090",
+      "library": "org.elasticsearch:elasticsearch"
+    },
+    {
       "cve": "CVE-2026-49270",
       "library": "org.apache.activemq:activemq-broker"
     },
@@ -2160,6 +2164,10 @@
     {
       "cve": "CVE-2026-91777",
       "library": "com.fasterxml.jackson.core:jackson-databind"
+    },
+    {
+      "cve": "CVE-2026-9563",
+      "library": "org.eclipse.parsson:parsson"
     },
     {
       "cve": "CVE-2026-9828",
