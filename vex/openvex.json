@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-15T15:03:01Z",
-  "last_updated": "2026-12-24T14:49:16Z",
-  "version": 449,
+  "last_updated": "2026-12-30T21:49:32Z",
+  "version": 450,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -142953,7 +142953,10 @@
     },
     {
       "vulnerability": {
-        "name": "GHSA-ph72-6qx5-m2gq"
+        "name": "GHSA-ph72-6qx5-m2gq",
+        "aliases": [
+          "CVE-2026-162270"
+        ]
       },
       "timestamp": "2026-12-16T09:31:42Z",
       "products": [
