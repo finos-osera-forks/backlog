@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30T12:54:22Z",
+ "as_of": "2026-12-30T13:54:16Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -5245,6 +5245,106 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-161993",
+   "summary": "node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 6.8,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162021",
+   "summary": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162093",
+   "summary": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 6.8,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162094",
+   "summary": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162095",
+   "summary": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 2,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162097",
+   "summary": "node-tar ignores the ustar path prefix when the version field isn't '00', unlike GNU tar and Python",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 5.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162099",
+   "summary": "node-tar prefers a PAX path over a preceding GNU long name, unlike Python tarfile",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 5.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162100",
+   "summary": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 5.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162101",
+   "summary": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 5.7,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-162102",
+   "summary": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-30T14:00:03Z",
+   "status": "open",
+   "cvss": 6.9,
+   "cvss_version": "4.0"
+  },
+  {
    "id": "CVE-2026-9563",
    "summary": "Eclipse Parsson vulnerable to Uncontrolled Resource Consumption when parsing untrusted JSON",
    "library": "org.eclipse.parsson:parsson",
@@ -5362,11 +5462,11 @@
    "id": "CVE-2026-71290",
    "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
    "library": "org.apache.httpcomponents.client5:httpclient5",
-   "version": "5.5.2",
+   "version": "5.4.4",
    "first_seen": "2026-12-22T14:00:05Z",
    "status": "fixed",
    "fixed_at": "2026-12-22T13:49:22Z",
-   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002",
+   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
    "cvss": 9.1,
    "cvss_version": "3.1"
   },
@@ -5374,11 +5474,11 @@
    "id": "CVE-2026-71290",
    "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
    "library": "org.apache.httpcomponents.client5:httpclient5",
-   "version": "5.4.4",
+   "version": "5.5.2",
    "first_seen": "2026-12-22T14:00:05Z",
    "status": "fixed",
    "fixed_at": "2026-12-22T13:49:22Z",
-   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.4.4.1-osera-00002",
+   "fixed_by": "org.apache.httpcomponents.client5:httpclient5@5.5.2.1-osera-00002",
    "cvss": 9.1,
    "cvss_version": "3.1"
   },
@@ -6817,6 +6917,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-29T14:00:08Z",
+ "new_cves_as_of": "2026-12-30T14:00:03Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
