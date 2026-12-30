@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:6bfb27c2-07c0-5ce5-97d6-d974d38cb8cc",
-  "version": 449,
+  "version": 450,
   "metadata": {
-    "timestamp": "2026-12-24T14:49:16Z",
+    "timestamp": "2026-12-30T21:49:32Z",
     "tools": {
       "components": [
         {
@@ -247210,6 +247210,15 @@
         "name": "GitHub Advisories",
         "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq"
       },
+      "references": [
+        {
+          "id": "CVE-2026-162270",
+          "source": {
+            "name": "NVD",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162270"
+          }
+        }
+      ],
       "analysis": {
         "state": "resolved_with_pedigree",
         "firstIssued": "2026-12-16T09:31:42Z"
