@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31T13:24:16Z",
+ "as_of": "2026-12-31T13:54:17Z",
  "environment": "production",
  "ecosystems": [
   "Java",
@@ -5245,6 +5245,66 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-161970",
+   "summary": "node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 2.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-162251",
+   "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-162252",
+   "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-162253",
+   "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-162270",
+   "summary": "Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+   "library": "glob",
+   "version": "10.5.0",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 6.3,
+   "cvss_version": "4.0"
+  },
+  {
+   "id": "CVE-2026-61487",
+   "summary": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ have an Improper Authorization vulnerability",
+   "library": "org.apache.activemq:activemq-broker",
+   "version": "5.16.8",
+   "first_seen": "2026-12-31T14:00:03Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-161993",
    "summary": "node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
    "library": "tar",
@@ -6917,6 +6977,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-30T14:00:03Z",
+ "new_cves_as_of": "2026-12-31T14:00:03Z",
  "new_cves_since": "2026-10-18T21:05:14Z"
 }
