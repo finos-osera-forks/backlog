@@ -2546,6 +2546,12 @@
    "first_seen": "2026-12-15T21:00:08Z"
   },
   {
+   "cve": "CVE-2026-161970",
+   "library": "tar",
+   "version": "7.5.24",
+   "first_seen": "2026-12-31T14:00:03Z"
+  },
+  {
    "cve": "CVE-2026-161993",
    "library": "tar",
    "version": "7.5.24",
@@ -2604,6 +2610,30 @@
    "library": "tar",
    "version": "7.5.24",
    "first_seen": "2026-12-30T14:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-162251",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-162252",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-162253",
+   "library": "ws",
+   "version": "8.23.1",
+   "first_seen": "2026-12-31T14:00:03Z"
+  },
+  {
+   "cve": "CVE-2026-162270",
+   "library": "glob",
+   "version": "10.5.0",
+   "first_seen": "2026-12-31T14:00:03Z"
   },
   {
    "cve": "CVE-2026-1703",
@@ -4086,6 +4116,12 @@
    "library": "org.lz4:lz4-java",
    "version": "1.8.1",
    "first_seen": "2026-10-18T21:05:14Z"
+  },
+  {
+   "cve": "CVE-2026-61487",
+   "library": "org.apache.activemq:activemq-broker",
+   "version": "5.16.8",
+   "first_seen": "2026-12-31T14:00:03Z"
   },
   {
    "cve": "CVE-2026-61632",
