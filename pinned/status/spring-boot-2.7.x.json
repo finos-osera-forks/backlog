@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.12.01.15",
-  "as_of": "2026-12-29T14:40:40Z",
+  "as_of": "2026-12-31T14:59:24Z",
   "status": "in progress",
   "chain": "complete",
-  "in_scope": 395,
+  "in_scope": 396,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -2036,6 +2036,10 @@
     {
       "cve": "CVE-2026-59949",
       "library": "org.lz4:lz4-java"
+    },
+    {
+      "cve": "CVE-2026-61487",
+      "library": "org.apache.activemq:activemq-broker"
     },
     {
       "cve": "CVE-2026-65182",
